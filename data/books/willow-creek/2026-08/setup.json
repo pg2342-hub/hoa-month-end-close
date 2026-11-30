@@ -1,0 +1,49 @@
+{
+ "community": {
+  "id": "willow-creek",
+  "name": "Willow Creek Community Association",
+  "units": 120,
+  "assessment": 285.0,
+  "budget": {
+   "Landscaping": 3360.0,
+   "Water & Sewer": 2280.0,
+   "Electric": 840.0,
+   "Insurance": 3720.0,
+   "Management Fee": 1920,
+   "Repairs & Maintenance": 1680.0,
+   "Pool Service": 1450.0,
+   "Administrative": 610
+  },
+  "reserve_contribution": 4800.0,
+  "approved_vendors": [
+   "Allpro Building Maintenance",
+   "BlueWave Pool Care",
+   "County Water Utility",
+   "GreenScape Landscaping LLC",
+   "Keystone Property Insurance",
+   "Metro Power & Light",
+   "Oakline Tree Service",
+   "Office & Postage Supply Co",
+   "Precision Paving Co",
+   "Rapid Rooter Plumbing",
+   "Summit Roofing Inc",
+   "Sunrise Association Services"
+  ]
+ },
+ "period": "2026-08",
+ "opening_bank": 70227.23,
+ "prior_outstanding": [
+  {
+   "ref": "4509",
+   "date": "2026-07-28",
+   "payee": "Allpro Building Maintenance",
+   "amount": -503.86
+  },
+  {
+   "ref": "4510",
+   "date": "2026-07-29",
+   "payee": "Allpro Building Maintenance",
+   "amount": -221.65
+  }
+ ]
+}

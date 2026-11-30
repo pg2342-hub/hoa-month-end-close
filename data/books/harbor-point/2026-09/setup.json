@@ -1,0 +1,49 @@
+{
+ "community": {
+  "id": "harbor-point",
+  "name": "Harbor Point Condominium Association",
+  "units": 64,
+  "assessment": 410.0,
+  "budget": {
+   "Landscaping": 2870.0,
+   "Water & Sewer": 1950.0,
+   "Electric": 720.0,
+   "Insurance": 3170.0,
+   "Management Fee": 1020,
+   "Repairs & Maintenance": 1430.0,
+   "Pool Service": 1450.0,
+   "Administrative": 440
+  },
+  "reserve_contribution": 6200.0,
+  "approved_vendors": [
+   "Allpro Building Maintenance",
+   "BlueWave Pool Care",
+   "County Water Utility",
+   "GreenScape Landscaping LLC",
+   "Keystone Property Insurance",
+   "Metro Power & Light",
+   "Oakline Tree Service",
+   "Office & Postage Supply Co",
+   "Precision Paving Co",
+   "Rapid Rooter Plumbing",
+   "Summit Roofing Inc",
+   "Sunrise Association Services"
+  ]
+ },
+ "period": "2026-09",
+ "opening_bank": 50199.99,
+ "prior_outstanding": [
+  {
+   "ref": "2225",
+   "date": "2026-08-28",
+   "payee": "Allpro Building Maintenance",
+   "amount": -378.6
+  },
+  {
+   "ref": "2226",
+   "date": "2026-08-29",
+   "payee": "Allpro Building Maintenance",
+   "amount": -899.15
+  }
+ ]
+}

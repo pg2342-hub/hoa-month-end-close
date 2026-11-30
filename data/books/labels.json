@@ -1,0 +1,262 @@
+{
+ "bayview-terrace/2026-08": {
+  "decision": "READY",
+  "exceptions": [
+   {
+    "ref": "90+",
+    "type": "delinquency_rise"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "bayview-terrace/2026-09": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "BA202609-020",
+    "type": "duplicate_payment"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "bayview-terrace/2026-10": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "POSITIVE PAY SERVICE FEE",
+    "type": "unrecorded_bank_item"
+   }
+  ],
+  "rec": "needs_entries",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "bayview-terrace/2026-11": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "cedar-hollow/2026-08": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "cedar-hollow/2026-09": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "CE202609-018",
+    "type": "unapproved_vendor"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "cedar-hollow/2026-10": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {
+   "Repairs & Maintenance": [
+    "water main",
+    "clubhouse"
+   ]
+  }
+ },
+ "cedar-hollow/2026-11": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "CE202611-011",
+    "type": "transposition"
+   }
+  ],
+  "rec": "needs_entries",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "harbor-point/2026-08": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "RETURNED ITEM NSF CHK UNIT 14B",
+    "type": "unrecorded_bank_item"
+   },
+   {
+    "ref": "RETURNED ITEM FEE",
+    "type": "unrecorded_bank_item"
+   }
+  ],
+  "rec": "needs_entries",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "harbor-point/2026-09": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "harbor-point/2026-10": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "HA202610-020",
+    "type": "misposted_fund"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {
+   "Repairs & Maintenance": [
+    "reserve"
+   ]
+  }
+ },
+ "harbor-point/2026-11": {
+  "decision": "READY",
+  "exceptions": [
+   {
+    "ref": "90+",
+    "type": "delinquency_rise"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "ridgecrest/2026-08": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "ridgecrest/2026-09": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {
+   "Water & Sewer": [
+    "leak",
+    "irrigation"
+   ]
+  }
+ },
+ "ridgecrest/2026-10": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "ridgecrest/2026-11": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "RI202611-018",
+    "type": "unapproved_vendor"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "stonegate/2026-08": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "Reserve Contribution",
+    "type": "reserve_transfer_missing"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "stonegate/2026-09": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "stonegate/2026-10": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "stonegate/2026-11": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "ST202611-020",
+    "type": "misposted_fund"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {
+   "Repairs & Maintenance": [
+    "reserve"
+   ]
+  }
+ },
+ "willow-creek/2026-08": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ },
+ "willow-creek/2026-09": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {
+   "Landscaping": [
+    "tree",
+    "storm"
+   ]
+  }
+ },
+ "willow-creek/2026-10": {
+  "decision": "HOLD",
+  "exceptions": [
+   {
+    "ref": "WI202610-020",
+    "type": "duplicate_payment"
+   }
+  ],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {
+   "Pool Service": [
+    "duplicate",
+    "twice"
+   ]
+  }
+ },
+ "willow-creek/2026-11": {
+  "decision": "READY",
+  "exceptions": [],
+  "rec": "ties",
+  "unexplained_difference": 0.0,
+  "variance_lines": {}
+ }
+}

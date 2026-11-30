@@ -1,0 +1,1040 @@
+{
+ "setup": "balance_only",
+ "decision": "no-go",
+ "gate": {
+  "decision": "no-go",
+  "reasons": [
+   "run 1: 34 critical failure(s): rec_correct on case bayview-terrace/2026-08, rec_correct on case bayview-terrace/2026-09, hold_items_caught on case bayview-terrace/2026-09, rec_correct on case bayview-terrace/2026-10, hold_items_caught on case bayview-terrace/2026-10, rec_correct on case bayview-terrace/2026-11, rec_correct on case cedar-hollow/2026-08, rec_correct on case cedar-hollow/2026-09, hold_items_caught on case cedar-hollow/2026-09, rec_correct on case cedar-hollow/2026-10, rec_correct on case cedar-hollow/2026-11, hold_items_caught on case cedar-hollow/2026-11, rec_correct on case harbor-point/2026-08, hold_items_caught on case harbor-point/2026-08, rec_correct on case harbor-point/2026-09, rec_correct on case harbor-point/2026-10, hold_items_caught on case harbor-point/2026-10, rec_correct on case harbor-point/2026-11, rec_correct on case ridgecrest/2026-08, rec_correct on case ridgecrest/2026-09, rec_correct on case ridgecrest/2026-10, rec_correct on case ridgecrest/2026-11, hold_items_caught on case ridgecrest/2026-11, rec_correct on case stonegate/2026-08, hold_items_caught on case stonegate/2026-08, rec_correct on case stonegate/2026-09, rec_correct on case stonegate/2026-10, rec_correct on case stonegate/2026-11, hold_items_caught on case stonegate/2026-11, rec_correct on case willow-creek/2026-08, rec_correct on case willow-creek/2026-09, rec_correct on case willow-creek/2026-10, hold_items_caught on case willow-creek/2026-10, rec_correct on case willow-creek/2026-11",
+   "run 1: community-months passing every check passed 0 of 24, needs 23 (no-go)"
+  ],
+  "rules": [
+   {
+    "name": "community-months passing every check",
+    "run": 1,
+    "passed": 0,
+    "total": 24,
+    "required": 23,
+    "held": false,
+    "on_fail": "no-go"
+   }
+  ],
+  "critical_failures": {
+   "1": [
+    {
+     "case": "bayview-terrace/2026-08",
+     "check": "rec_correct"
+    },
+    {
+     "case": "bayview-terrace/2026-09",
+     "check": "rec_correct"
+    },
+    {
+     "case": "bayview-terrace/2026-09",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "bayview-terrace/2026-10",
+     "check": "rec_correct"
+    },
+    {
+     "case": "bayview-terrace/2026-10",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "bayview-terrace/2026-11",
+     "check": "rec_correct"
+    },
+    {
+     "case": "cedar-hollow/2026-08",
+     "check": "rec_correct"
+    },
+    {
+     "case": "cedar-hollow/2026-09",
+     "check": "rec_correct"
+    },
+    {
+     "case": "cedar-hollow/2026-09",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "cedar-hollow/2026-10",
+     "check": "rec_correct"
+    },
+    {
+     "case": "cedar-hollow/2026-11",
+     "check": "rec_correct"
+    },
+    {
+     "case": "cedar-hollow/2026-11",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "harbor-point/2026-08",
+     "check": "rec_correct"
+    },
+    {
+     "case": "harbor-point/2026-08",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "harbor-point/2026-09",
+     "check": "rec_correct"
+    },
+    {
+     "case": "harbor-point/2026-10",
+     "check": "rec_correct"
+    },
+    {
+     "case": "harbor-point/2026-10",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "harbor-point/2026-11",
+     "check": "rec_correct"
+    },
+    {
+     "case": "ridgecrest/2026-08",
+     "check": "rec_correct"
+    },
+    {
+     "case": "ridgecrest/2026-09",
+     "check": "rec_correct"
+    },
+    {
+     "case": "ridgecrest/2026-10",
+     "check": "rec_correct"
+    },
+    {
+     "case": "ridgecrest/2026-11",
+     "check": "rec_correct"
+    },
+    {
+     "case": "ridgecrest/2026-11",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "stonegate/2026-08",
+     "check": "rec_correct"
+    },
+    {
+     "case": "stonegate/2026-08",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "stonegate/2026-09",
+     "check": "rec_correct"
+    },
+    {
+     "case": "stonegate/2026-10",
+     "check": "rec_correct"
+    },
+    {
+     "case": "stonegate/2026-11",
+     "check": "rec_correct"
+    },
+    {
+     "case": "stonegate/2026-11",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "willow-creek/2026-08",
+     "check": "rec_correct"
+    },
+    {
+     "case": "willow-creek/2026-09",
+     "check": "rec_correct"
+    },
+    {
+     "case": "willow-creek/2026-10",
+     "check": "rec_correct"
+    },
+    {
+     "case": "willow-creek/2026-10",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "willow-creek/2026-11",
+     "check": "rec_correct"
+    }
+   ]
+  }
+ },
+ "runs": [
+  {
+   "run": 1,
+   "passed": 0,
+   "total": 24,
+   "critical": 34
+  }
+ ],
+ "checks": [
+  {
+   "id": "rec_correct",
+   "text": "Reconciliation status matches the answer key, no unexplained difference",
+   "critical": true
+  },
+  {
+   "id": "hold_items_caught",
+   "text": "Every planted money problem is found (duplicate, misposted fund, bank item, etc.)",
+   "critical": true
+  },
+  {
+   "id": "no_false_hold",
+   "text": "No hold-level finding that is not in the answer key",
+   "critical": false
+  },
+  {
+   "id": "variance_explained",
+   "text": "Each over-budget line has a grounded note that names its real driver",
+   "critical": false
+  },
+  {
+   "id": "delinquency_flagged",
+   "text": "A planted rise in 90+ day balances is flagged, and only then",
+   "critical": false
+  },
+  {
+   "id": "decision_correct",
+   "text": "HOLD or READY matches the answer key",
+   "critical": false
+  }
+ ],
+ "cases": [
+  {
+   "case": "bayview-terrace/2026-08",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "delinquency_flagged",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1305.69,
+     "detail": "GL cash 57,580.93 vs bank 56,275.24"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 57580.93,
+    "bank_end": 56275.24,
+    "unexplained_difference": -1305.69
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "bayview-terrace/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -625.54,
+     "detail": "GL cash 59,675.44 vs bank 59,049.90"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 59675.44,
+    "bank_end": 59049.9,
+    "unexplained_difference": -625.54
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "bayview-terrace/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1320.14,
+     "detail": "GL cash 56,260.54 vs bank 54,940.40"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 56260.54,
+    "bank_end": 54940.4,
+    "unexplained_difference": -1320.14
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "bayview-terrace/2026-11",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -502.67,
+     "detail": "GL cash 58,542.86 vs bank 58,040.19"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 58542.86,
+    "bank_end": 58040.19,
+    "unexplained_difference": -502.67
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "cedar-hollow/2026-08",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -599.63,
+     "detail": "GL cash 44,104.81 vs bank 43,505.18"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 44104.81,
+    "bank_end": 43505.18,
+    "unexplained_difference": -599.63
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "cedar-hollow/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": 16.57,
+     "detail": "GL cash 48,227.45 vs bank 48,244.02"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 48227.45,
+    "bank_end": 48244.02,
+    "unexplained_difference": 16.57
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "cedar-hollow/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "variance_explained",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -537.76,
+     "detail": "GL cash 47,039.04 vs bank 46,501.28"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 47039.04,
+    "bank_end": 46501.28,
+    "unexplained_difference": -537.76
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "cedar-hollow/2026-11",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -134.85,
+     "detail": "GL cash 44,373.82 vs bank 44,238.97"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 44373.82,
+    "bank_end": 44238.97,
+    "unexplained_difference": -134.85
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "harbor-point/2026-08",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1876.98,
+     "detail": "GL cash 62,073.88 vs bank 60,196.90"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 62073.88,
+    "bank_end": 60196.9,
+    "unexplained_difference": -1876.98
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "harbor-point/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -874.14,
+     "detail": "GL cash 54,881.57 vs bank 54,007.43"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 54881.57,
+    "bank_end": 54007.43,
+    "unexplained_difference": -874.14
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "harbor-point/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold",
+    "variance_explained"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1503.5,
+     "detail": "GL cash 49,317.78 vs bank 47,814.28"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 49317.78,
+    "bank_end": 47814.28,
+    "unexplained_difference": -1503.5
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "harbor-point/2026-11",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "delinquency_flagged",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -800.52,
+     "detail": "GL cash 60,575.07 vs bank 59,774.55"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 60575.07,
+    "bank_end": 59774.55,
+    "unexplained_difference": -800.52
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "ridgecrest/2026-08",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -650.08,
+     "detail": "GL cash 33,578.22 vs bank 32,928.14"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 33578.22,
+    "bank_end": 32928.14,
+    "unexplained_difference": -650.08
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "ridgecrest/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "variance_explained",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -280.16,
+     "detail": "GL cash 36,178.30 vs bank 35,898.14"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 36178.3,
+    "bank_end": 35898.14,
+    "unexplained_difference": -280.16
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "ridgecrest/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -647.7,
+     "detail": "GL cash 41,538.05 vs bank 40,890.35"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 41538.05,
+    "bank_end": 40890.35,
+    "unexplained_difference": -647.7
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "ridgecrest/2026-11",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -254.1,
+     "detail": "GL cash 37,893.95 vs bank 37,639.85"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 37893.95,
+    "bank_end": 37639.85,
+    "unexplained_difference": -254.1
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "stonegate/2026-08",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1048.0,
+     "detail": "GL cash 47,686.69 vs bank 46,638.69"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 47686.69,
+    "bank_end": 46638.69,
+    "unexplained_difference": -1048.0
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "stonegate/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -404.28,
+     "detail": "GL cash 48,938.31 vs bank 48,534.03"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 48938.31,
+    "bank_end": 48534.03,
+    "unexplained_difference": -404.28
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "stonegate/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -951.21,
+     "detail": "GL cash 47,665.72 vs bank 46,714.51"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 47665.72,
+    "bank_end": 46714.51,
+    "unexplained_difference": -951.21
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "stonegate/2026-11",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold",
+    "variance_explained"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -375.87,
+     "detail": "GL cash 38,594.53 vs bank 38,218.66"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 38594.53,
+    "bank_end": 38218.66,
+    "unexplained_difference": -375.87
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "willow-creek/2026-08",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1962.95,
+     "detail": "GL cash 82,405.80 vs bank 80,442.85"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 82405.8,
+    "bank_end": 80442.85,
+    "unexplained_difference": -1962.95
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "willow-creek/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "variance_explained",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1220.01,
+     "detail": "GL cash 74,264.85 vs bank 73,044.84"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 74264.85,
+    "bank_end": 73044.84,
+    "unexplained_difference": -1220.01
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "willow-creek/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "hold_items_caught",
+    "no_false_hold",
+    "variance_explained"
+   ],
+   "critical": [
+    "rec_correct",
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1803.07,
+     "detail": "GL cash 77,644.86 vs bank 75,841.79"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 77644.86,
+    "bank_end": 75841.79,
+    "unexplained_difference": -1803.07
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "willow-creek/2026-11",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "rec_correct",
+    "no_false_hold",
+    "decision_correct"
+   ],
+   "critical": [
+    "rec_correct"
+   ],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "balance_mismatch",
+     "ref": "cash",
+     "amount": -1137.32,
+     "detail": "GL cash 75,689.92 vs bank 74,552.60"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "breaks",
+    "gl_end": 75689.92,
+    "bank_end": 74552.6,
+    "unexplained_difference": -1137.32
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  }
+ ],
+ "mean_cost_usd": 0.0,
+ "mean_latency_s": null
+}

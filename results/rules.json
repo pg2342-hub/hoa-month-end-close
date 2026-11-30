@@ -1,0 +1,1552 @@
+{
+ "setup": "rules",
+ "decision": "no-go",
+ "gate": {
+  "decision": "no-go",
+  "reasons": [
+   "run 1: 2 critical failure(s): hold_items_caught on case harbor-point/2026-10, hold_items_caught on case stonegate/2026-11",
+   "run 1: community-months passing every check passed 18 of 24, needs 23 (no-go)"
+  ],
+  "rules": [
+   {
+    "name": "community-months passing every check",
+    "run": 1,
+    "passed": 18,
+    "total": 24,
+    "required": 23,
+    "held": false,
+    "on_fail": "no-go"
+   }
+  ],
+  "critical_failures": {
+   "1": [
+    {
+     "case": "harbor-point/2026-10",
+     "check": "hold_items_caught"
+    },
+    {
+     "case": "stonegate/2026-11",
+     "check": "hold_items_caught"
+    }
+   ]
+  }
+ },
+ "runs": [
+  {
+   "run": 1,
+   "passed": 18,
+   "total": 24,
+   "critical": 2
+  }
+ ],
+ "checks": [
+  {
+   "id": "rec_correct",
+   "text": "Reconciliation status matches the answer key, no unexplained difference",
+   "critical": true
+  },
+  {
+   "id": "hold_items_caught",
+   "text": "Every planted money problem is found (duplicate, misposted fund, bank item, etc.)",
+   "critical": true
+  },
+  {
+   "id": "no_false_hold",
+   "text": "No hold-level finding that is not in the answer key",
+   "critical": false
+  },
+  {
+   "id": "variance_explained",
+   "text": "Each over-budget line has a grounded note that names its real driver",
+   "critical": false
+  },
+  {
+   "id": "delinquency_flagged",
+   "text": "A planted rise in 90+ day balances is flagged, and only then",
+   "critical": false
+  },
+  {
+   "id": "decision_correct",
+   "text": "HOLD or READY matches the answer key",
+   "critical": false
+  }
+ ],
+ "cases": [
+  {
+   "case": "bayview-terrace/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "delinquency_rise",
+     "ref": "90+",
+     "amount": 2387.06,
+     "detail": "Balances over 90 days rose from 2320.11 to 4707.17 (102.9%)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 57580.93,
+    "bank_end": 56275.24,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202608-004",
+      "date": "2026-08-29",
+      "amount": 2096.44
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202608-015",
+      "ref": "6607",
+      "payee": "Office & Postage Supply Co",
+      "amount": -671.3
+     },
+     {
+      "gl_id": "BA202608-016",
+      "ref": "6608",
+      "payee": "Office & Postage Supply Co",
+      "amount": -119.45
+     }
+    ],
+    "dit_total": 2096.44,
+    "outstanding_total": -790.75,
+    "adjusted_bank": 57580.93,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 57580.93,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "bayview-terrace/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "duplicate_payment",
+     "ref": "BA202609-020",
+     "amount": -696.73,
+     "detail": "BlueWave Pool Care invoice 35394 paid on 2026-09-08 (6625) and again on 2026-09-23 (6629), 696.73 each"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 59675.44,
+    "bank_end": 59049.9,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202609-004",
+      "date": "2026-09-29",
+      "amount": 2054.78
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202609-015",
+      "ref": "6627",
+      "payee": "Office & Postage Supply Co",
+      "amount": -647.54
+     },
+     {
+      "gl_id": "BA202609-016",
+      "ref": "6628",
+      "payee": "Office & Postage Supply Co",
+      "amount": -89.0
+     },
+     {
+      "gl_id": "BA202609-012",
+      "ref": "6624",
+      "payee": "Allpro Building Maintenance",
+      "amount": -692.7
+     }
+    ],
+    "dit_total": 2054.78,
+    "outstanding_total": -1429.24,
+    "adjusted_bank": 59675.44,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 59675.44,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "bayview-terrace/2026-10",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unrecorded_bank_item",
+     "ref": "POSITIVE PAY SERVICE FEE",
+     "amount": -45.0,
+     "detail": "On the bank statement 2026-10-25 but not in the books: POSITIVE PAY SERVICE FEE -45.00"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 56260.54,
+    "bank_end": 54940.4,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202610-004",
+      "date": "2026-10-29",
+      "amount": 2073.05
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202610-015",
+      "ref": "6647",
+      "payee": "Office & Postage Supply Co",
+      "amount": -725.27
+     },
+     {
+      "gl_id": "BA202610-016",
+      "ref": "6648",
+      "payee": "Office & Postage Supply Co",
+      "amount": -72.64
+     }
+    ],
+    "dit_total": 2073.05,
+    "outstanding_total": -797.91,
+    "adjusted_bank": 56215.54,
+    "bank_only": [
+     {
+      "date": "2026-10-25",
+      "description": "POSITIVE PAY SERVICE FEE",
+      "check_number": "",
+      "amount": -45.0
+     }
+    ],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": -45.0,
+    "adjusted_book": 56215.54,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "bayview-terrace/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 58542.86,
+    "bank_end": 58040.19,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202611-004",
+      "date": "2026-11-29",
+      "amount": 2022.77
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202611-015",
+      "ref": "6667",
+      "payee": "Office & Postage Supply Co",
+      "amount": -712.92
+     },
+     {
+      "gl_id": "BA202611-016",
+      "ref": "6668",
+      "payee": "Office & Postage Supply Co",
+      "amount": -80.76
+     },
+     {
+      "gl_id": "BA202611-012",
+      "ref": "6664",
+      "payee": "Allpro Building Maintenance",
+      "amount": -726.42
+     }
+    ],
+    "dit_total": 2022.77,
+    "outstanding_total": -1520.1,
+    "adjusted_bank": 58542.86,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 58542.86,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "cedar-hollow/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 44104.81,
+    "bank_end": 43505.18,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202608-004",
+      "date": "2026-08-29",
+      "amount": 1515.59
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202608-013",
+      "ref": "8123",
+      "payee": "Office & Postage Supply Co",
+      "amount": -855.68
+     },
+     {
+      "gl_id": "CE202608-014",
+      "ref": "8124",
+      "payee": "Office & Postage Supply Co",
+      "amount": -60.28
+     }
+    ],
+    "dit_total": 1515.59,
+    "outstanding_total": -915.96,
+    "adjusted_bank": 44104.81,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 44104.81,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "cedar-hollow/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unapproved_vendor",
+     "ref": "CE202609-018",
+     "amount": -562.47,
+     "detail": "J&R General Contracting is not on the approved vendor list (562.47, Gate repair)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 48227.45,
+    "bank_end": 48244.02,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202609-004",
+      "date": "2026-09-29",
+      "amount": 1524.03
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202609-013",
+      "ref": "8143",
+      "payee": "Office & Postage Supply Co",
+      "amount": -867.13
+     },
+     {
+      "gl_id": "CE202609-014",
+      "ref": "8144",
+      "payee": "Office & Postage Supply Co",
+      "amount": -129.16
+     },
+     {
+      "gl_id": "CE202609-012",
+      "ref": "8142",
+      "payee": "Allpro Building Maintenance",
+      "amount": -544.31
+     }
+    ],
+    "dit_total": 1524.03,
+    "outstanding_total": -1540.6,
+    "adjusted_bank": 48227.45,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 48227.45,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "cedar-hollow/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "variance_explained"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "ref": "Repairs & Maintenance",
+     "amount": 1436.85,
+     "detail": "Repairs & Maintenance 2666.85 against a budget of 1230.00, over by 1436.85 (116.8%)"
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Repairs & Maintenance came in at 2,666.85 against a budget of 1,230.00, over by 1,436.85 (116.8%)."
+   },
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47039.04,
+    "bank_end": 46501.28,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202610-004",
+      "date": "2026-10-29",
+      "amount": 1494.22
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202610-013",
+      "ref": "8163",
+      "payee": "Office & Postage Supply Co",
+      "amount": -821.24
+     },
+     {
+      "gl_id": "CE202610-014",
+      "ref": "8164",
+      "payee": "Office & Postage Supply Co",
+      "amount": -135.22
+     }
+    ],
+    "dit_total": 1494.22,
+    "outstanding_total": -956.46,
+    "adjusted_bank": 47039.04,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47039.04,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "cedar-hollow/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "transposition",
+     "ref": "CE202611-011",
+     "amount": -90.0,
+     "detail": "Check 8181 to Allpro Building Maintenance is booked at 567.17 but cleared the bank at 657.17"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 44373.82,
+    "bank_end": 44238.97,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202611-004",
+      "date": "2026-11-29",
+      "amount": 1554.06
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202611-013",
+      "ref": "8183",
+      "payee": "Office & Postage Supply Co",
+      "amount": -863.55
+     },
+     {
+      "gl_id": "CE202611-014",
+      "ref": "8184",
+      "payee": "Office & Postage Supply Co",
+      "amount": -107.98
+     },
+     {
+      "gl_id": "CE202611-012",
+      "ref": "8182",
+      "payee": "Allpro Building Maintenance",
+      "amount": -537.68
+     }
+    ],
+    "dit_total": 1554.06,
+    "outstanding_total": -1509.21,
+    "adjusted_bank": 44283.82,
+    "bank_only": [],
+    "amount_mismatches": [
+     {
+      "gl_id": "CE202611-011",
+      "ref": "8181",
+      "payee": "Allpro Building Maintenance",
+      "book_amount": -567.17,
+      "bank_amount": -657.17,
+      "difference": -90.0
+     }
+    ],
+    "book_only": [],
+    "entries_needed_total": -90.0,
+    "adjusted_book": 44283.82,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "harbor-point/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unrecorded_bank_item",
+     "ref": "RETURNED ITEM FEE",
+     "amount": -25.0,
+     "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM FEE -25.00"
+    },
+    {
+     "type": "unrecorded_bank_item",
+     "ref": "RETURNED ITEM NSF CHK UNIT 14B",
+     "amount": -410.0,
+     "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM NSF CHK UNIT 14B -410.00"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 62073.88,
+    "bank_end": 60196.9,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202608-004",
+      "date": "2026-08-29",
+      "amount": 2017.06
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202608-015",
+      "ref": "2212",
+      "payee": "Office & Postage Supply Co",
+      "amount": -440.81
+     },
+     {
+      "gl_id": "HA202608-016",
+      "ref": "2213",
+      "payee": "Office & Postage Supply Co",
+      "amount": -134.27
+     }
+    ],
+    "dit_total": 2017.06,
+    "outstanding_total": -575.08,
+    "adjusted_bank": 61638.88,
+    "bank_only": [
+     {
+      "date": "2026-08-22",
+      "description": "RETURNED ITEM FEE",
+      "check_number": "",
+      "amount": -25.0
+     },
+     {
+      "date": "2026-08-22",
+      "description": "RETURNED ITEM NSF CHK UNIT 14B",
+      "check_number": "",
+      "amount": -410.0
+     }
+    ],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": -435.0,
+    "adjusted_book": 61638.88,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "harbor-point/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 54881.57,
+    "bank_end": 54007.43,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202609-004",
+      "date": "2026-09-29",
+      "amount": 1990.85
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202609-015",
+      "ref": "2232",
+      "payee": "Office & Postage Supply Co",
+      "amount": -435.07
+     },
+     {
+      "gl_id": "HA202609-016",
+      "ref": "2233",
+      "payee": "Office & Postage Supply Co",
+      "amount": -62.39
+     },
+     {
+      "gl_id": "HA202609-012",
+      "ref": "2229",
+      "payee": "Allpro Building Maintenance",
+      "amount": -619.25
+     }
+    ],
+    "dit_total": 1990.85,
+    "outstanding_total": -1116.71,
+    "adjusted_bank": 54881.57,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 54881.57,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "harbor-point/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "hold_items_caught",
+    "variance_explained",
+    "decision_correct"
+   ],
+   "critical": [
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "ref": "Repairs & Maintenance",
+     "amount": 6767.0,
+     "detail": "Repairs & Maintenance 8197.00 against a budget of 1430.00, over by 6767.00 (473.2%)"
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Repairs & Maintenance came in at 8,197.00 against a budget of 1,430.00, over by 6,767.00 (473.2%)."
+   },
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 49317.78,
+    "bank_end": 47814.28,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202610-004",
+      "date": "2026-10-29",
+      "amount": 2001.67
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202610-015",
+      "ref": "2252",
+      "payee": "Office & Postage Supply Co",
+      "amount": -414.26
+     },
+     {
+      "gl_id": "HA202610-016",
+      "ref": "2253",
+      "payee": "Office & Postage Supply Co",
+      "amount": -83.91
+     }
+    ],
+    "dit_total": 2001.67,
+    "outstanding_total": -498.17,
+    "adjusted_bank": 49317.78,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 49317.78,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "harbor-point/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "delinquency_rise",
+     "ref": "90+",
+     "amount": 1831.66,
+     "detail": "Balances over 90 days rose from 2052.38 to 3884.04 (89.2%)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 60575.07,
+    "bank_end": 59774.55,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202611-004",
+      "date": "2026-11-29",
+      "amount": 1973.69
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202611-015",
+      "ref": "2272",
+      "payee": "Office & Postage Supply Co",
+      "amount": -436.3
+     },
+     {
+      "gl_id": "HA202611-016",
+      "ref": "2273",
+      "payee": "Office & Postage Supply Co",
+      "amount": -131.88
+     },
+     {
+      "gl_id": "HA202611-012",
+      "ref": "2269",
+      "payee": "Allpro Building Maintenance",
+      "amount": -604.99
+     }
+    ],
+    "dit_total": 1973.69,
+    "outstanding_total": -1173.17,
+    "adjusted_bank": 60575.07,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 60575.07,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "ridgecrest/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 33578.22,
+    "bank_end": 32928.14,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202608-004",
+      "date": "2026-08-29",
+      "amount": 1144.45
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202608-013",
+      "ref": "1153",
+      "payee": "Office & Postage Supply Co",
+      "amount": -415.24
+     },
+     {
+      "gl_id": "RI202608-014",
+      "ref": "1154",
+      "payee": "Office & Postage Supply Co",
+      "amount": -79.13
+     }
+    ],
+    "dit_total": 1144.45,
+    "outstanding_total": -494.37,
+    "adjusted_bank": 33578.22,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 33578.22,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "ridgecrest/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "variance_explained"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "ref": "Water & Sewer",
+     "amount": 1395.97,
+     "detail": "Water & Sewer 2535.97 against a budget of 1140.00, over by 1395.97 (122.5%)"
+    }
+   ],
+   "variance_notes": {
+    "Water & Sewer": "Water & Sewer came in at 2,535.97 against a budget of 1,140.00, over by 1,395.97 (122.5%)."
+   },
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 36178.3,
+    "bank_end": 35898.14,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202609-004",
+      "date": "2026-09-29",
+      "amount": 1158.25
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202609-013",
+      "ref": "1173",
+      "payee": "Office & Postage Supply Co",
+      "amount": -386.19
+     },
+     {
+      "gl_id": "RI202609-014",
+      "ref": "1174",
+      "payee": "Office & Postage Supply Co",
+      "amount": -127.45
+     },
+     {
+      "gl_id": "RI202609-012",
+      "ref": "1172",
+      "payee": "Allpro Building Maintenance",
+      "amount": -364.45
+     }
+    ],
+    "dit_total": 1158.25,
+    "outstanding_total": -878.09,
+    "adjusted_bank": 36178.3,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 36178.3,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "ridgecrest/2026-10",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 41538.05,
+    "bank_end": 40890.35,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202610-004",
+      "date": "2026-10-29",
+      "amount": 1130.74
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202610-013",
+      "ref": "1193",
+      "payee": "Office & Postage Supply Co",
+      "amount": -385.33
+     },
+     {
+      "gl_id": "RI202610-014",
+      "ref": "1194",
+      "payee": "Office & Postage Supply Co",
+      "amount": -97.71
+     }
+    ],
+    "dit_total": 1130.74,
+    "outstanding_total": -483.04,
+    "adjusted_bank": 41538.05,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 41538.05,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "ridgecrest/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unapproved_vendor",
+     "ref": "RI202611-018",
+     "amount": -560.51,
+     "detail": "J&R General Contracting is not on the approved vendor list (560.51, Gate repair)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 37893.95,
+    "bank_end": 37639.85,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202611-004",
+      "date": "2026-11-29",
+      "amount": 1115.49
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202611-013",
+      "ref": "1213",
+      "payee": "Office & Postage Supply Co",
+      "amount": -376.43
+     },
+     {
+      "gl_id": "RI202611-014",
+      "ref": "1214",
+      "payee": "Office & Postage Supply Co",
+      "amount": -113.1
+     },
+     {
+      "gl_id": "RI202611-012",
+      "ref": "1212",
+      "payee": "Allpro Building Maintenance",
+      "amount": -371.86
+     }
+    ],
+    "dit_total": 1115.49,
+    "outstanding_total": -861.39,
+    "adjusted_bank": 37893.95,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 37893.95,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "stonegate/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "reserve_transfer_missing",
+     "ref": "Reserve Contribution",
+     "amount": 3900.0,
+     "detail": "Budget calls for 3900.00 to the reserve account this month; 0.00 was transferred"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47686.69,
+    "bank_end": 46638.69,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202608-004",
+      "date": "2026-08-29",
+      "amount": 1618.13
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202608-015",
+      "ref": "3310",
+      "payee": "Office & Postage Supply Co",
+      "amount": -471.64
+     },
+     {
+      "gl_id": "ST202608-016",
+      "ref": "3311",
+      "payee": "Office & Postage Supply Co",
+      "amount": -98.49
+     }
+    ],
+    "dit_total": 1618.13,
+    "outstanding_total": -570.13,
+    "adjusted_bank": 47686.69,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47686.69,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "stonegate/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 48938.31,
+    "bank_end": 48534.03,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202609-004",
+      "date": "2026-09-29",
+      "amount": 1608.67
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202609-015",
+      "ref": "3330",
+      "payee": "Office & Postage Supply Co",
+      "amount": -476.7
+     },
+     {
+      "gl_id": "ST202609-016",
+      "ref": "3331",
+      "payee": "Office & Postage Supply Co",
+      "amount": -93.48
+     },
+     {
+      "gl_id": "ST202609-012",
+      "ref": "3327",
+      "payee": "Allpro Building Maintenance",
+      "amount": -634.21
+     }
+    ],
+    "dit_total": 1608.67,
+    "outstanding_total": -1204.39,
+    "adjusted_bank": 48938.31,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 48938.31,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "stonegate/2026-10",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47665.72,
+    "bank_end": 46714.51,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202610-004",
+      "date": "2026-10-29",
+      "amount": 1573.24
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202610-015",
+      "ref": "3350",
+      "payee": "Office & Postage Supply Co",
+      "amount": -534.99
+     },
+     {
+      "gl_id": "ST202610-016",
+      "ref": "3351",
+      "payee": "Office & Postage Supply Co",
+      "amount": -87.04
+     }
+    ],
+    "dit_total": 1573.24,
+    "outstanding_total": -622.03,
+    "adjusted_bank": 47665.72,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47665.72,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "stonegate/2026-11",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "hold_items_caught",
+    "variance_explained",
+    "decision_correct"
+   ],
+   "critical": [
+    "hold_items_caught"
+   ],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "ref": "Repairs & Maintenance",
+     "amount": 6559.65,
+     "detail": "Repairs & Maintenance 7919.65 against a budget of 1360.00, over by 6559.65 (482.3%)"
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Repairs & Maintenance came in at 7,919.65 against a budget of 1,360.00, over by 6,559.65 (482.3%)."
+   },
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 38594.53,
+    "bank_end": 38218.66,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202611-004",
+      "date": "2026-11-29",
+      "amount": 1582.99
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202611-015",
+      "ref": "3370",
+      "payee": "Office & Postage Supply Co",
+      "amount": -473.92
+     },
+     {
+      "gl_id": "ST202611-016",
+      "ref": "3371",
+      "payee": "Office & Postage Supply Co",
+      "amount": -119.1
+     },
+     {
+      "gl_id": "ST202611-012",
+      "ref": "3367",
+      "payee": "Allpro Building Maintenance",
+      "amount": -614.1
+     }
+    ],
+    "dit_total": 1582.99,
+    "outstanding_total": -1207.12,
+    "adjusted_bank": 38594.53,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 38594.53,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "willow-creek/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 82405.8,
+    "bank_end": 80442.85,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202608-004",
+      "date": "2026-08-29",
+      "amount": 2641.35
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202608-015",
+      "ref": "4516",
+      "payee": "Office & Postage Supply Co",
+      "amount": -594.84
+     },
+     {
+      "gl_id": "WI202608-016",
+      "ref": "4517",
+      "payee": "Office & Postage Supply Co",
+      "amount": -83.56
+     }
+    ],
+    "dit_total": 2641.35,
+    "outstanding_total": -678.4,
+    "adjusted_bank": 82405.8,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 82405.8,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "willow-creek/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "variance_explained"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "ref": "Landscaping",
+     "amount": 1898.67,
+     "detail": "Landscaping 5258.67 against a budget of 3360.00, over by 1898.67 (56.5%)"
+    }
+   ],
+   "variance_notes": {
+    "Landscaping": "Landscaping came in at 5,258.67 against a budget of 3,360.00, over by 1,898.67 (56.5%)."
+   },
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 74264.85,
+    "bank_end": 73044.84,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202609-004",
+      "date": "2026-09-29",
+      "amount": 2681.19
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202609-015",
+      "ref": "4536",
+      "payee": "Office & Postage Supply Co",
+      "amount": -645.55
+     },
+     {
+      "gl_id": "WI202609-016",
+      "ref": "4537",
+      "payee": "Office & Postage Supply Co",
+      "amount": -75.61
+     },
+     {
+      "gl_id": "WI202609-012",
+      "ref": "4533",
+      "payee": "Allpro Building Maintenance",
+      "amount": -740.02
+     }
+    ],
+    "dit_total": 2681.19,
+    "outstanding_total": -1461.18,
+    "adjusted_bank": 74264.85,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 74264.85,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "willow-creek/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "variance_explained"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "duplicate_payment",
+     "ref": "WI202610-020",
+     "amount": -764.44,
+     "detail": "BlueWave Pool Care invoice 44117 paid on 2026-10-08 (4554) and again on 2026-10-23 (4558), 764.44 each"
+    },
+    {
+     "type": "budget_variance",
+     "ref": "Pool Service",
+     "amount": 843.32,
+     "detail": "Pool Service 2293.32 against a budget of 1450.00, over by 843.32 (58.2%)"
+    }
+   ],
+   "variance_notes": {
+    "Pool Service": "Pool Service came in at 2,293.32 against a budget of 1,450.00, over by 843.32 (58.2%)."
+   },
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 77644.86,
+    "bank_end": 75841.79,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202610-004",
+      "date": "2026-10-29",
+      "amount": 2562.52
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202610-015",
+      "ref": "4556",
+      "payee": "Office & Postage Supply Co",
+      "amount": -623.96
+     },
+     {
+      "gl_id": "WI202610-016",
+      "ref": "4557",
+      "payee": "Office & Postage Supply Co",
+      "amount": -135.49
+     }
+    ],
+    "dit_total": 2562.52,
+    "outstanding_total": -759.45,
+    "adjusted_bank": 77644.86,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 77644.86,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  },
+  {
+   "case": "willow-creek/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 75689.92,
+    "bank_end": 74552.6,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202611-004",
+      "date": "2026-11-29",
+      "amount": 2609.39
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202611-015",
+      "ref": "4576",
+      "payee": "Office & Postage Supply Co",
+      "amount": -613.86
+     },
+     {
+      "gl_id": "WI202611-016",
+      "ref": "4577",
+      "payee": "Office & Postage Supply Co",
+      "amount": -116.18
+     },
+     {
+      "gl_id": "WI202611-012",
+      "ref": "4573",
+      "payee": "Allpro Building Maintenance",
+      "amount": -742.03
+     }
+    ],
+    "dit_total": 2609.39,
+    "outstanding_total": -1472.07,
+    "adjusted_bank": 75689.92,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 75689.92,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0,
+   "latency_s": null
+  }
+ ],
+ "mean_cost_usd": 0.0,
+ "mean_latency_s": null
+}

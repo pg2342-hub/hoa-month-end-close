@@ -1,0 +1,23 @@
+[project]
+name = "hoa-month-end-close"
+version = "0.1.0"
+description = "Background agent that closes an HOA community's books each month and drafts the board packet for manager review."
+requires-python = ">=3.11"
+dependencies = ["golive-gate==0.1.1"]
+
+[project.optional-dependencies]
+claude = ["anthropic>=0.70"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+hmec = "hmec.cli:main"
+
+[tool.setuptools]
+packages = ["hmec"]
+
+[tool.ruff]
+line-length = 200
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

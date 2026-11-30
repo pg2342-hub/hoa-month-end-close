@@ -1,0 +1,47 @@
+{
+ "community": {
+  "id": "cedar-hollow",
+  "name": "Cedar Hollow Homeowners Association",
+  "units": 210,
+  "assessment": 95.0,
+  "budget": {
+   "Landscaping": 2470.0,
+   "Water & Sewer": 1680.0,
+   "Electric": 620.0,
+   "Insurance": 2730.0,
+   "Management Fee": 3360,
+   "Repairs & Maintenance": 1230.0,
+   "Administrative": 880
+  },
+  "reserve_contribution": 2500.0,
+  "approved_vendors": [
+   "Allpro Building Maintenance",
+   "County Water Utility",
+   "GreenScape Landscaping LLC",
+   "Keystone Property Insurance",
+   "Metro Power & Light",
+   "Oakline Tree Service",
+   "Office & Postage Supply Co",
+   "Precision Paving Co",
+   "Rapid Rooter Plumbing",
+   "Summit Roofing Inc",
+   "Sunrise Association Services"
+  ]
+ },
+ "period": "2026-11",
+ "opening_bank": 40923.54,
+ "prior_outstanding": [
+  {
+   "ref": "8178",
+   "date": "2026-10-28",
+   "payee": "Allpro Building Maintenance",
+   "amount": -127.18
+  },
+  {
+   "ref": "8179",
+   "date": "2026-10-29",
+   "payee": "Allpro Building Maintenance",
+   "amount": -216.74
+  }
+ ]
+}

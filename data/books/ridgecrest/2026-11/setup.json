@@ -1,0 +1,47 @@
+{
+ "community": {
+  "id": "ridgecrest",
+  "name": "Ridgecrest Village Association",
+  "units": 46,
+  "assessment": 325.0,
+  "budget": {
+   "Landscaping": 1670.0,
+   "Water & Sewer": 1140.0,
+   "Electric": 420.0,
+   "Insurance": 1850.0,
+   "Management Fee": 740,
+   "Repairs & Maintenance": 840.0,
+   "Administrative": 390
+  },
+  "reserve_contribution": 2800.0,
+  "approved_vendors": [
+   "Allpro Building Maintenance",
+   "County Water Utility",
+   "GreenScape Landscaping LLC",
+   "Keystone Property Insurance",
+   "Metro Power & Light",
+   "Oakline Tree Service",
+   "Office & Postage Supply Co",
+   "Precision Paving Co",
+   "Rapid Rooter Plumbing",
+   "Summit Roofing Inc",
+   "Sunrise Association Services"
+  ]
+ },
+ "period": "2026-11",
+ "opening_bank": 34917.15,
+ "prior_outstanding": [
+  {
+   "ref": "1208",
+   "date": "2026-10-28",
+   "payee": "Allpro Building Maintenance",
+   "amount": -200.75
+  },
+  {
+   "ref": "1209",
+   "date": "2026-10-29",
+   "payee": "Allpro Building Maintenance",
+   "amount": -631.58
+  }
+ ]
+}

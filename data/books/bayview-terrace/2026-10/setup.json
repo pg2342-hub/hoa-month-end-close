@@ -1,0 +1,49 @@
+{
+ "community": {
+  "id": "bayview-terrace",
+  "name": "Bayview Terrace Owners Association",
+  "units": 150,
+  "assessment": 180.0,
+  "budget": {
+   "Landscaping": 3150.0,
+   "Water & Sewer": 2140.0,
+   "Electric": 790.0,
+   "Insurance": 3490.0,
+   "Management Fee": 2400,
+   "Repairs & Maintenance": 1580.0,
+   "Pool Service": 1450.0,
+   "Administrative": 700
+  },
+  "reserve_contribution": 4100.0,
+  "approved_vendors": [
+   "Allpro Building Maintenance",
+   "BlueWave Pool Care",
+   "County Water Utility",
+   "GreenScape Landscaping LLC",
+   "Keystone Property Insurance",
+   "Metro Power & Light",
+   "Oakline Tree Service",
+   "Office & Postage Supply Co",
+   "Precision Paving Co",
+   "Rapid Rooter Plumbing",
+   "Summit Roofing Inc",
+   "Sunrise Association Services"
+  ]
+ },
+ "period": "2026-10",
+ "opening_bank": 51128.2,
+ "prior_outstanding": [
+  {
+   "ref": "6640",
+   "date": "2026-09-27",
+   "payee": "Allpro Building Maintenance",
+   "amount": -417.99
+  },
+  {
+   "ref": "6641",
+   "date": "2026-09-28",
+   "payee": "Allpro Building Maintenance",
+   "amount": -817.71
+  }
+ ]
+}

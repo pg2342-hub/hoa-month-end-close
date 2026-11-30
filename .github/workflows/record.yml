@@ -1,0 +1,54 @@
+name: record
+# Manual. Seeds the QuickBooks sandbox and records the pull (needs the QBO_* secrets),
+# records three Claude runs over the 24 cases (needs ANTHROPIC_API_KEY), then rebuilds
+# the demo page and commits recordings/, results/ and docs/.
+on:
+  workflow_dispatch:
+    inputs:
+      qbo:
+        description: "Seed and pull QuickBooks"
+        type: boolean
+        default: true
+      claude:
+        description: "Record Claude runs"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    env:
+      QBO_CLIENT_ID: ${{ secrets.QBO_CLIENT_ID }}
+      QBO_CLIENT_SECRET: ${{ secrets.QBO_CLIENT_SECRET }}
+      QBO_REFRESH_TOKEN: ${{ secrets.QBO_REFRESH_TOKEN }}
+      QBO_REALM_ID: ${{ secrets.QBO_REALM_ID }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[claude,dev]"
+      - name: QuickBooks sandbox, seed and pull
+        if: ${{ inputs.qbo && env.QBO_REALM_ID != '' }}
+        run: |
+          python -m hmec.cli qbo-seed data/books/willow-creek/2026-10
+          rm -rf recordings/qbo
+          python -m hmec.cli qbo-pull data/books/willow-creek/2026-10 --record
+          python -m hmec.cli close data/books/willow-creek/2026-10 --source qbo-replay --setup rules --json > results/qbo_willow-creek_2026-10.json
+      - name: Claude, three runs over 24 cases
+        if: ${{ inputs.claude && env.ANTHROPIC_API_KEY != '' }}
+        run: python -m hmec.cli eval --setup claude --runs 3 --mode record
+      - name: Baselines and demo page
+        run: |
+          python -m hmec.cli eval --setup balance_only
+          python -m hmec.cli eval --setup rules
+          if ls recordings/claude/*.json >/dev/null 2>&1; then python -m hmec.cli eval --setup claude --runs 3; fi
+          python scripts/build_demo.py
+      - run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add recordings results docs
+          git diff --cached --quiet || git commit -m "Record QuickBooks and Claude runs, rebuild the demo page"
+          git push

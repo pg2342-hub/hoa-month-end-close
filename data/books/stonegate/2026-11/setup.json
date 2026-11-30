@@ -1,0 +1,49 @@
+{
+ "community": {
+  "id": "stonegate",
+  "name": "Stonegate Townhome Association",
+  "units": 88,
+  "assessment": 240.0,
+  "budget": {
+   "Landscaping": 2710.0,
+   "Water & Sewer": 1840.0,
+   "Electric": 680.0,
+   "Insurance": 3000.0,
+   "Management Fee": 1410,
+   "Repairs & Maintenance": 1360.0,
+   "Pool Service": 1450.0,
+   "Administrative": 510
+  },
+  "reserve_contribution": 3900.0,
+  "approved_vendors": [
+   "Allpro Building Maintenance",
+   "BlueWave Pool Care",
+   "County Water Utility",
+   "GreenScape Landscaping LLC",
+   "Keystone Property Insurance",
+   "Metro Power & Light",
+   "Oakline Tree Service",
+   "Office & Postage Supply Co",
+   "Precision Paving Co",
+   "Rapid Rooter Plumbing",
+   "Summit Roofing Inc",
+   "Sunrise Association Services"
+  ]
+ },
+ "period": "2026-11",
+ "opening_bank": 42732.93,
+ "prior_outstanding": [
+  {
+   "ref": "3363",
+   "date": "2026-10-28",
+   "payee": "Allpro Building Maintenance",
+   "amount": -627.49
+  },
+  {
+   "ref": "3364",
+   "date": "2026-10-29",
+   "payee": "Allpro Building Maintenance",
+   "amount": -135.11
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -q
+      - name: Books on disk match the generator
+        run: |
+          python -m hmec.cli synth
+          git diff --exit-code data/books
+      - name: Eval, all three setups (Claude replays its recorded runs)
+        run: |
+          python -m hmec.cli eval --setup balance_only
+          python -m hmec.cli eval --setup rules
+          if ls recordings/claude/*.json >/dev/null 2>&1; then python -m hmec.cli eval --setup claude --runs 3; fi
+      - name: Close from recorded QuickBooks responses
+        run: |
+          if ls recordings/qbo/*.json >/dev/null 2>&1; then python -m hmec.cli close data/books/willow-creek/2026-10 --source qbo-replay --setup rules; fi
