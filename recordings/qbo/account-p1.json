@@ -1,0 +1,32 @@
+{
+ "QueryResponse": {
+  "Account": [
+   {
+    "Name": "Willow Operating Cash",
+    "SubAccount": false,
+    "FullyQualifiedName": "Willow Operating Cash",
+    "Active": true,
+    "Classification": "Asset",
+    "AccountType": "Bank",
+    "AccountSubType": "CashOnHand",
+    "CurrentBalance": 77644.86,
+    "CurrentBalanceWithSubAccounts": 77644.86,
+    "CurrencyRef": {
+     "value": "USD",
+     "name": "United States Dollar"
+    },
+    "domain": "QBO",
+    "sparse": false,
+    "Id": "1150040000",
+    "SyncToken": "0",
+    "MetaData": {
+     "CreateTime": "2026-11-29T23:53:47-08:00",
+     "LastUpdatedTime": "2026-11-29T23:54:33-08:00"
+    }
+   }
+  ],
+  "startPosition": 1,
+  "maxResults": 1
+ },
+ "time": "2026-11-29T23:54:34.135-08:00"
+}

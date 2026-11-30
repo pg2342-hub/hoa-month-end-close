@@ -1,0 +1,129 @@
+{
+ "setup": "rules",
+ "rec": {
+  "status": "ties",
+  "gl_end": 77644.86,
+  "bank_end": 75841.79,
+  "deposits_in_transit": [
+   {
+    "gl_id": "WI202610-004",
+    "date": "2026-10-29",
+    "amount": 2562.52
+   }
+  ],
+  "outstanding_checks": [
+   {
+    "gl_id": "WI202610-015",
+    "ref": "4556",
+    "payee": "Office & Postage Supply Co",
+    "amount": -623.96
+   },
+   {
+    "gl_id": "WI202610-016",
+    "ref": "4557",
+    "payee": "Office & Postage Supply Co",
+    "amount": -135.49
+   }
+  ],
+  "dit_total": 2562.52,
+  "outstanding_total": -759.45,
+  "adjusted_bank": 77644.86,
+  "bank_only": [],
+  "amount_mismatches": [],
+  "book_only": [],
+  "entries_needed_total": 0,
+  "adjusted_book": 77644.86,
+  "unexplained_difference": 0.0,
+  "prior_cleared": 2
+ },
+ "budget_vs_actual": [
+  {
+   "line": "Landscaping",
+   "budget": 3360.0,
+   "actual": 3303.48,
+   "over": -56.52,
+   "over_pct": -1.7,
+   "flag": false
+  },
+  {
+   "line": "Water & Sewer",
+   "budget": 2280.0,
+   "actual": 2367.19,
+   "over": 87.19,
+   "over_pct": 3.8,
+   "flag": false
+  },
+  {
+   "line": "Electric",
+   "budget": 840.0,
+   "actual": 865.2,
+   "over": 25.2,
+   "over_pct": 3.0,
+   "flag": false
+  },
+  {
+   "line": "Insurance",
+   "budget": 3720.0,
+   "actual": 3562.81,
+   "over": -157.19,
+   "over_pct": -4.2,
+   "flag": false
+  },
+  {
+   "line": "Management Fee",
+   "budget": 1920,
+   "actual": 1920.79,
+   "over": 0.79,
+   "over_pct": 0.0,
+   "flag": false
+  },
+  {
+   "line": "Repairs & Maintenance",
+   "budget": 1680.0,
+   "actual": 1756.43,
+   "over": 76.43,
+   "over_pct": 4.5,
+   "flag": false
+  },
+  {
+   "line": "Pool Service",
+   "budget": 1450.0,
+   "actual": 2293.32,
+   "over": 843.32,
+   "over_pct": 58.2,
+   "flag": true
+  },
+  {
+   "line": "Administrative",
+   "budget": 610,
+   "actual": 759.45,
+   "over": 149.45,
+   "over_pct": 24.5,
+   "flag": false
+  }
+ ],
+ "findings": [
+  {
+   "type": "duplicate_payment",
+   "severity": "hold",
+   "ref": "WI202610-020",
+   "amount": -764.44,
+   "detail": "BlueWave Pool Care invoice 44117 paid on 2026-10-08 (4554) and again on 2026-10-23 (4558), 764.44 each"
+  },
+  {
+   "type": "budget_variance",
+   "severity": "note",
+   "ref": "Pool Service",
+   "amount": 843.32,
+   "detail": "Pool Service 2293.32 against a budget of 1450.00, over by 843.32 (58.2%)"
+  }
+ ],
+ "variance_notes": {
+  "Pool Service": "Pool Service came in at 2,293.32 against a budget of 1,450.00, over by 843.32 (58.2%)."
+ },
+ "summary": "",
+ "problems": [],
+ "decision": "HOLD",
+ "cost_usd": 0.0,
+ "model": {}
+}

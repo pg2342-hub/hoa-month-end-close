@@ -1,0 +1,35 @@
+{
+ "QueryResponse": {
+  "Transfer": [
+   {
+    "FromAccountRef": {
+     "value": "1150040000",
+     "name": "Willow Operating Cash"
+    },
+    "ToAccountRef": {
+     "value": "1150040001",
+     "name": "Willow Reserve Cash"
+    },
+    "Amount": 4800.0,
+    "domain": "QBO",
+    "sparse": false,
+    "Id": "157",
+    "SyncToken": "0",
+    "MetaData": {
+     "CreateTime": "2026-11-29T23:54:22-08:00",
+     "LastUpdatedTime": "2026-11-29T23:54:22-08:00"
+    },
+    "TxnDate": "2026-10-20",
+    "CurrencyRef": {
+     "value": "USD",
+     "name": "United States Dollar"
+    },
+    "PrivateNote": "Monthly reserve funding per budget [hmec WI202610-017]"
+   }
+  ],
+  "startPosition": 1,
+  "maxResults": 1,
+  "totalCount": 1
+ },
+ "time": "2026-11-29T23:54:35.955-08:00"
+}

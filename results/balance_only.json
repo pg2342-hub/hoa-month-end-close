@@ -218,6 +218,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1305.69,
      "detail": "GL cash 57,580.93 vs bank 56,275.24"
@@ -253,6 +254,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -625.54,
      "detail": "GL cash 59,675.44 vs bank 59,049.90"
@@ -288,6 +290,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1320.14,
      "detail": "GL cash 56,260.54 vs bank 54,940.40"
@@ -322,6 +325,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -502.67,
      "detail": "GL cash 58,542.86 vs bank 58,040.19"
@@ -356,6 +360,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -599.63,
      "detail": "GL cash 44,104.81 vs bank 43,505.18"
@@ -391,6 +396,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": 16.57,
      "detail": "GL cash 48,227.45 vs bank 48,244.02"
@@ -426,6 +432,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -537.76,
      "detail": "GL cash 47,039.04 vs bank 46,501.28"
@@ -461,6 +468,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -134.85,
      "detail": "GL cash 44,373.82 vs bank 44,238.97"
@@ -496,6 +504,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1876.98,
      "detail": "GL cash 62,073.88 vs bank 60,196.90"
@@ -530,6 +539,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -874.14,
      "detail": "GL cash 54,881.57 vs bank 54,007.43"
@@ -566,6 +576,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1503.5,
      "detail": "GL cash 49,317.78 vs bank 47,814.28"
@@ -601,6 +612,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -800.52,
      "detail": "GL cash 60,575.07 vs bank 59,774.55"
@@ -635,6 +647,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -650.08,
      "detail": "GL cash 33,578.22 vs bank 32,928.14"
@@ -670,6 +683,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -280.16,
      "detail": "GL cash 36,178.30 vs bank 35,898.14"
@@ -704,6 +718,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -647.7,
      "detail": "GL cash 41,538.05 vs bank 40,890.35"
@@ -739,6 +754,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -254.1,
      "detail": "GL cash 37,893.95 vs bank 37,639.85"
@@ -774,6 +790,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1048.0,
      "detail": "GL cash 47,686.69 vs bank 46,638.69"
@@ -808,6 +825,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -404.28,
      "detail": "GL cash 48,938.31 vs bank 48,534.03"
@@ -842,6 +860,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -951.21,
      "detail": "GL cash 47,665.72 vs bank 46,714.51"
@@ -878,6 +897,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -375.87,
      "detail": "GL cash 38,594.53 vs bank 38,218.66"
@@ -912,6 +932,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1962.95,
      "detail": "GL cash 82,405.80 vs bank 80,442.85"
@@ -947,6 +968,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1220.01,
      "detail": "GL cash 74,264.85 vs bank 73,044.84"
@@ -983,6 +1005,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1803.07,
      "detail": "GL cash 77,644.86 vs bank 75,841.79"
@@ -1017,6 +1040,7 @@
    "findings": [
     {
      "type": "balance_mismatch",
+     "severity": "hold",
      "ref": "cash",
      "amount": -1137.32,
      "detail": "GL cash 75,689.92 vs bank 74,552.60"

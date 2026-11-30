@@ -83,6 +83,7 @@
    "findings": [
     {
      "type": "delinquency_rise",
+     "severity": "note",
      "ref": "90+",
      "amount": 2387.06,
      "detail": "Balances over 90 days rose from 2320.11 to 4707.17 (102.9%)"
@@ -141,6 +142,7 @@
    "findings": [
     {
      "type": "duplicate_payment",
+     "severity": "hold",
      "ref": "BA202609-020",
      "amount": -696.73,
      "detail": "BlueWave Pool Care invoice 35394 paid on 2026-09-08 (6625) and again on 2026-09-23 (6629), 696.73 each"
@@ -205,6 +207,7 @@
    "findings": [
     {
      "type": "unrecorded_bank_item",
+     "severity": "hold",
      "ref": "POSITIVE PAY SERVICE FEE",
      "amount": -45.0,
      "detail": "On the bank statement 2026-10-25 but not in the books: POSITIVE PAY SERVICE FEE -45.00"
@@ -378,6 +381,7 @@
    "findings": [
     {
      "type": "unapproved_vendor",
+     "severity": "hold",
      "ref": "CE202609-018",
      "amount": -562.47,
      "detail": "J&R General Contracting is not on the approved vendor list (562.47, Gate repair)"
@@ -444,6 +448,7 @@
    "findings": [
     {
      "type": "budget_variance",
+     "severity": "note",
      "ref": "Repairs & Maintenance",
      "amount": 1436.85,
      "detail": "Repairs & Maintenance 2666.85 against a budget of 1230.00, over by 1436.85 (116.8%)"
@@ -504,6 +509,7 @@
    "findings": [
     {
      "type": "transposition",
+     "severity": "hold",
      "ref": "CE202611-011",
      "amount": -90.0,
      "detail": "Check 8181 to Allpro Building Maintenance is booked at 567.17 but cleared the bank at 657.17"
@@ -577,12 +583,14 @@
    "findings": [
     {
      "type": "unrecorded_bank_item",
+     "severity": "hold",
      "ref": "RETURNED ITEM FEE",
      "amount": -25.0,
      "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM FEE -25.00"
     },
     {
      "type": "unrecorded_bank_item",
+     "severity": "hold",
      "ref": "RETURNED ITEM NSF CHK UNIT 14B",
      "amount": -410.0,
      "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM NSF CHK UNIT 14B -410.00"
@@ -717,6 +725,7 @@
    "findings": [
     {
      "type": "budget_variance",
+     "severity": "note",
      "ref": "Repairs & Maintenance",
      "amount": 6767.0,
      "detail": "Repairs & Maintenance 8197.00 against a budget of 1430.00, over by 6767.00 (473.2%)"
@@ -777,6 +786,7 @@
    "findings": [
     {
      "type": "delinquency_rise",
+     "severity": "note",
      "ref": "90+",
      "amount": 1831.66,
      "detail": "Balances over 90 days rose from 2052.38 to 3884.04 (89.2%)"
@@ -894,6 +904,7 @@
    "findings": [
     {
      "type": "budget_variance",
+     "severity": "note",
      "ref": "Water & Sewer",
      "amount": 1395.97,
      "detail": "Water & Sewer 2535.97 against a budget of 1140.00, over by 1395.97 (122.5%)"
@@ -1011,6 +1022,7 @@
    "findings": [
     {
      "type": "unapproved_vendor",
+     "severity": "hold",
      "ref": "RI202611-018",
      "amount": -560.51,
      "detail": "J&R General Contracting is not on the approved vendor list (560.51, Gate repair)"
@@ -1075,6 +1087,7 @@
    "findings": [
     {
      "type": "reserve_transfer_missing",
+     "severity": "hold",
      "ref": "Reserve Contribution",
      "amount": 3900.0,
      "detail": "Budget calls for 3900.00 to the reserve account this month; 0.00 was transferred"
@@ -1247,6 +1260,7 @@
    "findings": [
     {
      "type": "budget_variance",
+     "severity": "note",
      "ref": "Repairs & Maintenance",
      "amount": 6559.65,
      "detail": "Repairs & Maintenance 7919.65 against a budget of 1360.00, over by 6559.65 (482.3%)"
@@ -1366,6 +1380,7 @@
    "findings": [
     {
      "type": "budget_variance",
+     "severity": "note",
      "ref": "Landscaping",
      "amount": 1898.67,
      "detail": "Landscaping 5258.67 against a budget of 3360.00, over by 1898.67 (56.5%)"
@@ -1434,12 +1449,14 @@
    "findings": [
     {
      "type": "duplicate_payment",
+     "severity": "hold",
      "ref": "WI202610-020",
      "amount": -764.44,
      "detail": "BlueWave Pool Care invoice 44117 paid on 2026-10-08 (4554) and again on 2026-10-23 (4558), 764.44 each"
     },
     {
      "type": "budget_variance",
+     "severity": "note",
      "ref": "Pool Service",
      "amount": 843.32,
      "detail": "Pool Service 2293.32 against a budget of 1450.00, over by 843.32 (58.2%)"
