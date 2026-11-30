@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 1,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Willow Creek's November books are in good shape. The bank reconciliation ties at $75,689.92, and there are no rule findings. None of the listed operating payments are reserve projects, and no budget lines are flagged. The one item for your attention is the 90+ day delinquency balance, which is $2,365.64, up from $2,347.01 last month. Please decide whether collection follow-up is needed before the packet goes to the board."
+ },
+ "input_tokens": 2141,
+ "output_tokens": 338,
+ "cost_usd": 0.01532,
+ "latency_s": 5.12
+}

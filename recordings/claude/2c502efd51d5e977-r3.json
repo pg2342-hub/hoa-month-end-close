@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Stonegate's September 2026 books show nothing that needs your action before the packet goes out. The bank reconciliation ties at 48938.31. None of the listed operating payments funds a reserve-study replacement project. No budget line is flagged and there are no rule findings. The 90+ day delinquency balance is 1881.02, against 1882.4 last month, so it is essentially unchanged. You may want to confirm collection follow-up on those accounts is underway."
+ },
+ "input_tokens": 2142,
+ "output_tokens": 306,
+ "cost_usd": 0.01469,
+ "latency_s": 4.33
+}

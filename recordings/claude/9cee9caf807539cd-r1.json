@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 1,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Before the packet goes out, the August bank reconciliation needs two entries, both on the 2026-08-22 statement: the $410.00 returned NSF check from Unit 14B and the $25.00 returned item fee. The Unit 14B payment should go back onto the owner's ledger, with any NSF charge applied per policy. No operating payments were reserve projects, and no budget lines were flagged. 90+ day aging is $2,090.45, versus $2,099.85 prior."
+ },
+ "input_tokens": 2365,
+ "output_tokens": 592,
+ "cost_usd": 0.0213,
+ "latency_s": 5.74
+}

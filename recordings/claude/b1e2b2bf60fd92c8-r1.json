@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 1,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Action needed: the budgeted reserve contribution of $3,900.00 was not transferred to the reserve account for August; $0.00 moved. Please arrange the transfer or document why it was skipped before the packet goes out. The bank reconciliation ties, no operating payments went to reserve-study projects, and no budget lines are flagged. The 90+ day delinquency balance is $1,687.77, up from $1,662.87, so collections follow-up may be worth a look."
+ },
+ "input_tokens": 2234,
+ "output_tokens": 385,
+ "cost_usd": 0.01664,
+ "latency_s": 4.86
+}

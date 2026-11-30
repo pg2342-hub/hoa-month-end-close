@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "No reserve projects were paid from operating, and no budget lines need a variance note. Before the packet goes out, the reconciliation still needs entries. Check 8181 to Allpro Building Maintenance (CE202611-011) is booked at 567.17 but cleared the bank at 657.17. Please confirm the correct amount and post the 90.0 correction. Adjusted bank and book agree at 44283.82 once entries post. The 90+ day aging rose from 1540.4 to 1561.18 and may warrant collection follow-up."
+ },
+ "input_tokens": 2176,
+ "output_tokens": 370,
+ "cost_usd": 0.0161,
+ "latency_s": 4.47
+}

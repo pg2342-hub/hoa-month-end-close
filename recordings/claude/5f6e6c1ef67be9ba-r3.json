@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Bayview Terrace's August reconciliation ties at 57580.93. No operating payment this month funds a reserve-study replacement, and no budget line is flagged over budget. One item needs your action before the packet goes out: balances over 90 days rose from 2320.11 to 4707.17, up 2387.06 (102.9%). Please review the delinquent accounts and confirm the collection steps under the association's policy, so the board sees a plan alongside the rise."
+ },
+ "input_tokens": 2227,
+ "output_tokens": 270,
+ "cost_usd": 0.01431,
+ "latency_s": 3.58
+}

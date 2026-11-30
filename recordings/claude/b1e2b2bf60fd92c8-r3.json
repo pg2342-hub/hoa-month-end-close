@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Stonegate's August books tie at 47686.69. One item needs your action before the packet goes out: the budgeted 3900.00 reserve contribution was not transferred, and 0.00 moved to the reserve account. Please arrange the transfer or prepare an explanation for the board. No operating payments went to reserve projects, and no budget lines need variance notes. 90+ day delinquencies are 1687.77, up from 1662.87, so collections may warrant a look."
+ },
+ "input_tokens": 2234,
+ "output_tokens": 456,
+ "cost_usd": 0.01806,
+ "latency_s": 4.72
+}

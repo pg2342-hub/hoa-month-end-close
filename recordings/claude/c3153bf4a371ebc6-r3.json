@@ -1,0 +1,18 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [
+   {
+    "line": "Water & Sewer",
+    "note": "Water & Sewer ran over because County Water Utility sent a supplemental bill of $1,322.79 (invoice 55579) for an irrigation main leak on meter 4471, covering 9/2 to 9/18. That bill came on top of the regular common area water and sewer bill of $1,213.18 (invoice 45193). It is a separate leak charge, not a duplicate payment."
+   }
+  ],
+  "manager_summary": "Water & Sewer is over by $1,395.97, driven by County Water Utility's $1,322.79 supplemental leak bill on meter 4471. Before the packet goes out, please confirm the irrigation main leak has been repaired and ask the utility whether a leak adjustment or credit is available. The bill is dated 9/14 but covers usage through 9/18, so that date range should be checked too. The 90+ day balance rose from $1,240.51 to $1,294.40, so delinquent accounts need follow-up."
+ },
+ "input_tokens": 2464,
+ "output_tokens": 668,
+ "cost_usd": 0.02322,
+ "latency_s": 6.73
+}

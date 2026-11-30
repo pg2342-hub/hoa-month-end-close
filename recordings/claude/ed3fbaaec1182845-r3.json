@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Harbor Point's September 2026 books need no corrective action before the packet goes out. The bank reconciliation ties at $54,881.57 with no unexplained difference. No rule findings were raised, no budget lines were flagged, and no operating payments were for reserve projects. Two items are worth a glance: the 90+ day delinquency balance is $2,125.98, down from $2,211.62, so collections follow-up may still be warranted. Administrative ran 13.1% over budget, below the flag threshold."
+ },
+ "input_tokens": 2143,
+ "output_tokens": 340,
+ "cost_usd": 0.01537,
+ "latency_s": 3.94
+}

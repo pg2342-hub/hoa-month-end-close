@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 1,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Before the August packet for Bayview Terrace goes out, please review the delinquency rise. Balances over 90 days rose from 2320.11 to 4707.17, up 102.9%, an increase of 2387.06. Confirm which accounts drove it and whether collection steps or board notice are needed. The bank reconciliation ties at 57580.93. No operating payments paid for reserve projects, and no budget lines need variance notes."
+ },
+ "input_tokens": 2227,
+ "output_tokens": 257,
+ "cost_usd": 0.01405,
+ "latency_s": 3.41
+}

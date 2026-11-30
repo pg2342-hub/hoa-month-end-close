@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 2,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Cedar Hollow's August 2026 books are in good shape for the packet. The bank reconciliation ties at 44104.81. No operating payments went to reserve-study replacement projects. No budget lines are flagged over budget, and there are no rule exceptions to resolve. The 90+ day delinquency is 1318.93, down from 1350.34. You may want to confirm collection follow-up on those accounts. Otherwise, nothing needs your action before the packet goes out."
+ },
+ "input_tokens": 2082,
+ "output_tokens": 278,
+ "cost_usd": 0.01389,
+ "latency_s": 3.61
+}

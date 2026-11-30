@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 2,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Bayview Terrace's November books need no corrective action before the packet goes out. The bank reconciliation ties at 58542.86, and no budget lines are flagged. The listed operating payments are all routine: landscaping, water and sewer, insurance installment and management fee. None is a reserve project. One item to watch: 90+ day delinquencies fell to 2253.57 from 2410.13, but collections follow-up on those balances should continue."
+ },
+ "input_tokens": 2144,
+ "output_tokens": 271,
+ "cost_usd": 0.014,
+ "latency_s": 3.49
+}

@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Cedar Hollow, August 2026: the bank reconciliation ties at 44104.81 with no unexplained difference, and the rules found nothing. All four listed operating payments are routine: grounds maintenance, water and sewer, the insurance installment, and the management fee. None is a reserve-study project, and no budget line is flagged. The 90+ day balance is 1318.93, down from 1350.34. Please confirm the collections follow-up is continuing. Otherwise the packet is ready for your approval."
+ },
+ "input_tokens": 2082,
+ "output_tokens": 323,
+ "cost_usd": 0.01479,
+ "latency_s": 3.82
+}

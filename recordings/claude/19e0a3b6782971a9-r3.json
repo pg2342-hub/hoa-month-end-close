@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Before the packet goes out, please review the rise in 90+ day delinquencies. Those balances increased from $2,052.38 to $3,884.04, up $1,831.66 (89.2%). Confirm which owners are behind and what collection steps are underway. The bank reconciliation ties at $60,575.07. None of November's listed operating payments are reserve-study projects. No budget lines were flagged over budget."
+ },
+ "input_tokens": 2226,
+ "output_tokens": 294,
+ "cost_usd": 0.01478,
+ "latency_s": 3.82
+}

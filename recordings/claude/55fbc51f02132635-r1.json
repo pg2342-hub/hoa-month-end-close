@@ -1,0 +1,24 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 1,
+ "reply": {
+  "reserve_fund_findings": [
+   {
+    "txn_id": "HA202610-020",
+    "component": "Bldg C roof replacement",
+    "reason": "Summit Roofing Inc was paid $6,777.49 from operating cash, coded to Repairs & Maintenance. The memo calls it a 30% deposit on the Building C roof replacement under reserve study item R-14, approved by the board 9/18. This is a reserve-study replacement project, not a routine repair, so it should be funded from the reserve fund."
+   }
+  ],
+  "variance_notes": [
+   {
+    "line": "Repairs & Maintenance",
+    "note": "Most of this overage comes from the $6,777.49 Summit Roofing deposit for the Building C roof replacement (reserve study item R-14). That payment was charged to operating Repairs & Maintenance and belongs in the reserve fund, so it does not reflect overspending on routine repairs. The line's other activity is Allpro Building Maintenance's common area work orders of $780.73 and $638.78."
+   }
+  ],
+  "manager_summary": "Before the packet goes out, have the $6,777.49 Summit Roofing deposit (HA202610-020, Bldg C roof, reserve item R-14) moved from operating Repairs & Maintenance to the reserve fund. Also decide whether operating should be reimbursed from reserves. That entry drives the flagged Repairs & Maintenance variance of $6,767.00, which remains open until it is corrected and reviewed. The bank reconciliation ties. The 90+ day aging is $1,816.56, down from $1,928.75."
+ },
+ "input_tokens": 2654,
+ "output_tokens": 756,
+ "cost_usd": 0.02574,
+ "latency_s": 7.46
+}

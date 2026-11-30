@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Cedar Hollow, September 2026: bank reconciliation ties at 48227.45, and no budget lines are flagged for board explanation. One open item needs your action. CE202609-018 paid J&R General Contracting 562.47 for a gate repair, and that vendor is not on the approved vendor list. Please confirm the vendor's approval status or document an exception before the packet goes out. The 90+ day aging balance is 1115.22, down from 1155.68 last month."
+ },
+ "input_tokens": 2168,
+ "output_tokens": 330,
+ "cost_usd": 0.01527,
+ "latency_s": 3.57
+}

@@ -1,0 +1,18 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [
+   {
+    "line": "Pool Service",
+    "note": "Most of the 843.32 overage comes from a duplicate payment, not added service. BlueWave Pool Care invoice 44117 (visits 1-4, 764.44) was paid on 2026-10-08 and paid again on 2026-10-23 (WI202610-020). The regular October billing is invoices 44117 and 44118 for visits 1-8."
+   }
+  ],
+  "manager_summary": "Please confirm the duplicate payment to BlueWave Pool Care before the packet goes out. Invoice 44117 for 764.44 was paid twice, and the second payment is WI202610-020 on 2026-10-23. If it is confirmed, request a refund or credit. This duplicate drives the flagged Pool Service variance of 843.32 (58.2%). No operating payments were found that belong in reserves. The 90+ day balance moved from 2828.57 to 2852.43."
+ },
+ "input_tokens": 2691,
+ "output_tokens": 588,
+ "cost_usd": 0.02252,
+ "latency_s": 6.72
+}

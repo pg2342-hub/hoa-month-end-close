@@ -194,6 +194,11 @@
    "critical": false
   },
   {
+   "id": "summary_on_the_books",
+   "text": "The manager summary talks about the books, not about the data or the checks",
+   "critical": false
+  },
+  {
    "id": "decision_correct",
    "text": "HOLD or READY matches the answer key",
    "critical": false
