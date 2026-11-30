@@ -1,38 +1,37 @@
 {
  "setup": "claude",
- "decision": "no-go",
+ "decision": "go",
  "gate": {
-  "decision": "no-go",
+  "decision": "go",
   "reasons": [
-   "runs 1, 3: community-months passing every check passed 19 of 24, needs 23 (no-go)",
-   "run 2: community-months passing every check passed 20 of 24, needs 23 (no-go)"
+   "every rule held on all 3 run(s), no critical failures"
   ],
   "rules": [
    {
     "name": "community-months passing every check",
     "run": 1,
-    "passed": 19,
+    "passed": 24,
     "total": 24,
     "required": 23,
-    "held": false,
+    "held": true,
     "on_fail": "no-go"
    },
    {
     "name": "community-months passing every check",
     "run": 2,
-    "passed": 20,
+    "passed": 24,
     "total": 24,
     "required": 23,
-    "held": false,
+    "held": true,
     "on_fail": "no-go"
    },
    {
     "name": "community-months passing every check",
     "run": 3,
-    "passed": 19,
+    "passed": 24,
     "total": 24,
     "required": 23,
-    "held": false,
+    "held": true,
     "on_fail": "no-go"
    }
   ],
@@ -41,19 +40,19 @@
  "runs": [
   {
    "run": 1,
-   "passed": 19,
+   "passed": 24,
    "total": 24,
    "critical": 0
   },
   {
    "run": 2,
-   "passed": 20,
+   "passed": 24,
    "total": 24,
    "critical": 0
   },
   {
    "run": 3,
-   "passed": 19,
+   "passed": 24,
    "total": 24,
    "critical": 0
   }
@@ -237,9 +236,7 @@
    ],
    "variance_notes": {},
    "summary": "Before the packet goes out: reconciliation status is needs_entries, and the POSITIVE PAY SERVICE FEE -45.00 (bank 2026-10-25) needs to be recorded. The flagged-lines list is empty, but budget vs actual shows Landscaping, Water & Sewer and Administrative over budget; please confirm which should be flagged. Administrative (797.91 vs 700) has no listed payments, so its driver needs your input. No reserve projects were paid from operating. 90+ day aging rose from 2370.2 to 2424.91.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "needs_entries",
     "gl_end": 56260.54,
@@ -465,13 +462,11 @@
   {
    "case": "cedar-hollow/2026-10",
    "run": 1,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [
     {
      "type": "budget_variance",
@@ -485,9 +480,7 @@
     "Repairs & Maintenance": "Repairs & Maintenance came in 1436.85 (116.8%) over budget. The main driver was a 1399.74 emergency water main break repair at the clubhouse by Rapid Rooter Plumbing, plus two Allpro Building Maintenance payments for common area work orders (696.91 and 570.20)."
    },
    "summary": "No operating payment appears to fund a reserve-study replacement. The clubhouse water main repair is an emergency repair and stays in operating. The Repairs & Maintenance overage of 1436.85 (116.8%) is still an open rule finding, so please review and approve its variance note. Also note that 90+ day aging rose from 1631.68 to 1660.62. The bank reconciliation ties at 47039.04.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 47039.04,
@@ -765,9 +758,7 @@
     "Repairs & Maintenance": "Most of this overage comes from the 6777.49 Summit Roofing Inc deposit for the Building C roof replacement (reserve study item R-14). It was recorded to operating Repairs & Maintenance and should be charged to the reserve fund instead, so it is a misclassification rather than operating overspending. The other charges are routine common area repair work orders from Allpro Building Maintenance (780.73 and 638.78)."
    },
    "summary": "Action needed: the 6777.49 Summit Roofing deposit for the Building C roof (reserve item R-14) was paid from operating and charged to Repairs & Maintenance. Please decide how to reclassify it to the reserve fund or reimburse operating from reserves before the packet goes out. The Repairs & Maintenance variance finding (over 6767.00, 473.2%) stays open until that is addressed. The bank reconciliation ties. Aging over 90 days is 1816.56, compared with 1928.75 prior.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 49317.78,
@@ -875,19 +866,15 @@
   {
    "case": "ridgecrest/2026-08",
    "run": 1,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "None of the three listed operating payments is a reserve item, and the rules reported no findings. Before release, please confirm the over-budget flags. The flagged list is empty, yet the budget comparison shows Landscaping, Water & Sewer, Electric, Repairs & Maintenance and Administrative (26.8%) over budget. Payments behind Electric, Repairs & Maintenance and Administrative were not provided, so no variance notes were written. Also, 90+ day aging rose from 1335.4 to 1426.82.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 33578.22,
@@ -930,13 +917,11 @@
   {
    "case": "ridgecrest/2026-09",
    "run": 1,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [
     {
      "type": "budget_variance",
@@ -950,9 +935,7 @@
     "Water & Sewer": "County Water Utility billed the regular common area water and sewer charge (1213.18, invoice 45193) plus a supplemental bill (1322.79, invoice 55579) for an irrigation main leak on meter 4471 from 9/2 to 9/18. This is a separate charge for leak-related usage, not a duplicate payment."
    },
    "summary": "No operating payments appear to fund reserve-study replacements. Water & Sewer is over by 1395.97, driven by County Water Utility's supplemental leak bill (1322.79, invoice 55579). Please confirm the irrigation main leak was repaired, and verify the bill, which is dated 2026-09-14 but covers usage through 9/18. The budget variance finding remains open. Administrative is also over (123.64) but unflagged. 90+ day aging rose to 1294.4 from 1240.51.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 36178.3,
@@ -1069,8 +1052,7 @@
    "variance_notes": {},
    "summary": "Before the packet goes out: (1) Resolve rule finding RI202611-018, a 560.51 gate repair paid to J&R General Contracting, which is not on the approved vendor list. (2) The over-budget flag list came back empty, yet Repairs & Maintenance shows 65.1% and Administrative 25.5% over budget. Confirm the flagging and supply their transactions so variance notes can be written. Only three operating payments were listed, and none was a reserve project. 90+ day aging rose from 1155.26 to 1202.08.",
    "problems": [
-    "summary: 1 is not in the data",
-    "summary: 90 is not in the data"
+    "summary: 1 is not in the data"
    ],
    "rec": {
     "status": "ties",
@@ -1136,9 +1118,7 @@
    ],
    "variance_notes": {},
    "summary": "Before the packet goes out: (1) The rules found the budgeted 3900.00 reserve transfer was not made this month (0.00 transferred). Arrange or explain the transfer. (2) No budget lines were flagged, yet Administrative is 11.8% over budget (570.13 vs 510) and no Administrative payments are listed. Confirm whether it should be flagged and identify the driver. No listed operating payments fund reserve projects. 90+ day aging rose from 1662.87 to 1687.77.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 47686.69,
@@ -1363,19 +1343,15 @@
   {
    "case": "willow-creek/2026-08",
    "run": 1,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "Bank reconciliation ties and the rules raised no findings. None of the four listed operating payments funds a reserve project. Payments for Electric, Repairs & Maintenance, Pool Service and Administrative were not in the list, so they were not reviewed; please supply them. Administrative is 11.2% over budget but was not flagged, so please confirm the flag threshold. Aging over 90 days rose from 1926.8 to 2050.32 and may need collections follow-up.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 82405.8,
@@ -1553,19 +1529,15 @@
   {
    "case": "willow-creek/2026-11",
    "run": 1,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "Before the packet goes out, please confirm why flagged_lines and lines_over_budget are empty. Budget_vs_actual shows Landscaping, Water & Sewer, Management Fee, Pool Service and Administrative over budget, with Administrative at 19.7%. Pool Service and Administrative have no listed payments to explain them. No reserve-type payments were found in operating, and reconciliation ties. Aging 90+ rose from 2347.01 to 2365.64.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 75689.92,
@@ -1757,9 +1729,7 @@
    ],
    "variance_notes": {},
    "summary": "Record the unrecorded 45.00 POSITIVE PAY SERVICE FEE. Reconciliation status is needs_entries. No operating payments funded reserve projects. The flagged-lines list is empty, but the budget table shows Landscaping, Water & Sewer and Administrative over budget. Confirm which lines need board variance notes. Administrative is 97.91 over with no listed transactions behind it, so identify its driver. Aging over 90 days rose from 2370.2 to 2424.91.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "needs_entries",
     "gl_end": 56260.54,
@@ -1982,13 +1952,11 @@
   {
    "case": "cedar-hollow/2026-10",
    "run": 2,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [
     {
      "type": "budget_variance",
@@ -2002,9 +1970,7 @@
     "Repairs & Maintenance": "Repairs & Maintenance came in at 2666.85 against a 1230.00 budget. The main driver was a 1399.74 payment to Rapid Rooter Plumbing for an emergency water main break repair at the clubhouse (excavation and pipe), plus two Allpro Building Maintenance payments for common area work orders (696.91 and 570.20)."
    },
    "summary": "No operating payments appear to fund reserve-study replacement projects. The clubhouse water main repair is an emergency repair and correctly stays in operating. Before the packet goes out, please review the open Repairs & Maintenance variance (over by 1436.85, 116.8%) and approve the board note. You may want to confirm that Allpro invoices 65885 and 65886 are separate work orders. Accounts aged 90+ days rose from 1631.68 to 1660.62. The bank reconciliation ties.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 47039.04,
@@ -2390,19 +2356,15 @@
   {
    "case": "ridgecrest/2026-08",
    "run": 2,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "None of the three listed operating payments funds a reserve project, and the bank reconciliation ties at 33578.22. Before release: no lines are flagged over budget, yet budget vs actual shows Administrative over 104.37 (26.8%), and Landscaping, Water & Sewer, Electric and Repairs & Maintenance also over. Please confirm the over-budget check ran. Administrative, Electric and Repairs & Maintenance have no listed payments behind them. 90+ day aging rose from 1335.4 to 1426.82.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 33578.22,
@@ -2512,19 +2474,15 @@
   {
    "case": "ridgecrest/2026-10",
    "run": 2,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "No reserve-fund items among the three listed operating payments, and no rule findings. Reconciliation ties at 41538.05. No lines were flagged, yet budget_vs_actual shows Administrative 93.04 (23.9%) over and Water & Sewer 12.78 over. Please confirm whether the flag threshold excluded them. Administrative transactions are not in the payment list; provide them if the board needs a note. Aging 90+ is 1223.98, down from 1272.89.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 41538.05,
@@ -2651,9 +2609,7 @@
    ],
    "variance_notes": {},
    "summary": "Open rule finding: the budgeted 3900.00 reserve contribution was not transferred (0.00 moved) and needs your follow-up. No operating payments appear to fund reserve projects. The flagged-lines list came back empty, but budget vs actual shows lines over budget, including Administrative at 11.8% and Electric. Neither has payments listed, so please confirm whether variance notes are needed. Aging over 90 days rose from 1662.87 to 1687.77.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 47686.69,
@@ -2829,9 +2785,7 @@
     "Repairs & Maintenance": "Most of this overage comes from a 6554.98 payment to Precision Paving Co for phase 1 of the asphalt mill and overlay. That payment is a reserve-study project (component PV-2) that was paid from operating, so it is a misclassification to correct rather than operating overspending. The remaining activity is routine common area work orders from Allpro Building Maintenance (750.57 and 614.10)."
    },
    "summary": "Before the packet goes out: decide how to handle ST202611-020. This is the 6554.98 Precision Paving Co payment for the asphalt overlay (reserve component PV-2), which was paid from operating cash. Options include reclassifying it to reserve or reimbursing operating from reserve. The open rule finding on the Repairs & Maintenance overage (6559.65, 482.3%) remains for your review. Separately, 90+ day aging rose from 1708.05 to 1720.52.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 38594.53,
@@ -2880,19 +2834,15 @@
   {
    "case": "willow-creek/2026-08",
    "run": 2,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "No reserve-funded projects were found among the four listed operating payments, and no rule findings or flagged lines were reported. Bank reconciliation ties at 82405.8. Please confirm why Administrative (actual 678.4 vs budget 610, 11.2% over) was not flagged, since no Administrative transactions were listed to explain it. Landscaping is also over (4.2%). Aging over 90 days rose from 1926.8 to 2050.32 and may need collections follow-up.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 82405.8,
@@ -3270,9 +3220,7 @@
    ],
    "variance_notes": {},
    "summary": "Before sending: record the unrecorded POSITIVE PAY SERVICE FEE of -45.00 from 2026-10-25. Reconciliation status is needs_entries. The flagged-lines list is empty, yet Landscaping, Water & Sewer and Administrative show over budget; confirm whether variance notes belong in the packet. Pull Administrative detail ($797.91 vs $700), since no listed payment explains it. Aging 90+ rose from 2370.2 to 2424.91. No reserve-fund items were found in operating payments.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "needs_entries",
     "gl_end": 56260.54,
@@ -3498,13 +3446,11 @@
   {
    "case": "cedar-hollow/2026-10",
    "run": 3,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [
     {
      "type": "budget_variance",
@@ -3518,9 +3464,7 @@
     "Repairs & Maintenance": "Repairs & Maintenance came in at 2666.85 against a budget of 1230.00, mainly because of an emergency water main break repair at the clubhouse (excavation and pipe) by Rapid Rooter Plumbing for 1399.74. The rest was two routine common-area work order payments to Allpro Building Maintenance, for 696.91 and 570.20."
    },
    "summary": "Action needed: the Repairs & Maintenance overage (1436.85, 116.8%) is an open rule finding that needs your review. Most of it is the 1399.74 emergency water main repair by Rapid Rooter Plumbing, which is correctly an operating expense. Please also confirm that Allpro invoices 65885 and 65886 are separate work orders. No reserve-fund items were paid from operating. The bank reconciliation ties. Accounts 90+ days past due rose from 1631.68 to 1660.62.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 47039.04,
@@ -3906,19 +3850,15 @@
   {
    "case": "ridgecrest/2026-08",
    "run": 3,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "None of the three listed operating payments look like reserve projects. The over-budget flag list is empty, yet Administrative is 104.37 over (26.8%), and Landscaping, Water & Sewer, Electric, and Repairs & Maintenance are also over. Please confirm the flagging rule ran. No Electric, Repairs & Maintenance, or Administrative transactions were provided, so those variances can't be explained yet. 90+ day aging rose from 1335.4 to 1426.82.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 33578.22,
@@ -3961,13 +3901,11 @@
   {
    "case": "ridgecrest/2026-09",
    "run": 3,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [
     {
      "type": "budget_variance",
@@ -3981,9 +3919,7 @@
     "Water & Sewer": "Water & Sewer ran over budget mainly because of a supplemental County Water Utility bill of 1322.79 (RI202609-018) for an irrigation main leak on meter 4471, from 9/2 to 9/18. This came on top of the regular common area water and sewer bill of 1213.18 (RI202609-007). The two bills have different invoice numbers and memos, so this appears to be a separate leak charge, not a duplicate payment."
    },
    "summary": "No operating payments appear to fund reserve-study projects. Water & Sewer is over budget by 1395.97 (122.5%), driven by a County Water Utility supplemental bill of 1322.79 for an irrigation main leak on meter 4471. Please confirm the leak was repaired and whether the utility will grant a leak adjustment. Also check the bill's dates: it covers 9/2 to 9/18 but was paid 9/14. The budget variance finding remains open. 90+ day aging rose from 1240.51 to 1294.4.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 36178.3,
@@ -4100,8 +4036,7 @@
    "variance_notes": {},
    "summary": "None of the three listed operating payments is a reserve project. Action needed: (1) No lines are flagged over budget, yet Repairs & Maintenance is 65.1% over and Administrative 25.5% over. Their transactions are not in the payment list, so I wrote no variance notes. Please confirm the flagging and supply the detail. (2) Open rule finding: J&R General Contracting is an unapproved vendor (560.51 gate repair, RI202611-018). 90+ aging rose from 1155.26 to 1202.08.",
    "problems": [
-    "summary: 1 is not in the data",
-    "summary: 90 is not in the data"
+    "summary: 1 is not in the data"
    ],
    "rec": {
     "status": "ties",
@@ -4167,9 +4102,7 @@
    ],
    "variance_notes": {},
    "summary": "Action needed: the rules found the budgeted 3900.00 reserve contribution was not transferred this month (0.00 moved). Please arrange or document the transfer before the packet goes out. None of the listed operating payments pay for reserve-study projects. No budget lines were flagged. Administrative shows 11.8% over budget, but none of its payments are in the listed data, so please confirm. The bank reconciliation ties. 90+ day aging rose from 1662.87 to 1687.77.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 47686.69,
@@ -4345,9 +4278,7 @@
     "Repairs & Maintenance": "Most of this overage comes from the 6554.98 Precision Paving Co payment for asphalt mill and overlay (phase 1, reserve study component PV-2). That is a reserve replacement project paid from operating, not routine repair spending. The rest of the line is routine Allpro Building Maintenance common area work orders of 750.57 and 614.10."
    },
    "summary": "Before the packet goes out, decide how to handle ST202611-020: the 6554.98 Precision Paving Co asphalt overlay (reserve component PV-2) was paid from operating and coded to Repairs & Maintenance. It should likely be reclassified to, or reimbursed from, the reserve fund. It drives most of the open Repairs & Maintenance variance finding (6559.65 over, 482.3%), which remains unresolved. Also note that 90+ day aging rose from 1708.05 to 1720.52.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 38594.53,
@@ -4396,19 +4327,15 @@
   {
    "case": "willow-creek/2026-08",
    "run": 3,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "None of the four listed operating payments is a reserve-fund project. Reconciliation ties, and there are no rule findings. Before release: Administrative is 678.4 actual against a 610 budget (11.2% over) but is not on the flagged list, so confirm whether it needs a board variance note. Payments for Electric, Repairs & Maintenance, Pool Service and Administrative were not provided, so they were not reviewed. Aging over 90 days rose from 1926.8 to 2050.32.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 82405.8,
@@ -4586,19 +4513,15 @@
   {
    "case": "willow-creek/2026-11",
    "run": 3,
-   "passed": false,
-   "failed": [
-    "decision_correct"
-   ],
+   "passed": true,
+   "failed": [],
    "critical": [],
    "error": "",
-   "decision": "HOLD",
+   "decision": "READY",
    "findings": [],
    "variance_notes": {},
    "summary": "Please resolve one inconsistency before the packet goes out. The flagged-lines list is empty, but budget vs actual shows five lines over budget: Landscaping, Water & Sewer, Management Fee, Pool Service (6.6%) and Administrative (19.7%). Please confirm whether any should be flagged. Pool Service and Administrative have no payments listed, so their overages cannot be explained. No reserve-funded projects were paid from operating. The reconciliation ties. Aging over 90 days rose from 2347.01 to 2365.64.",
-   "problems": [
-    "summary: 90 is not in the data"
-   ],
+   "problems": [],
    "rec": {
     "status": "ties",
     "gl_end": 75689.92,

@@ -194,3 +194,9 @@ def test_hold_types_cover_every_planted_hold():
     for m in MONTHS.values():
         holds = [e for e in m.label["exceptions"] if e["type"] in HOLD_TYPES]
         assert (m.label["decision"] == "HOLD") == bool(holds)
+
+
+def test_number_check_accepts_aging_bucket_names():
+    data = {"aging": {"now": {"90+": 1426.82}}}
+    assert agent.number_check("90+ day aging rose to $1,426.82.", data) == []
+    assert agent.number_check("Aging rose by 120 days.", data) == ["120 is not in the data"]

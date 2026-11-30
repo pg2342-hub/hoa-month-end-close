@@ -120,7 +120,8 @@ def _numbers_in(obj: Any, out: set[float]) -> None:
     if isinstance(obj, (int, float)):
         out.add(abs(float(obj)))
     elif isinstance(obj, dict):
-        for v in obj.values():
+        for k, v in obj.items():
+            _numbers_in(str(k), out)  # bucket names such as "90+" are figures too
             _numbers_in(v, out)
     elif isinstance(obj, list):
         for v in obj:

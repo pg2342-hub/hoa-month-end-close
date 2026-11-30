@@ -5,7 +5,6 @@
 ## For the manager before sending
 
 - **Reserve project paid from operating.** Summit Roofing Inc 6,777.49 (Building C roof replacement) looks like a reserve project paid from operating: Summit Roofing Inc was paid 6777.49 from operating cash for a 30% deposit on the Building C roof replacement. The memo cites reserve study item R-14 and board approval on 9/18. This is a reserve-study replacement project, not a routine or emergency repair, so it should be funded from the reserve fund rather than charged to operating Repairs & Maintenance.
-- **Draft check.** summary: 90 is not in the data
 
 ## Summary
 

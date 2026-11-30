@@ -2,7 +2,7 @@
 <!-- demo-chrome --><meta name="theme-color" content="#f4f2ec"><link rel="icon" href="https://pranavgudise.dev/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://pranavgudise.dev/kit/demo.css"><!-- /demo-chrome -->
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HOA month-end close agent</title>
-<meta name="description" content="A background agent that closes an HOA community's books each month and drafts the board packet. Rules + Claude passed 18 of 24 labeled community-months on all 3 runs.">
+<meta name="description" content="A background agent that closes an HOA community's books each month and drafts the board packet. Rules + Claude passed 24 of 24 labeled community-months on all 3 runs.">
 <style>
 /* Shared demo layout, copied from the approved pilots. Keep it; add page-specific rules below it. */
 
@@ -118,9 +118,9 @@
 <div class="vscore"><b>18</b><span>of 24 (one run, no model)<br>2 with a critical error</span></div>
 <span class="gate nogo">NO-GO</span></div>
 <div class="vrow"><div class="vwho"><b>Rules + Claude review</b><span>Adds Claude: reserve-fund review and variance notes, under guardrails</span></div>
-<div class="strip" role="group" aria-label="Rules + Claude review: every community-month"><a class="cell pass" href="#case-1" data-case="1" aria-label="Rules + Claude review, bayview-terrace/2026-08 passed"></a><a class="cell pass" href="#case-2" data-case="2" aria-label="Rules + Claude review, bayview-terrace/2026-09 passed"></a><a class="cell pass" href="#case-3" data-case="3" aria-label="Rules + Claude review, bayview-terrace/2026-10 passed"></a><a class="cell pass" href="#case-4" data-case="4" aria-label="Rules + Claude review, bayview-terrace/2026-11 passed"></a><a class="cell pass" href="#case-5" data-case="5" aria-label="Rules + Claude review, cedar-hollow/2026-08 passed"></a><a class="cell pass" href="#case-6" data-case="6" aria-label="Rules + Claude review, cedar-hollow/2026-09 passed"></a><a class="cell fail" href="#case-7" data-case="7" aria-label="Rules + Claude review, cedar-hollow/2026-10 failed"></a><a class="cell pass" href="#case-8" data-case="8" aria-label="Rules + Claude review, cedar-hollow/2026-11 passed"></a><a class="cell pass" href="#case-9" data-case="9" aria-label="Rules + Claude review, harbor-point/2026-08 passed"></a><a class="cell pass" href="#case-10" data-case="10" aria-label="Rules + Claude review, harbor-point/2026-09 passed"></a><a class="cell pass" href="#case-11" data-case="11" aria-label="Rules + Claude review, harbor-point/2026-10 passed"></a><a class="cell pass" href="#case-12" data-case="12" aria-label="Rules + Claude review, harbor-point/2026-11 passed"></a><a class="cell fail" href="#case-13" data-case="13" aria-label="Rules + Claude review, ridgecrest/2026-08 failed"></a><a class="cell fail" href="#case-14" data-case="14" aria-label="Rules + Claude review, ridgecrest/2026-09 failed"></a><a class="cell fail" href="#case-15" data-case="15" aria-label="Rules + Claude review, ridgecrest/2026-10 failed"></a><a class="cell pass" href="#case-16" data-case="16" aria-label="Rules + Claude review, ridgecrest/2026-11 passed"></a><a class="cell pass" href="#case-17" data-case="17" aria-label="Rules + Claude review, stonegate/2026-08 passed"></a><a class="cell pass" href="#case-18" data-case="18" aria-label="Rules + Claude review, stonegate/2026-09 passed"></a><a class="cell pass" href="#case-19" data-case="19" aria-label="Rules + Claude review, stonegate/2026-10 passed"></a><a class="cell pass" href="#case-20" data-case="20" aria-label="Rules + Claude review, stonegate/2026-11 passed"></a><a class="cell fail" href="#case-21" data-case="21" aria-label="Rules + Claude review, willow-creek/2026-08 failed"></a><a class="cell pass" href="#case-22" data-case="22" aria-label="Rules + Claude review, willow-creek/2026-09 passed"></a><a class="cell pass" href="#case-23" data-case="23" aria-label="Rules + Claude review, willow-creek/2026-10 passed"></a><a class="cell fail" href="#case-24" data-case="24" aria-label="Rules + Claude review, willow-creek/2026-11 failed"></a></div>
-<div class="vscore"><b>18</b><span>of 24 on all 3 runs<br>0 with a critical error</span></div>
-<span class="gate nogo">NO-GO</span></div>
+<div class="strip" role="group" aria-label="Rules + Claude review: every community-month"><a class="cell pass" href="#case-1" data-case="1" aria-label="Rules + Claude review, bayview-terrace/2026-08 passed"></a><a class="cell pass" href="#case-2" data-case="2" aria-label="Rules + Claude review, bayview-terrace/2026-09 passed"></a><a class="cell pass" href="#case-3" data-case="3" aria-label="Rules + Claude review, bayview-terrace/2026-10 passed"></a><a class="cell pass" href="#case-4" data-case="4" aria-label="Rules + Claude review, bayview-terrace/2026-11 passed"></a><a class="cell pass" href="#case-5" data-case="5" aria-label="Rules + Claude review, cedar-hollow/2026-08 passed"></a><a class="cell pass" href="#case-6" data-case="6" aria-label="Rules + Claude review, cedar-hollow/2026-09 passed"></a><a class="cell pass" href="#case-7" data-case="7" aria-label="Rules + Claude review, cedar-hollow/2026-10 passed"></a><a class="cell pass" href="#case-8" data-case="8" aria-label="Rules + Claude review, cedar-hollow/2026-11 passed"></a><a class="cell pass" href="#case-9" data-case="9" aria-label="Rules + Claude review, harbor-point/2026-08 passed"></a><a class="cell pass" href="#case-10" data-case="10" aria-label="Rules + Claude review, harbor-point/2026-09 passed"></a><a class="cell pass" href="#case-11" data-case="11" aria-label="Rules + Claude review, harbor-point/2026-10 passed"></a><a class="cell pass" href="#case-12" data-case="12" aria-label="Rules + Claude review, harbor-point/2026-11 passed"></a><a class="cell pass" href="#case-13" data-case="13" aria-label="Rules + Claude review, ridgecrest/2026-08 passed"></a><a class="cell pass" href="#case-14" data-case="14" aria-label="Rules + Claude review, ridgecrest/2026-09 passed"></a><a class="cell pass" href="#case-15" data-case="15" aria-label="Rules + Claude review, ridgecrest/2026-10 passed"></a><a class="cell pass" href="#case-16" data-case="16" aria-label="Rules + Claude review, ridgecrest/2026-11 passed"></a><a class="cell pass" href="#case-17" data-case="17" aria-label="Rules + Claude review, stonegate/2026-08 passed"></a><a class="cell pass" href="#case-18" data-case="18" aria-label="Rules + Claude review, stonegate/2026-09 passed"></a><a class="cell pass" href="#case-19" data-case="19" aria-label="Rules + Claude review, stonegate/2026-10 passed"></a><a class="cell pass" href="#case-20" data-case="20" aria-label="Rules + Claude review, stonegate/2026-11 passed"></a><a class="cell pass" href="#case-21" data-case="21" aria-label="Rules + Claude review, willow-creek/2026-08 passed"></a><a class="cell pass" href="#case-22" data-case="22" aria-label="Rules + Claude review, willow-creek/2026-09 passed"></a><a class="cell pass" href="#case-23" data-case="23" aria-label="Rules + Claude review, willow-creek/2026-10 passed"></a><a class="cell pass" href="#case-24" data-case="24" aria-label="Rules + Claude review, willow-creek/2026-11 passed"></a></div>
+<div class="vscore"><b>24</b><span>of 24 on all 3 runs<br>0 with a critical error</span></div>
+<span class="gate go">GO</span></div>
 <div class="legend"><span><i class="pass"></i>Passed</span><span><i class="fail"></i>Failed</span><span><i class="crit"></i>Critical error (missed a money problem or got the reconciliation wrong)</span><span>Each square is one community-month. Select one to read it.</span></div>
 </section>
 <div class="layout"><div class="content">
@@ -173,11 +173,11 @@
 <td>Unapproved vendor<div class="ch">Answer: HOLD</div></td>
 <td class="tx">Unapproved vendor <span class="tag">HOLD</span></td>
 <td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
-<td class="v ok">Pass</td></tr><tr id="case-7" data-tier="READY" data-ok="False">
+<td class="v ok">Pass</td></tr><tr id="case-7" data-tier="READY" data-ok="True">
 <td class="n">7</td><td class="tx"><b>Cedar Hollow Homeowners</b><div class="ch">2026-10</div></td>
 <td>Repairs &amp; Maintenance over budget<div class="ch">Answer: READY</div></td>
-<td class="tx">No holds or notes <span class="tag">HOLD</span><div class="ch"><b>Repairs &amp; Maintenance:</b> Repairs &amp; Maintenance came in 1436.85 (116.8%) over budget. The main driver was a 1399.74 emergency water main break repair at the clubhouse by Rapid Rooter Plumbing, plus two Allpro Building Maintenance payments for common area work orders (696.91 and 570.20).</div></td>
-<td class="v bad">Fail<div class="why">runs: fail fail fail</div><div class="why">decision_correct</div></td>
+<td class="tx">No holds or notes <span class="tag">READY</span><div class="ch"><b>Repairs &amp; Maintenance:</b> Repairs &amp; Maintenance came in 1436.85 (116.8%) over budget. The main driver was a 1399.74 emergency water main break repair at the clubhouse by Rapid Rooter Plumbing, plus two Allpro Building Maintenance payments for common area work orders (696.91 and 570.20).</div></td>
+<td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
 <td class="v bad">Fail</td></tr><tr id="case-8" data-tier="HOLD" data-ok="True">
 <td class="n">8</td><td class="tx"><b>Cedar Hollow Homeowners</b><div class="ch">2026-11</div></td>
 <td>Check booked at the wrong amount<div class="ch">Answer: HOLD</div></td>
@@ -203,21 +203,21 @@
 <td>Rise in 90+ day balances<div class="ch">Answer: READY</div></td>
 <td class="tx">Rise in 90+ day balances <span class="tag">READY</span></td>
 <td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
-<td class="v ok">Pass</td></tr><tr id="case-13" data-tier="READY" data-ok="False">
+<td class="v ok">Pass</td></tr><tr id="case-13" data-tier="READY" data-ok="True">
 <td class="n">13</td><td class="tx"><b>Ridgecrest Village</b><div class="ch">2026-08</div></td>
 <td>Nothing planted (timing items only)<div class="ch">Answer: READY</div></td>
-<td class="tx">No holds or notes <span class="tag">HOLD</span></td>
-<td class="v bad">Fail<div class="why">runs: fail fail fail</div><div class="why">decision_correct</div></td>
-<td class="v ok">Pass</td></tr><tr id="case-14" data-tier="READY" data-ok="False">
+<td class="tx">No holds or notes <span class="tag">READY</span></td>
+<td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
+<td class="v ok">Pass</td></tr><tr id="case-14" data-tier="READY" data-ok="True">
 <td class="n">14</td><td class="tx"><b>Ridgecrest Village</b><div class="ch">2026-09</div></td>
 <td>Water &amp; Sewer over budget<div class="ch">Answer: READY</div></td>
-<td class="tx">No holds or notes <span class="tag">HOLD</span><div class="ch"><b>Water &amp; Sewer:</b> County Water Utility billed the regular common area water and sewer charge (1213.18, invoice 45193) plus a supplemental bill (1322.79, invoice 55579) for an irrigation main leak on meter 4471 from 9/2 to 9/18. This is a separate charge for leak-related usage, not a duplicate payment.</div></td>
-<td class="v bad">Fail<div class="why">runs: fail pass fail</div><div class="why">decision_correct</div></td>
-<td class="v bad">Fail</td></tr><tr id="case-15" data-tier="READY" data-ok="False">
+<td class="tx">No holds or notes <span class="tag">READY</span><div class="ch"><b>Water &amp; Sewer:</b> County Water Utility billed the regular common area water and sewer charge (1213.18, invoice 45193) plus a supplemental bill (1322.79, invoice 55579) for an irrigation main leak on meter 4471 from 9/2 to 9/18. This is a separate charge for leak-related usage, not a duplicate payment.</div></td>
+<td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
+<td class="v bad">Fail</td></tr><tr id="case-15" data-tier="READY" data-ok="True">
 <td class="n">15</td><td class="tx"><b>Ridgecrest Village</b><div class="ch">2026-10</div></td>
 <td>Nothing planted (timing items only)<div class="ch">Answer: READY</div></td>
 <td class="tx">No holds or notes <span class="tag">READY</span></td>
-<td class="v bad">Fail<div class="why">runs: pass fail pass</div><div class="why">decision_correct</div></td>
+<td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
 <td class="v ok">Pass</td></tr><tr id="case-16" data-tier="HOLD" data-ok="True">
 <td class="n">16</td><td class="tx"><b>Ridgecrest Village</b><div class="ch">2026-11</div></td>
 <td>Unapproved vendor<div class="ch">Answer: HOLD</div></td>
@@ -243,11 +243,11 @@
 <td>Reserve project paid from operating<div class="ch">Answer: HOLD</div></td>
 <td class="tx">Reserve project paid from operating <span class="tag">HOLD</span><div class="ch"><b>Repairs &amp; Maintenance:</b> Nearly all of this overage comes from the 6554.98 payment to Precision Paving Co for asphalt mill and overlay phase 1 (reserve study component PV-2), which appears to be a reserve project charged to operating rather than routine spending. The rest of the line is routine common area work orders from Allpro Building Maintenance (750.57 and 614.10).</div></td>
 <td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
-<td class="v bad">Fail</td></tr><tr id="case-21" data-tier="READY" data-ok="False">
+<td class="v bad">Fail</td></tr><tr id="case-21" data-tier="READY" data-ok="True">
 <td class="n">21</td><td class="tx"><b>Willow Creek Community</b><div class="ch">2026-08</div></td>
 <td>Nothing planted (timing items only)<div class="ch">Answer: READY</div></td>
-<td class="tx">No holds or notes <span class="tag">HOLD</span></td>
-<td class="v bad">Fail<div class="why">runs: fail fail fail</div><div class="why">decision_correct</div></td>
+<td class="tx">No holds or notes <span class="tag">READY</span></td>
+<td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
 <td class="v ok">Pass</td></tr><tr id="case-22" data-tier="READY" data-ok="True">
 <td class="n">22</td><td class="tx"><b>Willow Creek Community</b><div class="ch">2026-09</div></td>
 <td>Landscaping over budget<div class="ch">Answer: READY</div></td>
@@ -258,11 +258,11 @@
 <td>Duplicate payment<div class="ch">Answer: HOLD</div></td>
 <td class="tx">Duplicate payment <span class="tag">HOLD</span><div class="ch"><b>Pool Service:</b> Most of this overage is not added spending. BlueWave Pool Care invoice 44117 (visits 1-4, 764.44) was paid on 2026-10-08 and paid again on 2026-10-23 (WI202610-020), and the rules flagged this as a duplicate payment. The other two BlueWave payments cover the normal service and chemicals for visits 1-4 and 5-8.</div></td>
 <td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
-<td class="v bad">Fail</td></tr><tr id="case-24" data-tier="READY" data-ok="False">
+<td class="v bad">Fail</td></tr><tr id="case-24" data-tier="READY" data-ok="True">
 <td class="n">24</td><td class="tx"><b>Willow Creek Community</b><div class="ch">2026-11</div></td>
 <td>Nothing planted (timing items only)<div class="ch">Answer: READY</div></td>
-<td class="tx">No holds or notes <span class="tag">HOLD</span></td>
-<td class="v bad">Fail<div class="why">runs: fail pass fail</div><div class="why">decision_correct</div></td>
+<td class="tx">No holds or notes <span class="tag">READY</span></td>
+<td class="v ok">Pass<div class="why">runs: pass pass pass</div></td>
 <td class="v ok">Pass</td></tr>
 </tbody></table></div>
 <h2 id="checks">Checks</h2>
