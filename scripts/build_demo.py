@@ -212,7 +212,7 @@ def main() -> None:
 .pk p{{margin:0 0 10px;font-size:15px}}
 .two{{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
 @media (max-width:1000px){{.two{{grid-template-columns:1fr}}}}
-@media (max-width:640px){{.bridge .bv{{font-size:16px}}.bridge .bl{{font-size:15px}}}}
+@media (max-width:640px){{.bridgewrap{{overflow-x:auto}}.bridge{{min-width:600px}}}}
 </style></head><body><main>
 <div class="head">
 <h1>HOA month-end close agent</h1>
@@ -230,7 +230,7 @@ def main() -> None:
 {qbo_html}
 <h2 id="month">One month, end to end</h2>
 <p class="point"><b>{escape(community_name(fid))}, {fid.split("/")[1]}.</b> The books reconcile to the bank, so a balance check passes it. The rules flag Repairs &amp; Maintenance as over budget and stop there. Claude reads the memo on the largest payment and holds the packet.</p>
-{bridge_svg(frules["rec"])}
+<div class="bridgewrap">{bridge_svg(frules["rec"])}</div>
 <div class="two">
 <div class="pk"><h3>Rules only</h3><p>Decision: <b>{frule_row["decision"]}</b></p><ul>{frnotes}</ul></div>
 <div class="pk"><h3>Rules + Claude</h3><p>Decision: <b>{fcl["decision"]}</b></p><ul>{featured_holds}{fnotes}</ul><p>{escape(fcl["summary"])}</p></div>
