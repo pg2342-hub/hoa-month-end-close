@@ -60,6 +60,10 @@ def main(argv: list[str] | None = None) -> int:
         for r in summary["runs"]:
             print(f"{a.setup} run {r['run']}: {r['passed']} of {r['total']} passed, {r['critical']} critical failures")
         print(f"gate: {gate.decision.upper()}")
+        errors = [c for c in summary["cases"] if c.get("error")]
+        if errors:
+            print(f"{len(errors)} cases raised errors, first: {errors[0]['error']}", file=sys.stderr)
+            return 2
         return 0
     if a.cmd == "qbo-seed":
         month = load_export(a.folder)

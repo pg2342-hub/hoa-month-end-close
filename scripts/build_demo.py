@@ -46,7 +46,13 @@ def money(x: float) -> str:
 
 def load(setup):
     p = RES / f"{setup}.json"
-    return json.loads(p.read_text()) if p.exists() else None
+    if not p.exists():
+        return None
+    data = json.loads(p.read_text())
+    bad = [c["case"] for c in data["cases"] if c.get("error")]
+    if bad:
+        raise SystemExit(f"{p.name} has {len(bad)} cases that raised errors; fix and re-run before building the page")
+    return data
 
 
 def case_status(res, cid):

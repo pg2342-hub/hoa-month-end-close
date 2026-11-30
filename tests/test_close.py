@@ -75,20 +75,23 @@ class FakeClaude:
 
     class _Msg:
         def __init__(self, reply):
-            self.content = [type("B", (), {"type": "tool_use", "input": reply})()]
+            self.content = [type("B", (), {"type": "text", "text": json.dumps(reply)})()]
+            self.stop_reason = "end_turn"
             self.usage = type("U", (), {"input_tokens": 1000, "output_tokens": 200})()
             self.model = "fake"
 
     @property
-    def messages(self):
+    def beta(self):
         outer = self
 
         class M:
             def create(self, **kw):
-                assert kw["tool_choice"]["name"] == "submit_close_review"
+                assert "tool_choice" not in kw
+                assert kw["output_config"]["format"]["schema"]["additionalProperties"] is False
+                assert kw["fallbacks"] == "default"
                 return FakeClaude._Msg(outer.reply)
 
-        return M()
+        return type("B", (), {"messages": M()})()
 
 
 def test_guardrails_drop_bad_findings_and_block_invented_numbers():

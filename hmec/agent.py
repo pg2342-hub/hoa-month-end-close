@@ -80,6 +80,21 @@ TOOL = {
 }
 
 
+def _strict(node: Any) -> Any:
+    """Copy of a JSON schema with additionalProperties false on every object."""
+    if isinstance(node, dict):
+        out = {k: _strict(v) for k, v in node.items()}
+        if out.get("type") == "object":
+            out["additionalProperties"] = False
+        return out
+    if isinstance(node, list):
+        return [_strict(v) for v in node]
+    return node
+
+
+SCHEMA = _strict(TOOL["input_schema"])
+
+
 def review_input(month: dict[str, Any], rec: dict[str, Any], findings: list[dict[str, Any]], bva: list[dict[str, Any]]) -> dict[str, Any]:
     flagged = [r["line"] for r in bva if r["flag"]]
     return {
@@ -144,21 +159,30 @@ def call(data: dict[str, Any], mode: str = "replay", run: int = 1, client: Any =
 
         client = anthropic.Anthropic()
     t0 = time.perf_counter()
-    resp = client.messages.create(
+    # Opus 5.5 does not take a forced tool_choice, so the reply comes back as
+    # structured JSON matching the schema. A policy decline re-runs on the
+    # recommended fallback model inside the same call.
+    resp = client.beta.messages.create(
         model=MODEL,
-        max_tokens=2500,
+        max_tokens=16000,
         system=SYSTEM,
-        tools=[TOOL],
-        tool_choice={"type": "tool", "name": TOOL["name"]},
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+        output_config={"effort": "high", "format": {"type": "json_schema", "schema": SCHEMA}},
         messages=[{"role": "user", "content": f"Month to review:\n{payload}"}],
     )
     latency = time.perf_counter() - t0
-    block = next(b for b in resp.content if getattr(b, "type", "") == "tool_use")
+    if resp.stop_reason == "refusal":
+        raise RuntimeError("Claude declined to review this month")
+    if resp.stop_reason == "max_tokens":
+        raise RuntimeError("Claude's reply was cut off at max_tokens")
+    text = next(b.text for b in resp.content if getattr(b, "type", "") == "text")
+    reply = json.loads(text)
     u = resp.usage
     rec = {
         "model": getattr(resp, "model", MODEL),
         "run": run,
-        "reply": block.input,
+        "reply": reply,
         "input_tokens": u.input_tokens,
         "output_tokens": u.output_tokens,
         "cost_usd": round((u.input_tokens * PRICE_PER_1M[0] + u.output_tokens * PRICE_PER_1M[1]) / 1e6, 5),
