@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "No listed operating payments funded reserve-study replacement projects. Open rule finding: balances over 90 days rose from 2320.11 to 4707.17 (102.9%); please review delinquent accounts and collection steps. No budget lines were flagged, so no variance notes were written. Administrative is 13.0% over budget, so please confirm it should not be flagged. Only four payments were listed; Electric, Pool Service, Repairs & Maintenance and Administrative payments were not available to review."
+ },
+ "input_tokens": 2107,
+ "output_tokens": 647,
+ "cost_usd": 0.02137,
+ "latency_s": 7.03
+}

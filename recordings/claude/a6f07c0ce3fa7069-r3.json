@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "Please resolve one inconsistency before the packet goes out. The flagged-lines list is empty, but budget vs actual shows five lines over budget: Landscaping, Water & Sewer, Management Fee, Pool Service (6.6%) and Administrative (19.7%). Please confirm whether any should be flagged. Pool Service and Administrative have no payments listed, so their overages cannot be explained. No reserve-funded projects were paid from operating. The reconciliation ties. Aging over 90 days rose from 2347.01 to 2365.64."
+ },
+ "input_tokens": 2021,
+ "output_tokens": 698,
+ "cost_usd": 0.02204,
+ "latency_s": 7.58
+}

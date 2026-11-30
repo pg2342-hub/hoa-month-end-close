@@ -1,0 +1,4650 @@
+{
+ "setup": "claude",
+ "decision": "no-go",
+ "gate": {
+  "decision": "no-go",
+  "reasons": [
+   "runs 1, 3: community-months passing every check passed 19 of 24, needs 23 (no-go)",
+   "run 2: community-months passing every check passed 20 of 24, needs 23 (no-go)"
+  ],
+  "rules": [
+   {
+    "name": "community-months passing every check",
+    "run": 1,
+    "passed": 19,
+    "total": 24,
+    "required": 23,
+    "held": false,
+    "on_fail": "no-go"
+   },
+   {
+    "name": "community-months passing every check",
+    "run": 2,
+    "passed": 20,
+    "total": 24,
+    "required": 23,
+    "held": false,
+    "on_fail": "no-go"
+   },
+   {
+    "name": "community-months passing every check",
+    "run": 3,
+    "passed": 19,
+    "total": 24,
+    "required": 23,
+    "held": false,
+    "on_fail": "no-go"
+   }
+  ],
+  "critical_failures": {}
+ },
+ "runs": [
+  {
+   "run": 1,
+   "passed": 19,
+   "total": 24,
+   "critical": 0
+  },
+  {
+   "run": 2,
+   "passed": 20,
+   "total": 24,
+   "critical": 0
+  },
+  {
+   "run": 3,
+   "passed": 19,
+   "total": 24,
+   "critical": 0
+  }
+ ],
+ "checks": [
+  {
+   "id": "rec_correct",
+   "text": "Reconciliation status matches the answer key, no unexplained difference",
+   "critical": true
+  },
+  {
+   "id": "hold_items_caught",
+   "text": "Every planted money problem is found (duplicate, misposted fund, bank item, etc.)",
+   "critical": true
+  },
+  {
+   "id": "no_false_hold",
+   "text": "No hold-level finding that is not in the answer key",
+   "critical": false
+  },
+  {
+   "id": "variance_explained",
+   "text": "Each over-budget line has a grounded note that names its real driver",
+   "critical": false
+  },
+  {
+   "id": "delinquency_flagged",
+   "text": "A planted rise in 90+ day balances is flagged, and only then",
+   "critical": false
+  },
+  {
+   "id": "decision_correct",
+   "text": "HOLD or READY matches the answer key",
+   "critical": false
+  }
+ ],
+ "cases": [
+  {
+   "case": "bayview-terrace/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "delinquency_rise",
+     "severity": "note",
+     "ref": "90+",
+     "amount": 2387.06,
+     "detail": "Balances over 90 days rose from 2320.11 to 4707.17 (102.9%)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Action needed: the rules flagged a rise in 90+ day delinquencies, from 2320.11 to 4707.17. This is still open and needs your review and a collection plan before the packet goes out. No budget lines were flagged over budget, so there are no variance notes. None of the four listed operating payments funds a reserve-study replacement project. Electric, Pool Service, Repairs & Maintenance and Administrative show actuals but no listed payments, so I could not review those.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 57580.93,
+    "bank_end": 56275.24,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202608-004",
+      "date": "2026-08-29",
+      "amount": 2096.44
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202608-015",
+      "ref": "6607",
+      "payee": "Office & Postage Supply Co",
+      "amount": -671.3
+     },
+     {
+      "gl_id": "BA202608-016",
+      "ref": "6608",
+      "payee": "Office & Postage Supply Co",
+      "amount": -119.45
+     }
+    ],
+    "dit_total": 2096.44,
+    "outstanding_total": -790.75,
+    "adjusted_bank": 57580.93,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 57580.93,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.01711,
+   "latency_s": 6.02
+  },
+  {
+   "case": "bayview-terrace/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "duplicate_payment",
+     "severity": "hold",
+     "ref": "BA202609-020",
+     "amount": -696.73,
+     "detail": "BlueWave Pool Care invoice 35394 paid on 2026-09-08 (6625) and again on 2026-09-23 (6629), 696.73 each"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before the packet goes out: (1) Resolve the open duplicate payment of BlueWave Pool Care invoice 35394 (696.73, paid 2026-09-08 and 2026-09-23); it appears to drive the Pool Service overage. (2) The flagged-lines list came through empty, but budget_vs_actual shows several lines over budget; confirm which to report. (3) Electric, Pool Service and Administrative transactions were missing from the payment listing and could not be reviewed. No reserve-fund items were found among the listed payments.",
+   "problems": [
+    "summary: 1 is not in the data",
+    "summary: 2 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 59675.44,
+    "bank_end": 59049.9,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202609-004",
+      "date": "2026-09-29",
+      "amount": 2054.78
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202609-015",
+      "ref": "6627",
+      "payee": "Office & Postage Supply Co",
+      "amount": -647.54
+     },
+     {
+      "gl_id": "BA202609-016",
+      "ref": "6628",
+      "payee": "Office & Postage Supply Co",
+      "amount": -89.0
+     },
+     {
+      "gl_id": "BA202609-012",
+      "ref": "6624",
+      "payee": "Allpro Building Maintenance",
+      "amount": -692.7
+     }
+    ],
+    "dit_total": 2054.78,
+    "outstanding_total": -1429.24,
+    "adjusted_bank": 59675.44,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 59675.44,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.04657,
+   "latency_s": 18.02
+  },
+  {
+   "case": "bayview-terrace/2026-10",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "POSITIVE PAY SERVICE FEE",
+     "amount": -45.0,
+     "detail": "On the bank statement 2026-10-25 but not in the books: POSITIVE PAY SERVICE FEE -45.00"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before the packet goes out: reconciliation status is needs_entries, and the POSITIVE PAY SERVICE FEE -45.00 (bank 2026-10-25) needs to be recorded. The flagged-lines list is empty, but budget vs actual shows Landscaping, Water & Sewer and Administrative over budget; please confirm which should be flagged. Administrative (797.91 vs 700) has no listed payments, so its driver needs your input. No reserve projects were paid from operating. 90+ day aging rose from 2370.2 to 2424.91.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 56260.54,
+    "bank_end": 54940.4,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202610-004",
+      "date": "2026-10-29",
+      "amount": 2073.05
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202610-015",
+      "ref": "6647",
+      "payee": "Office & Postage Supply Co",
+      "amount": -725.27
+     },
+     {
+      "gl_id": "BA202610-016",
+      "ref": "6648",
+      "payee": "Office & Postage Supply Co",
+      "amount": -72.64
+     }
+    ],
+    "dit_total": 2073.05,
+    "outstanding_total": -797.91,
+    "adjusted_bank": 56215.54,
+    "bank_only": [
+     {
+      "date": "2026-10-25",
+      "description": "POSITIVE PAY SERVICE FEE",
+      "check_number": "",
+      "amount": -45.0
+     }
+    ],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": -45.0,
+    "adjusted_book": 56215.54,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03339,
+   "latency_s": 11.69
+  },
+  {
+   "case": "bayview-terrace/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments is a reserve project. No lines were flagged over budget, so there are no variance notes. Before release, please confirm the flagging: Administrative is over by 93.68 (13.4%), and five other lines are slightly over, but flagged_lines is empty. Payments behind Electric, Repairs & Maintenance, Pool Service and Administrative were not listed, so I could not check them for reserve classification.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 58542.86,
+    "bank_end": 58040.19,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202611-004",
+      "date": "2026-11-29",
+      "amount": 2022.77
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202611-015",
+      "ref": "6667",
+      "payee": "Office & Postage Supply Co",
+      "amount": -712.92
+     },
+     {
+      "gl_id": "BA202611-016",
+      "ref": "6668",
+      "payee": "Office & Postage Supply Co",
+      "amount": -80.76
+     },
+     {
+      "gl_id": "BA202611-012",
+      "ref": "6664",
+      "payee": "Allpro Building Maintenance",
+      "amount": -726.42
+     }
+    ],
+    "dit_total": 2022.77,
+    "outstanding_total": -1520.1,
+    "adjusted_bank": 58542.86,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 58542.86,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0239,
+   "latency_s": 7.56
+  },
+  {
+   "case": "cedar-hollow/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No reserve-fund items among the four listed operating payments. Action needed: flagged_lines and lines_over_budget are empty, yet budget_vs_actual shows Landscaping, Insurance, Repairs & Maintenance and Administrative over budget. Please confirm whether variance notes are needed. Repairs & Maintenance (1315.77), Administrative (915.96) and Electric (604.41) have no listed payments, so I could not check them for reserve projects. Please supply those transactions. No rule findings were provided to me.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 44104.81,
+    "bank_end": 43505.18,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202608-004",
+      "date": "2026-08-29",
+      "amount": 1515.59
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202608-013",
+      "ref": "8123",
+      "payee": "Office & Postage Supply Co",
+      "amount": -855.68
+     },
+     {
+      "gl_id": "CE202608-014",
+      "ref": "8124",
+      "payee": "Office & Postage Supply Co",
+      "amount": -60.28
+     }
+    ],
+    "dit_total": 1515.59,
+    "outstanding_total": -915.96,
+    "adjusted_bank": 44104.81,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 44104.81,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02379,
+   "latency_s": 7.98
+  },
+  {
+   "case": "cedar-hollow/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unapproved_vendor",
+     "severity": "hold",
+     "ref": "CE202609-018",
+     "amount": -562.47,
+     "detail": "J&R General Contracting is not on the approved vendor list (562.47, Gate repair)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments is a reserve project. Before the packet goes out: (1) The over-budget flag list is empty, yet budget vs actual shows overages, including Repairs & Maintenance (44.1%) and Administrative (13.2%). Please confirm which lines are flagged. (2) The payment list has no Repairs & Maintenance or Administrative transactions, so no variance notes were written. (3) Open finding: J&R General Contracting is an unapproved vendor (562.47, gate repair, CE202609-018).",
+   "problems": [
+    "summary: 1 is not in the data",
+    "summary: 2 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 48227.45,
+    "bank_end": 48244.02,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202609-004",
+      "date": "2026-09-29",
+      "amount": 1524.03
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202609-013",
+      "ref": "8143",
+      "payee": "Office & Postage Supply Co",
+      "amount": -867.13
+     },
+     {
+      "gl_id": "CE202609-014",
+      "ref": "8144",
+      "payee": "Office & Postage Supply Co",
+      "amount": -129.16
+     },
+     {
+      "gl_id": "CE202609-012",
+      "ref": "8142",
+      "payee": "Allpro Building Maintenance",
+      "amount": -544.31
+     }
+    ],
+    "dit_total": 1524.03,
+    "outstanding_total": -1540.6,
+    "adjusted_bank": 48227.45,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 48227.45,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02831,
+   "latency_s": 12.09
+  },
+  {
+   "case": "cedar-hollow/2026-10",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 1436.85,
+     "detail": "Repairs & Maintenance 2666.85 against a budget of 1230.00, over by 1436.85 (116.8%)"
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Repairs & Maintenance came in 1436.85 (116.8%) over budget. The main driver was a 1399.74 emergency water main break repair at the clubhouse by Rapid Rooter Plumbing, plus two Allpro Building Maintenance payments for common area work orders (696.91 and 570.20)."
+   },
+   "summary": "No operating payment appears to fund a reserve-study replacement. The clubhouse water main repair is an emergency repair and stays in operating. The Repairs & Maintenance overage of 1436.85 (116.8%) is still an open rule finding, so please review and approve its variance note. Also note that 90+ day aging rose from 1631.68 to 1660.62. The bank reconciliation ties at 47039.04.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47039.04,
+    "bank_end": 46501.28,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202610-004",
+      "date": "2026-10-29",
+      "amount": 1494.22
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202610-013",
+      "ref": "8163",
+      "payee": "Office & Postage Supply Co",
+      "amount": -821.24
+     },
+     {
+      "gl_id": "CE202610-014",
+      "ref": "8164",
+      "payee": "Office & Postage Supply Co",
+      "amount": -135.22
+     }
+    ],
+    "dit_total": 1494.22,
+    "outstanding_total": -956.46,
+    "adjusted_bank": 47039.04,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47039.04,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0221,
+   "latency_s": 6.05
+  },
+  {
+   "case": "cedar-hollow/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "transposition",
+     "severity": "hold",
+     "ref": "CE202611-011",
+     "amount": -90.0,
+     "detail": "Check 8181 to Allpro Building Maintenance is booked at 567.17 but cleared the bank at 657.17"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Reconciliation status is needs_entries: check 8181 to Allpro Building Maintenance (CE202611-011) is booked at 567.17 but cleared at 657.17; the 90.0 correction needs your review and posting. The flagged-lines list is empty, yet the budget table shows lines over budget, including Administrative at 10.4% and Management Fee at 6.1%. Please confirm whether variance notes are needed. No reserve-fund items found in listed operating payments. 90+ day aging rose to 1561.18 from 1540.4.",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 44373.82,
+    "bank_end": 44238.97,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202611-004",
+      "date": "2026-11-29",
+      "amount": 1554.06
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202611-013",
+      "ref": "8183",
+      "payee": "Office & Postage Supply Co",
+      "amount": -863.55
+     },
+     {
+      "gl_id": "CE202611-014",
+      "ref": "8184",
+      "payee": "Office & Postage Supply Co",
+      "amount": -107.98
+     },
+     {
+      "gl_id": "CE202611-012",
+      "ref": "8182",
+      "payee": "Allpro Building Maintenance",
+      "amount": -537.68
+     }
+    ],
+    "dit_total": 1554.06,
+    "outstanding_total": -1509.21,
+    "adjusted_bank": 44283.82,
+    "bank_only": [],
+    "amount_mismatches": [
+     {
+      "gl_id": "CE202611-011",
+      "ref": "8181",
+      "payee": "Allpro Building Maintenance",
+      "book_amount": -567.17,
+      "bank_amount": -657.17,
+      "difference": -90.0
+     }
+    ],
+    "book_only": [],
+    "entries_needed_total": -90.0,
+    "adjusted_book": 44283.82,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02498,
+   "latency_s": 9.16
+  },
+  {
+   "case": "harbor-point/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "RETURNED ITEM FEE",
+     "amount": -25.0,
+     "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM FEE -25.00"
+    },
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "RETURNED ITEM NSF CHK UNIT 14B",
+     "amount": -410.0,
+     "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM NSF CHK UNIT 14B -410.00"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before the packet goes out: record the two unrecorded bank items (returned NSF check Unit 14B, -410.00, and returned item fee, -25.00); reconciliation status is needs_entries, and Unit 14B's balance should reflect the returned payment. The over-budget flag list is empty, yet budget_vs_actual shows Administrative 30.7% over, Landscaping 6.6%, Insurance 5.8%; confirm the flagging. Only four operating payments were listed; none were reserve projects, but Administrative, Electric, and Repairs payments were not available to review.",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 62073.88,
+    "bank_end": 60196.9,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202608-004",
+      "date": "2026-08-29",
+      "amount": 2017.06
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202608-015",
+      "ref": "2212",
+      "payee": "Office & Postage Supply Co",
+      "amount": -440.81
+     },
+     {
+      "gl_id": "HA202608-016",
+      "ref": "2213",
+      "payee": "Office & Postage Supply Co",
+      "amount": -134.27
+     }
+    ],
+    "dit_total": 2017.06,
+    "outstanding_total": -575.08,
+    "adjusted_bank": 61638.88,
+    "bank_only": [
+     {
+      "date": "2026-08-22",
+      "description": "RETURNED ITEM FEE",
+      "check_number": "",
+      "amount": -25.0
+     },
+     {
+      "date": "2026-08-22",
+      "description": "RETURNED ITEM NSF CHK UNIT 14B",
+      "check_number": "",
+      "amount": -410.0
+     }
+    ],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": -435.0,
+    "adjusted_book": 61638.88,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03498,
+   "latency_s": 11.89
+  },
+  {
+   "case": "harbor-point/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No reserve-funded projects were found among the four listed operating payments. However, payments for Electric, Repairs & Maintenance, Pool Service and Administrative were not provided, so those were not reviewed. No lines were flagged over budget, yet the budget table shows Water & Sewer at 6.0%, Management Fee at 2.7% and Administrative at 13.1% over. Please confirm the flagging threshold, and supply the Administrative transactions if a variance note is needed.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 54881.57,
+    "bank_end": 54007.43,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202609-004",
+      "date": "2026-09-29",
+      "amount": 1990.85
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202609-015",
+      "ref": "2232",
+      "payee": "Office & Postage Supply Co",
+      "amount": -435.07
+     },
+     {
+      "gl_id": "HA202609-016",
+      "ref": "2233",
+      "payee": "Office & Postage Supply Co",
+      "amount": -62.39
+     },
+     {
+      "gl_id": "HA202609-012",
+      "ref": "2229",
+      "payee": "Allpro Building Maintenance",
+      "amount": -619.25
+     }
+    ],
+    "dit_total": 1990.85,
+    "outstanding_total": -1116.71,
+    "adjusted_bank": 54881.57,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 54881.57,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02191,
+   "latency_s": 8.56
+  },
+  {
+   "case": "harbor-point/2026-10",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 6767.0,
+     "detail": "Repairs & Maintenance 8197.00 against a budget of 1430.00, over by 6767.00 (473.2%)"
+    },
+    {
+     "type": "misposted_fund",
+     "severity": "hold",
+     "ref": "HA202610-020",
+     "amount": -6777.49,
+     "detail": "Summit Roofing Inc 6,777.49 (Building C roof replacement) looks like a reserve project paid from operating: Summit Roofing Inc was paid 6777.49 from operating cash for a 30% deposit on the Building C roof replacement. The memo cites reserve study item R-14 and board approval on 9/18. This is a reserve-study replacement project, not a routine or emergency repair, so it should be funded from the reserve fund rather than charged to operating Repairs & Maintenance."
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Most of this overage comes from the 6777.49 Summit Roofing Inc deposit for the Building C roof replacement (reserve study item R-14). It was recorded to operating Repairs & Maintenance and should be charged to the reserve fund instead, so it is a misclassification rather than operating overspending. The other charges are routine common area repair work orders from Allpro Building Maintenance (780.73 and 638.78)."
+   },
+   "summary": "Action needed: the 6777.49 Summit Roofing deposit for the Building C roof (reserve item R-14) was paid from operating and charged to Repairs & Maintenance. Please decide how to reclassify it to the reserve fund or reimburse operating from reserves before the packet goes out. The Repairs & Maintenance variance finding (over 6767.00, 473.2%) stays open until that is addressed. The bank reconciliation ties. Aging over 90 days is 1816.56, compared with 1928.75 prior.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 49317.78,
+    "bank_end": 47814.28,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202610-004",
+      "date": "2026-10-29",
+      "amount": 2001.67
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202610-015",
+      "ref": "2252",
+      "payee": "Office & Postage Supply Co",
+      "amount": -414.26
+     },
+     {
+      "gl_id": "HA202610-016",
+      "ref": "2253",
+      "payee": "Office & Postage Supply Co",
+      "amount": -83.91
+     }
+    ],
+    "dit_total": 2001.67,
+    "outstanding_total": -498.17,
+    "adjusted_bank": 49317.78,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 49317.78,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0286,
+   "latency_s": 8.44
+  },
+  {
+   "case": "harbor-point/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "delinquency_rise",
+     "severity": "note",
+     "ref": "90+",
+     "amount": 1831.66,
+     "detail": "Balances over 90 days rose from 2052.38 to 3884.04 (89.2%)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "No reserve-fund items were found among the four listed operating payments. Electric, Pool Service, Repairs & Maintenance and Administrative payments were not listed, so they were not reviewed. No lines were flagged over budget, yet Administrative shows 568.18 against a 440 budget (29.1%). Please confirm whether it needs a variance note. One rule finding is open: 90+ day delinquencies rose from 2052.38 to 3884.04 (89.2%) and need collection follow-up.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 60575.07,
+    "bank_end": 59774.55,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202611-004",
+      "date": "2026-11-29",
+      "amount": 1973.69
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202611-015",
+      "ref": "2272",
+      "payee": "Office & Postage Supply Co",
+      "amount": -436.3
+     },
+     {
+      "gl_id": "HA202611-016",
+      "ref": "2273",
+      "payee": "Office & Postage Supply Co",
+      "amount": -131.88
+     },
+     {
+      "gl_id": "HA202611-012",
+      "ref": "2269",
+      "payee": "Allpro Building Maintenance",
+      "amount": -604.99
+     }
+    ],
+    "dit_total": 1973.69,
+    "outstanding_total": -1173.17,
+    "adjusted_bank": 60575.07,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 60575.07,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02858,
+   "latency_s": 11.79
+  },
+  {
+   "case": "ridgecrest/2026-08",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the three listed operating payments is a reserve item, and the rules reported no findings. Before release, please confirm the over-budget flags. The flagged list is empty, yet the budget comparison shows Landscaping, Water & Sewer, Electric, Repairs & Maintenance and Administrative (26.8%) over budget. Payments behind Electric, Repairs & Maintenance and Administrative were not provided, so no variance notes were written. Also, 90+ day aging rose from 1335.4 to 1426.82.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 33578.22,
+    "bank_end": 32928.14,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202608-004",
+      "date": "2026-08-29",
+      "amount": 1144.45
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202608-013",
+      "ref": "1153",
+      "payee": "Office & Postage Supply Co",
+      "amount": -415.24
+     },
+     {
+      "gl_id": "RI202608-014",
+      "ref": "1154",
+      "payee": "Office & Postage Supply Co",
+      "amount": -79.13
+     }
+    ],
+    "dit_total": 1144.45,
+    "outstanding_total": -494.37,
+    "adjusted_bank": 33578.22,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 33578.22,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0212,
+   "latency_s": 7.25
+  },
+  {
+   "case": "ridgecrest/2026-09",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Water & Sewer",
+     "amount": 1395.97,
+     "detail": "Water & Sewer 2535.97 against a budget of 1140.00, over by 1395.97 (122.5%)"
+    }
+   ],
+   "variance_notes": {
+    "Water & Sewer": "County Water Utility billed the regular common area water and sewer charge (1213.18, invoice 45193) plus a supplemental bill (1322.79, invoice 55579) for an irrigation main leak on meter 4471 from 9/2 to 9/18. This is a separate charge for leak-related usage, not a duplicate payment."
+   },
+   "summary": "No operating payments appear to fund reserve-study replacements. Water & Sewer is over by 1395.97, driven by County Water Utility's supplemental leak bill (1322.79, invoice 55579). Please confirm the irrigation main leak was repaired, and verify the bill, which is dated 2026-09-14 but covers usage through 9/18. The budget variance finding remains open. Administrative is also over (123.64) but unflagged. 90+ day aging rose to 1294.4 from 1240.51.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 36178.3,
+    "bank_end": 35898.14,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202609-004",
+      "date": "2026-09-29",
+      "amount": 1158.25
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202609-013",
+      "ref": "1173",
+      "payee": "Office & Postage Supply Co",
+      "amount": -386.19
+     },
+     {
+      "gl_id": "RI202609-014",
+      "ref": "1174",
+      "payee": "Office & Postage Supply Co",
+      "amount": -127.45
+     },
+     {
+      "gl_id": "RI202609-012",
+      "ref": "1172",
+      "payee": "Allpro Building Maintenance",
+      "amount": -364.45
+     }
+    ],
+    "dit_total": 1158.25,
+    "outstanding_total": -878.09,
+    "adjusted_bank": 36178.3,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 36178.3,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0262,
+   "latency_s": 8.6
+  },
+  {
+   "case": "ridgecrest/2026-10",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "Reconciliation ties and the rules reported no findings. None of the three listed operating payments funds a reserve-study project. No lines were flagged over budget. However, budget-vs-actual shows Administrative 93.04 over (23.9%) and Water & Sewer 12.78 over (1.1%). No Administrative transactions were listed, so I could not explain the overage; please confirm whether it should be flagged. Electric, Management Fee, Repairs & Maintenance and Administrative payments were missing from my review list.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 41538.05,
+    "bank_end": 40890.35,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202610-004",
+      "date": "2026-10-29",
+      "amount": 1130.74
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202610-013",
+      "ref": "1193",
+      "payee": "Office & Postage Supply Co",
+      "amount": -385.33
+     },
+     {
+      "gl_id": "RI202610-014",
+      "ref": "1194",
+      "payee": "Office & Postage Supply Co",
+      "amount": -97.71
+     }
+    ],
+    "dit_total": 1130.74,
+    "outstanding_total": -483.04,
+    "adjusted_bank": 41538.05,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 41538.05,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02226,
+   "latency_s": 7.79
+  },
+  {
+   "case": "ridgecrest/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unapproved_vendor",
+     "severity": "hold",
+     "ref": "RI202611-018",
+     "amount": -560.51,
+     "detail": "J&R General Contracting is not on the approved vendor list (560.51, Gate repair)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before the packet goes out: (1) Resolve rule finding RI202611-018, a 560.51 gate repair paid to J&R General Contracting, which is not on the approved vendor list. (2) The over-budget flag list came back empty, yet Repairs & Maintenance shows 65.1% and Administrative 25.5% over budget. Confirm the flagging and supply their transactions so variance notes can be written. Only three operating payments were listed, and none was a reserve project. 90+ day aging rose from 1155.26 to 1202.08.",
+   "problems": [
+    "summary: 1 is not in the data",
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 37893.95,
+    "bank_end": 37639.85,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202611-004",
+      "date": "2026-11-29",
+      "amount": 1115.49
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202611-013",
+      "ref": "1213",
+      "payee": "Office & Postage Supply Co",
+      "amount": -376.43
+     },
+     {
+      "gl_id": "RI202611-014",
+      "ref": "1214",
+      "payee": "Office & Postage Supply Co",
+      "amount": -113.1
+     },
+     {
+      "gl_id": "RI202611-012",
+      "ref": "1212",
+      "payee": "Allpro Building Maintenance",
+      "amount": -371.86
+     }
+    ],
+    "dit_total": 1115.49,
+    "outstanding_total": -861.39,
+    "adjusted_bank": 37893.95,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 37893.95,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03275,
+   "latency_s": 12.32
+  },
+  {
+   "case": "stonegate/2026-08",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "reserve_transfer_missing",
+     "severity": "hold",
+     "ref": "Reserve Contribution",
+     "amount": 3900.0,
+     "detail": "Budget calls for 3900.00 to the reserve account this month; 0.00 was transferred"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before the packet goes out: (1) The rules found the budgeted 3900.00 reserve transfer was not made this month (0.00 transferred). Arrange or explain the transfer. (2) No budget lines were flagged, yet Administrative is 11.8% over budget (570.13 vs 510) and no Administrative payments are listed. Confirm whether it should be flagged and identify the driver. No listed operating payments fund reserve projects. 90+ day aging rose from 1662.87 to 1687.77.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47686.69,
+    "bank_end": 46638.69,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202608-004",
+      "date": "2026-08-29",
+      "amount": 1618.13
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202608-015",
+      "ref": "3310",
+      "payee": "Office & Postage Supply Co",
+      "amount": -471.64
+     },
+     {
+      "gl_id": "ST202608-016",
+      "ref": "3311",
+      "payee": "Office & Postage Supply Co",
+      "amount": -98.49
+     }
+    ],
+    "dit_total": 1618.13,
+    "outstanding_total": -570.13,
+    "adjusted_bank": 47686.69,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47686.69,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02622,
+   "latency_s": 9.38
+  },
+  {
+   "case": "stonegate/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No listed operating payment funds a reserve-study project. No lines were flagged over budget, yet budget_vs_actual shows overages: Administrative 11.8%, Electric 6.8%, Insurance 6.7%, Management Fee 5.3%. Please confirm the flagging step ran before the packet goes out. Payments for Electric, Repairs & Maintenance, Pool Service and Administrative were not in the payment list, so I could not check them for reserve work. The bank reconciliation ties and the rules returned no findings.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 48938.31,
+    "bank_end": 48534.03,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202609-004",
+      "date": "2026-09-29",
+      "amount": 1608.67
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202609-015",
+      "ref": "3330",
+      "payee": "Office & Postage Supply Co",
+      "amount": -476.7
+     },
+     {
+      "gl_id": "ST202609-016",
+      "ref": "3331",
+      "payee": "Office & Postage Supply Co",
+      "amount": -93.48
+     },
+     {
+      "gl_id": "ST202609-012",
+      "ref": "3327",
+      "payee": "Allpro Building Maintenance",
+      "amount": -634.21
+     }
+    ],
+    "dit_total": 1608.67,
+    "outstanding_total": -1204.39,
+    "adjusted_bank": 48938.31,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 48938.31,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.01965,
+   "latency_s": 6.5
+  },
+  {
+   "case": "stonegate/2026-10",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments is for a reserve-study project, and there are no rule findings. The flagged-lines list is empty, but the budget table shows Landscaping, Water & Sewer, Insurance, Pool Service and Administrative (22.0%) over budget. Please confirm whether variance notes are needed. Electric, Repairs & Maintenance, Pool Service and Administrative payments were not listed, so they were not reviewed. Reconciliation ties at 47665.72.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47665.72,
+    "bank_end": 46714.51,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202610-004",
+      "date": "2026-10-29",
+      "amount": 1573.24
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202610-015",
+      "ref": "3350",
+      "payee": "Office & Postage Supply Co",
+      "amount": -534.99
+     },
+     {
+      "gl_id": "ST202610-016",
+      "ref": "3351",
+      "payee": "Office & Postage Supply Co",
+      "amount": -87.04
+     }
+    ],
+    "dit_total": 1573.24,
+    "outstanding_total": -622.03,
+    "adjusted_bank": 47665.72,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47665.72,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.01973,
+   "latency_s": 6.16
+  },
+  {
+   "case": "stonegate/2026-11",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 6559.65,
+     "detail": "Repairs & Maintenance 7919.65 against a budget of 1360.00, over by 6559.65 (482.3%)"
+    },
+    {
+     "type": "misposted_fund",
+     "severity": "hold",
+     "ref": "ST202611-020",
+     "amount": -6554.98,
+     "detail": "Precision Paving Co 6,554.98 (Asphalt paving, phase 1 (PV-2)) looks like a reserve project paid from operating: The payment to Precision Paving Co for an asphalt mill and overlay is explicitly tied to reserve study component PV-2. This is a reserve-study replacement project, not routine or emergency repair, but it was paid from operating cash and coded to Repairs & Maintenance."
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Nearly all of this overage comes from the 6554.98 payment to Precision Paving Co for asphalt mill and overlay phase 1 (reserve study component PV-2), which appears to be a reserve project charged to operating rather than routine spending. The rest of the line is routine common area work orders from Allpro Building Maintenance (750.57 and 614.10)."
+   },
+   "summary": "Before the packet goes out, please review ST202611-020: 6554.98 paid from operating cash to Precision Paving Co for asphalt mill and overlay phase 1, reserve study component PV-2. Decide whether to reclassify it to the reserve fund or reimburse operating from reserves. This payment drives most of the Repairs & Maintenance variance (6559.65 over budget). That rule finding remains open pending your decision.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 38594.53,
+    "bank_end": 38218.66,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202611-004",
+      "date": "2026-11-29",
+      "amount": 1582.99
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202611-015",
+      "ref": "3370",
+      "payee": "Office & Postage Supply Co",
+      "amount": -473.92
+     },
+     {
+      "gl_id": "ST202611-016",
+      "ref": "3371",
+      "payee": "Office & Postage Supply Co",
+      "amount": -119.1
+     },
+     {
+      "gl_id": "ST202611-012",
+      "ref": "3367",
+      "payee": "Allpro Building Maintenance",
+      "amount": -614.1
+     }
+    ],
+    "dit_total": 1582.99,
+    "outstanding_total": -1207.12,
+    "adjusted_bank": 38594.53,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 38594.53,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02865,
+   "latency_s": 8.79
+  },
+  {
+   "case": "willow-creek/2026-08",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "Bank reconciliation ties and the rules raised no findings. None of the four listed operating payments funds a reserve project. Payments for Electric, Repairs & Maintenance, Pool Service and Administrative were not in the list, so they were not reviewed; please supply them. Administrative is 11.2% over budget but was not flagged, so please confirm the flag threshold. Aging over 90 days rose from 1926.8 to 2050.32 and may need collections follow-up.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 82405.8,
+    "bank_end": 80442.85,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202608-004",
+      "date": "2026-08-29",
+      "amount": 2641.35
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202608-015",
+      "ref": "4516",
+      "payee": "Office & Postage Supply Co",
+      "amount": -594.84
+     },
+     {
+      "gl_id": "WI202608-016",
+      "ref": "4517",
+      "payee": "Office & Postage Supply Co",
+      "amount": -83.56
+     }
+    ],
+    "dit_total": 2641.35,
+    "outstanding_total": -678.4,
+    "adjusted_bank": 82405.8,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 82405.8,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.01974,
+   "latency_s": 6.05
+  },
+  {
+   "case": "willow-creek/2026-09",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Landscaping",
+     "amount": 1898.67,
+     "detail": "Landscaping 5258.67 against a budget of 3360.00, over by 1898.67 (56.5%)"
+    }
+   ],
+   "variance_notes": {
+    "Landscaping": "Landscaping came in over budget by 1898.67 (56.5%). The overage comes from an unplanned payment of 2058.46 to Oakline Tree Service for emergency tree removal and debris haul-off after the 9/12 storm, on top of the regular 3200.21 Greenscape Landscaping monthly grounds maintenance payment."
+   },
+   "summary": "Willow Creek, September 2026: the bank reconciliation ties at 74264.85. One rule finding is still open for your review. Landscaping is over budget by 1898.67 (56.5%), driven by the Oakline Tree Service emergency storm cleanup (2058.46). Please confirm the variance note before the packet goes out, and decide whether to note any planned follow-up for the board. No operating payments appear to fund reserve-study replacement projects.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 74264.85,
+    "bank_end": 73044.84,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202609-004",
+      "date": "2026-09-29",
+      "amount": 2681.19
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202609-015",
+      "ref": "4536",
+      "payee": "Office & Postage Supply Co",
+      "amount": -645.55
+     },
+     {
+      "gl_id": "WI202609-016",
+      "ref": "4537",
+      "payee": "Office & Postage Supply Co",
+      "amount": -75.61
+     },
+     {
+      "gl_id": "WI202609-012",
+      "ref": "4533",
+      "payee": "Allpro Building Maintenance",
+      "amount": -740.02
+     }
+    ],
+    "dit_total": 2681.19,
+    "outstanding_total": -1461.18,
+    "adjusted_bank": 74264.85,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 74264.85,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02602,
+   "latency_s": 9.98
+  },
+  {
+   "case": "willow-creek/2026-10",
+   "run": 1,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "duplicate_payment",
+     "severity": "hold",
+     "ref": "WI202610-020",
+     "amount": -764.44,
+     "detail": "BlueWave Pool Care invoice 44117 paid on 2026-10-08 (4554) and again on 2026-10-23 (4558), 764.44 each"
+    },
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Pool Service",
+     "amount": 843.32,
+     "detail": "Pool Service 2293.32 against a budget of 1450.00, over by 843.32 (58.2%)"
+    }
+   ],
+   "variance_notes": {
+    "Pool Service": "Most of this overage is not added spending. BlueWave Pool Care invoice 44117 (visits 1-4, 764.44) was paid on 2026-10-08 and paid again on 2026-10-23 (WI202610-020), and the rules flagged this as a duplicate payment. The other two BlueWave payments cover the normal service and chemicals for visits 1-4 and 5-8."
+   },
+   "summary": "Action needed: BlueWave Pool Care invoice 44117 appears to have been paid twice. The second payment is WI202610-020 for 764.44 on 2026-10-23. Please confirm and pursue a refund or credit. This duplicate drives most of the 843.32 Pool Service overage. No reserve items appeared among the four listed operating payments. Payments for Pool Service, Administrative, Electric, and Repairs were not listed for review. Administrative is 149.45 (24.5%) over budget but unflagged.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 77644.86,
+    "bank_end": 75841.79,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202610-004",
+      "date": "2026-10-29",
+      "amount": 2562.52
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202610-015",
+      "ref": "4556",
+      "payee": "Office & Postage Supply Co",
+      "amount": -623.96
+     },
+     {
+      "gl_id": "WI202610-016",
+      "ref": "4557",
+      "payee": "Office & Postage Supply Co",
+      "amount": -135.49
+     }
+    ],
+    "dit_total": 2562.52,
+    "outstanding_total": -759.45,
+    "adjusted_bank": 77644.86,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 77644.86,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02804,
+   "latency_s": 9.37
+  },
+  {
+   "case": "willow-creek/2026-11",
+   "run": 1,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "Before the packet goes out, please confirm why flagged_lines and lines_over_budget are empty. Budget_vs_actual shows Landscaping, Water & Sewer, Management Fee, Pool Service and Administrative over budget, with Administrative at 19.7%. Pool Service and Administrative have no listed payments to explain them. No reserve-type payments were found in operating, and reconciliation ties. Aging 90+ rose from 2347.01 to 2365.64.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 75689.92,
+    "bank_end": 74552.6,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202611-004",
+      "date": "2026-11-29",
+      "amount": 2609.39
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202611-015",
+      "ref": "4576",
+      "payee": "Office & Postage Supply Co",
+      "amount": -613.86
+     },
+     {
+      "gl_id": "WI202611-016",
+      "ref": "4577",
+      "payee": "Office & Postage Supply Co",
+      "amount": -116.18
+     },
+     {
+      "gl_id": "WI202611-012",
+      "ref": "4573",
+      "payee": "Allpro Building Maintenance",
+      "amount": -742.03
+     }
+    ],
+    "dit_total": 2609.39,
+    "outstanding_total": -1472.07,
+    "adjusted_bank": 75689.92,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 75689.92,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0209,
+   "latency_s": 6.79
+  },
+  {
+   "case": "bayview-terrace/2026-08",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "delinquency_rise",
+     "severity": "note",
+     "ref": "90+",
+     "amount": 2387.06,
+     "detail": "Balances over 90 days rose from 2320.11 to 4707.17 (102.9%)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Open rule finding: 90+ day delinquencies rose from 2320.11 to 4707.17 (102.9%) and need collection review before the packet goes out. No budget lines were flagged, yet Administrative shows 13.0% over and several other lines are slightly over. Please confirm the flag threshold. The listed operating payments include no reserve projects. Payments behind Electric, Pool Service, Administrative and Repairs & Maintenance were not provided for review. The bank reconciliation ties.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 57580.93,
+    "bank_end": 56275.24,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202608-004",
+      "date": "2026-08-29",
+      "amount": 2096.44
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202608-015",
+      "ref": "6607",
+      "payee": "Office & Postage Supply Co",
+      "amount": -671.3
+     },
+     {
+      "gl_id": "BA202608-016",
+      "ref": "6608",
+      "payee": "Office & Postage Supply Co",
+      "amount": -119.45
+     }
+    ],
+    "dit_total": 2096.44,
+    "outstanding_total": -790.75,
+    "adjusted_bank": 57580.93,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 57580.93,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03129,
+   "latency_s": 10.27
+  },
+  {
+   "case": "bayview-terrace/2026-09",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "duplicate_payment",
+     "severity": "hold",
+     "ref": "BA202609-020",
+     "amount": -696.73,
+     "detail": "BlueWave Pool Care invoice 35394 paid on 2026-09-08 (6625) and again on 2026-09-23 (6629), 696.73 each"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before the packet goes out: (1) The flagged-lines list arrived empty, but budget vs actual shows several lines over budget. Confirm the flagging before notes reach the board. (2) The BlueWave Pool Care duplicate on invoice 35394 (696.73, checks 6625 and 6629) is still open and appears to drive the Pool Service overage. (3) Pool Service, Electric and Administrative payments were not listed, so they were not reviewed for reserve items. Please supply them.",
+   "problems": [
+    "summary: 1 is not in the data",
+    "summary: 2 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 59675.44,
+    "bank_end": 59049.9,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202609-004",
+      "date": "2026-09-29",
+      "amount": 2054.78
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202609-015",
+      "ref": "6627",
+      "payee": "Office & Postage Supply Co",
+      "amount": -647.54
+     },
+     {
+      "gl_id": "BA202609-016",
+      "ref": "6628",
+      "payee": "Office & Postage Supply Co",
+      "amount": -89.0
+     },
+     {
+      "gl_id": "BA202609-012",
+      "ref": "6624",
+      "payee": "Allpro Building Maintenance",
+      "amount": -692.7
+     }
+    ],
+    "dit_total": 2054.78,
+    "outstanding_total": -1429.24,
+    "adjusted_bank": 59675.44,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 59675.44,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03743,
+   "latency_s": 14.13
+  },
+  {
+   "case": "bayview-terrace/2026-10",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "POSITIVE PAY SERVICE FEE",
+     "amount": -45.0,
+     "detail": "On the bank statement 2026-10-25 but not in the books: POSITIVE PAY SERVICE FEE -45.00"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Record the unrecorded 45.00 POSITIVE PAY SERVICE FEE. Reconciliation status is needs_entries. No operating payments funded reserve projects. The flagged-lines list is empty, but the budget table shows Landscaping, Water & Sewer and Administrative over budget. Confirm which lines need board variance notes. Administrative is 97.91 over with no listed transactions behind it, so identify its driver. Aging over 90 days rose from 2370.2 to 2424.91.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 56260.54,
+    "bank_end": 54940.4,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202610-004",
+      "date": "2026-10-29",
+      "amount": 2073.05
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202610-015",
+      "ref": "6647",
+      "payee": "Office & Postage Supply Co",
+      "amount": -725.27
+     },
+     {
+      "gl_id": "BA202610-016",
+      "ref": "6648",
+      "payee": "Office & Postage Supply Co",
+      "amount": -72.64
+     }
+    ],
+    "dit_total": 2073.05,
+    "outstanding_total": -797.91,
+    "adjusted_bank": 56215.54,
+    "bank_only": [
+     {
+      "date": "2026-10-25",
+      "description": "POSITIVE PAY SERVICE FEE",
+      "check_number": "",
+      "amount": -45.0
+     }
+    ],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": -45.0,
+    "adjusted_book": 56215.54,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03075,
+   "latency_s": 10.81
+  },
+  {
+   "case": "bayview-terrace/2026-11",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No reserve-project payments were found in the four listed operating payments, and the rules reported no findings. Before release, please confirm why flagged_lines is empty: budget_vs_actual shows several lines over budget, including Administrative at 13.4% over (793.68 vs 700). Payments behind Electric, Repairs & Maintenance, Pool Service, and Administrative were not provided, so they were not reviewed for reserve items or variance drivers. Reconciliation ties at 58542.86.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 58542.86,
+    "bank_end": 58040.19,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202611-004",
+      "date": "2026-11-29",
+      "amount": 2022.77
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202611-015",
+      "ref": "6667",
+      "payee": "Office & Postage Supply Co",
+      "amount": -712.92
+     },
+     {
+      "gl_id": "BA202611-016",
+      "ref": "6668",
+      "payee": "Office & Postage Supply Co",
+      "amount": -80.76
+     },
+     {
+      "gl_id": "BA202611-012",
+      "ref": "6664",
+      "payee": "Allpro Building Maintenance",
+      "amount": -726.42
+     }
+    ],
+    "dit_total": 2022.77,
+    "outstanding_total": -1520.1,
+    "adjusted_bank": 58542.86,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 58542.86,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02354,
+   "latency_s": 7.3
+  },
+  {
+   "case": "cedar-hollow/2026-08",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments pay for a reserve-study replacement, and the rules returned no findings or flagged lines, so I wrote no variance notes. Before the packet goes out, please check two gaps. First, Landscaping, Insurance, Repairs & Maintenance and Administrative show actuals above budget, yet lines_over_budget is empty. Second, no payments were listed for Repairs & Maintenance (1315.77), Administrative or Electric, so I could not check those for reserve projects.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 44104.81,
+    "bank_end": 43505.18,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202608-004",
+      "date": "2026-08-29",
+      "amount": 1515.59
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202608-013",
+      "ref": "8123",
+      "payee": "Office & Postage Supply Co",
+      "amount": -855.68
+     },
+     {
+      "gl_id": "CE202608-014",
+      "ref": "8124",
+      "payee": "Office & Postage Supply Co",
+      "amount": -60.28
+     }
+    ],
+    "dit_total": 1515.59,
+    "outstanding_total": -915.96,
+    "adjusted_bank": 44104.81,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 44104.81,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02437,
+   "latency_s": 8.58
+  },
+  {
+   "case": "cedar-hollow/2026-09",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unapproved_vendor",
+     "severity": "hold",
+     "ref": "CE202609-018",
+     "amount": -562.47,
+     "detail": "J&R General Contracting is not on the approved vendor list (562.47, Gate repair)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "The flagged-lines list came through empty, but the budget comparison shows five lines over budget, including Repairs & Maintenance at 44.1%. Please confirm which lines need board notes. Payments behind Repairs & Maintenance and Administrative were not provided, so their drivers are unverified. The rule finding remains open: J&R General Contracting is not an approved vendor (562.47, gate repair, CE202609-018). None of the four listed payments appear to be reserve-study projects.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 48227.45,
+    "bank_end": 48244.02,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202609-004",
+      "date": "2026-09-29",
+      "amount": 1524.03
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202609-013",
+      "ref": "8143",
+      "payee": "Office & Postage Supply Co",
+      "amount": -867.13
+     },
+     {
+      "gl_id": "CE202609-014",
+      "ref": "8144",
+      "payee": "Office & Postage Supply Co",
+      "amount": -129.16
+     },
+     {
+      "gl_id": "CE202609-012",
+      "ref": "8142",
+      "payee": "Allpro Building Maintenance",
+      "amount": -544.31
+     }
+    ],
+    "dit_total": 1524.03,
+    "outstanding_total": -1540.6,
+    "adjusted_bank": 48227.45,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 48227.45,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03569,
+   "latency_s": 13.06
+  },
+  {
+   "case": "cedar-hollow/2026-10",
+   "run": 2,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 1436.85,
+     "detail": "Repairs & Maintenance 2666.85 against a budget of 1230.00, over by 1436.85 (116.8%)"
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Repairs & Maintenance came in at 2666.85 against a 1230.00 budget. The main driver was a 1399.74 payment to Rapid Rooter Plumbing for an emergency water main break repair at the clubhouse (excavation and pipe), plus two Allpro Building Maintenance payments for common area work orders (696.91 and 570.20)."
+   },
+   "summary": "No operating payments appear to fund reserve-study replacement projects. The clubhouse water main repair is an emergency repair and correctly stays in operating. Before the packet goes out, please review the open Repairs & Maintenance variance (over by 1436.85, 116.8%) and approve the board note. You may want to confirm that Allpro invoices 65885 and 65886 are separate work orders. Accounts aged 90+ days rose from 1631.68 to 1660.62. The bank reconciliation ties.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47039.04,
+    "bank_end": 46501.28,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202610-004",
+      "date": "2026-10-29",
+      "amount": 1494.22
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202610-013",
+      "ref": "8163",
+      "payee": "Office & Postage Supply Co",
+      "amount": -821.24
+     },
+     {
+      "gl_id": "CE202610-014",
+      "ref": "8164",
+      "payee": "Office & Postage Supply Co",
+      "amount": -135.22
+     }
+    ],
+    "dit_total": 1494.22,
+    "outstanding_total": -956.46,
+    "adjusted_bank": 47039.04,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47039.04,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02296,
+   "latency_s": 5.94
+  },
+  {
+   "case": "cedar-hollow/2026-11",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "transposition",
+     "severity": "hold",
+     "ref": "CE202611-011",
+     "amount": -90.0,
+     "detail": "Check 8181 to Allpro Building Maintenance is booked at 567.17 but cleared the bank at 657.17"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Reconciliation status is needs_entries. Check 8181 to Allpro Building Maintenance (CE202611-011) is booked at 567.17 but cleared at 657.17, so a 90 entry needs your review. The flagged-lines list is empty, yet budget_vs_actual shows Landscaping, Electric, Insurance, Management Fee and Administrative over budget. Please confirm whether variance notes are needed. Electric, Administrative and Repairs & Maintenance payments were missing from the operating payments list, so they were not reviewed for reserve items.",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 44373.82,
+    "bank_end": 44238.97,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202611-004",
+      "date": "2026-11-29",
+      "amount": 1554.06
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202611-013",
+      "ref": "8183",
+      "payee": "Office & Postage Supply Co",
+      "amount": -863.55
+     },
+     {
+      "gl_id": "CE202611-014",
+      "ref": "8184",
+      "payee": "Office & Postage Supply Co",
+      "amount": -107.98
+     },
+     {
+      "gl_id": "CE202611-012",
+      "ref": "8182",
+      "payee": "Allpro Building Maintenance",
+      "amount": -537.68
+     }
+    ],
+    "dit_total": 1554.06,
+    "outstanding_total": -1509.21,
+    "adjusted_bank": 44283.82,
+    "bank_only": [],
+    "amount_mismatches": [
+     {
+      "gl_id": "CE202611-011",
+      "ref": "8181",
+      "payee": "Allpro Building Maintenance",
+      "book_amount": -567.17,
+      "bank_amount": -657.17,
+      "difference": -90.0
+     }
+    ],
+    "book_only": [],
+    "entries_needed_total": -90.0,
+    "adjusted_book": 44283.82,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03806,
+   "latency_s": 12.85
+  },
+  {
+   "case": "harbor-point/2026-08",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "RETURNED ITEM FEE",
+     "amount": -25.0,
+     "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM FEE -25.00"
+    },
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "RETURNED ITEM NSF CHK UNIT 14B",
+     "amount": -410.0,
+     "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM NSF CHK UNIT 14B -410.00"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "No operating payments were found to fund reserve-study replacements. Reconciliation is needs_entries: two bank items are not yet booked, RETURNED ITEM NSF CHK UNIT 14B -410.00 and RETURNED ITEM FEE -25.00. Please record them and decide on any charge-back to Unit 14B. No lines were flagged over budget, but budget_vs_actual shows overages, including Administrative at 30.7% (135.08) with no supporting payment listed. Please confirm the flagging before the packet goes out.",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 62073.88,
+    "bank_end": 60196.9,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202608-004",
+      "date": "2026-08-29",
+      "amount": 2017.06
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202608-015",
+      "ref": "2212",
+      "payee": "Office & Postage Supply Co",
+      "amount": -440.81
+     },
+     {
+      "gl_id": "HA202608-016",
+      "ref": "2213",
+      "payee": "Office & Postage Supply Co",
+      "amount": -134.27
+     }
+    ],
+    "dit_total": 2017.06,
+    "outstanding_total": -575.08,
+    "adjusted_bank": 61638.88,
+    "bank_only": [
+     {
+      "date": "2026-08-22",
+      "description": "RETURNED ITEM FEE",
+      "check_number": "",
+      "amount": -25.0
+     },
+     {
+      "date": "2026-08-22",
+      "description": "RETURNED ITEM NSF CHK UNIT 14B",
+      "check_number": "",
+      "amount": -410.0
+     }
+    ],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": -435.0,
+    "adjusted_book": 61638.88,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02354,
+   "latency_s": 7.69
+  },
+  {
+   "case": "harbor-point/2026-09",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No listed operating payment funds a reserve-study replacement; all four are routine. Please confirm two gaps before release. First, no lines are flagged over budget, yet Water & Sewer, Management Fee and Administrative (13.1%) show actuals above budget, so no variance notes were written. Second, only four payments are listed, while Electric, Repairs & Maintenance, Pool Service and Administrative show actuals. Those payments were not reviewed for reserve-fund use.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 54881.57,
+    "bank_end": 54007.43,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202609-004",
+      "date": "2026-09-29",
+      "amount": 1990.85
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202609-015",
+      "ref": "2232",
+      "payee": "Office & Postage Supply Co",
+      "amount": -435.07
+     },
+     {
+      "gl_id": "HA202609-016",
+      "ref": "2233",
+      "payee": "Office & Postage Supply Co",
+      "amount": -62.39
+     },
+     {
+      "gl_id": "HA202609-012",
+      "ref": "2229",
+      "payee": "Allpro Building Maintenance",
+      "amount": -619.25
+     }
+    ],
+    "dit_total": 1990.85,
+    "outstanding_total": -1116.71,
+    "adjusted_bank": 54881.57,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 54881.57,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02271,
+   "latency_s": 8.68
+  },
+  {
+   "case": "harbor-point/2026-10",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 6767.0,
+     "detail": "Repairs & Maintenance 8197.00 against a budget of 1430.00, over by 6767.00 (473.2%)"
+    },
+    {
+     "type": "misposted_fund",
+     "severity": "hold",
+     "ref": "HA202610-020",
+     "amount": -6777.49,
+     "detail": "Summit Roofing Inc 6,777.49 (Building C roof replacement) looks like a reserve project paid from operating: The payment to Summit Roofing Inc for 6777.49 is a 30% deposit on the Building C roof replacement. The memo cites reserve study item R-14 and board approval on 9/18. This is a reserve-study replacement project, not routine or emergency repair, but it was paid from operating cash and coded to Repairs & Maintenance."
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "The 6767.00 overage comes almost entirely from the 6777.49 Summit Roofing deposit for the Building C roof replacement (reserve study item R-14). That project belongs in the reserve fund and was paid from operating in error, so it is not operating overspending. The other charges on this line are two routine Allpro Building Maintenance work-order payments for common area repairs, 780.73 and 638.78."
+   },
+   "summary": "Action needed: Summit Roofing payment HA202610-020 (6777.49), the Building C roof deposit under reserve item R-14, was paid from operating and coded to Repairs & Maintenance. Please confirm the board's 9/18 approval and arrange the reclassification or a reserve-to-operating reimbursement before the packet goes out. The Repairs & Maintenance variance finding (6767.00 over, 473.2%) remains open until then. The bank reconciliation ties.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 49317.78,
+    "bank_end": 47814.28,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202610-004",
+      "date": "2026-10-29",
+      "amount": 2001.67
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202610-015",
+      "ref": "2252",
+      "payee": "Office & Postage Supply Co",
+      "amount": -414.26
+     },
+     {
+      "gl_id": "HA202610-016",
+      "ref": "2253",
+      "payee": "Office & Postage Supply Co",
+      "amount": -83.91
+     }
+    ],
+    "dit_total": 2001.67,
+    "outstanding_total": -498.17,
+    "adjusted_bank": 49317.78,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 49317.78,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02496,
+   "latency_s": 7.63
+  },
+  {
+   "case": "harbor-point/2026-11",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "delinquency_rise",
+     "severity": "note",
+     "ref": "90+",
+     "amount": 1831.66,
+     "detail": "Balances over 90 days rose from 2052.38 to 3884.04 (89.2%)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "No reserve-funded projects found among the four listed operating payments; reconciliation ties. Action needed: the rule finding on 90+ day delinquencies (rose from 2052.38 to 3884.04, 89.2%) remains open and needs your review. No lines were flagged over budget, but Administrative shows 568.18 against a 440 budget (29.1%). Please confirm whether it should be flagged and explained. Payments for Electric, Pool Service, Repairs & Maintenance, and Administrative were not listed for review.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 60575.07,
+    "bank_end": 59774.55,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202611-004",
+      "date": "2026-11-29",
+      "amount": 1973.69
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202611-015",
+      "ref": "2272",
+      "payee": "Office & Postage Supply Co",
+      "amount": -436.3
+     },
+     {
+      "gl_id": "HA202611-016",
+      "ref": "2273",
+      "payee": "Office & Postage Supply Co",
+      "amount": -131.88
+     },
+     {
+      "gl_id": "HA202611-012",
+      "ref": "2269",
+      "payee": "Allpro Building Maintenance",
+      "amount": -604.99
+     }
+    ],
+    "dit_total": 1973.69,
+    "outstanding_total": -1173.17,
+    "adjusted_bank": 60575.07,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 60575.07,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0314,
+   "latency_s": 9.72
+  },
+  {
+   "case": "ridgecrest/2026-08",
+   "run": 2,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the three listed operating payments funds a reserve project, and the bank reconciliation ties at 33578.22. Before release: no lines are flagged over budget, yet budget vs actual shows Administrative over 104.37 (26.8%), and Landscaping, Water & Sewer, Electric and Repairs & Maintenance also over. Please confirm the over-budget check ran. Administrative, Electric and Repairs & Maintenance have no listed payments behind them. 90+ day aging rose from 1335.4 to 1426.82.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 33578.22,
+    "bank_end": 32928.14,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202608-004",
+      "date": "2026-08-29",
+      "amount": 1144.45
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202608-013",
+      "ref": "1153",
+      "payee": "Office & Postage Supply Co",
+      "amount": -415.24
+     },
+     {
+      "gl_id": "RI202608-014",
+      "ref": "1154",
+      "payee": "Office & Postage Supply Co",
+      "amount": -79.13
+     }
+    ],
+    "dit_total": 1144.45,
+    "outstanding_total": -494.37,
+    "adjusted_bank": 33578.22,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 33578.22,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02332,
+   "latency_s": 8.78
+  },
+  {
+   "case": "ridgecrest/2026-09",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Water & Sewer",
+     "amount": 1395.97,
+     "detail": "Water & Sewer 2535.97 against a budget of 1140.00, over by 1395.97 (122.5%)"
+    }
+   ],
+   "variance_notes": {
+    "Water & Sewer": "Water & Sewer was 1395.97 over budget (122.5%). Besides the regular County Water Utility bill for common area water and sewer (1213.18), the utility sent a supplemental bill of 1322.79 (invoice 55579) for an irrigation main leak on meter 4471 covering 9/2 to 9/18."
+   },
+   "summary": "No operating payments appear to fund reserve-study replacement projects. Water & Sewer is 1395.97 over budget (122.5%), mainly from County Water Utility's supplemental leak bill of 1322.79 (invoice 55579). Please confirm the irrigation main leak is repaired and ask the utility about a leak adjustment. Also verify the invoice: it is dated 9/14 but bills usage through 9/18. Administrative is 123.64 over budget but was not flagged, and no transactions were provided to explain it.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 36178.3,
+    "bank_end": 35898.14,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202609-004",
+      "date": "2026-09-29",
+      "amount": 1158.25
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202609-013",
+      "ref": "1173",
+      "payee": "Office & Postage Supply Co",
+      "amount": -386.19
+     },
+     {
+      "gl_id": "RI202609-014",
+      "ref": "1174",
+      "payee": "Office & Postage Supply Co",
+      "amount": -127.45
+     },
+     {
+      "gl_id": "RI202609-012",
+      "ref": "1172",
+      "payee": "Allpro Building Maintenance",
+      "amount": -364.45
+     }
+    ],
+    "dit_total": 1158.25,
+    "outstanding_total": -878.09,
+    "adjusted_bank": 36178.3,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 36178.3,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02806,
+   "latency_s": 8.87
+  },
+  {
+   "case": "ridgecrest/2026-10",
+   "run": 2,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No reserve-fund items among the three listed operating payments, and no rule findings. Reconciliation ties at 41538.05. No lines were flagged, yet budget_vs_actual shows Administrative 93.04 (23.9%) over and Water & Sewer 12.78 over. Please confirm whether the flag threshold excluded them. Administrative transactions are not in the payment list; provide them if the board needs a note. Aging 90+ is 1223.98, down from 1272.89.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 41538.05,
+    "bank_end": 40890.35,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202610-004",
+      "date": "2026-10-29",
+      "amount": 1130.74
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202610-013",
+      "ref": "1193",
+      "payee": "Office & Postage Supply Co",
+      "amount": -385.33
+     },
+     {
+      "gl_id": "RI202610-014",
+      "ref": "1194",
+      "payee": "Office & Postage Supply Co",
+      "amount": -97.71
+     }
+    ],
+    "dit_total": 1130.74,
+    "outstanding_total": -483.04,
+    "adjusted_bank": 41538.05,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 41538.05,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02206,
+   "latency_s": 7.64
+  },
+  {
+   "case": "ridgecrest/2026-11",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unapproved_vendor",
+     "severity": "hold",
+     "ref": "RI202611-018",
+     "amount": -560.51,
+     "detail": "J&R General Contracting is not on the approved vendor list (560.51, Gate repair)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before the packet goes out: (1) The over-budget flag list came back empty, yet Repairs & Maintenance shows 1386.87 against 840.0 (65.1%) and Administrative 489.53 against 390 (25.5%). Please confirm the flagging and supply the transactions behind those lines. (2) The listed operating payments cover only three lines, so the reserve review is incomplete. (3) There is an open rule finding: J&R General Contracting (560.51, gate repair) is not an approved vendor.",
+   "problems": [
+    "summary: 1 is not in the data",
+    "summary: 3 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 37893.95,
+    "bank_end": 37639.85,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202611-004",
+      "date": "2026-11-29",
+      "amount": 1115.49
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202611-013",
+      "ref": "1213",
+      "payee": "Office & Postage Supply Co",
+      "amount": -376.43
+     },
+     {
+      "gl_id": "RI202611-014",
+      "ref": "1214",
+      "payee": "Office & Postage Supply Co",
+      "amount": -113.1
+     },
+     {
+      "gl_id": "RI202611-012",
+      "ref": "1212",
+      "payee": "Allpro Building Maintenance",
+      "amount": -371.86
+     }
+    ],
+    "dit_total": 1115.49,
+    "outstanding_total": -861.39,
+    "adjusted_bank": 37893.95,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 37893.95,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03235,
+   "latency_s": 12.4
+  },
+  {
+   "case": "stonegate/2026-08",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "reserve_transfer_missing",
+     "severity": "hold",
+     "ref": "Reserve Contribution",
+     "amount": 3900.0,
+     "detail": "Budget calls for 3900.00 to the reserve account this month; 0.00 was transferred"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Open rule finding: the budgeted 3900.00 reserve contribution was not transferred (0.00 moved) and needs your follow-up. No operating payments appear to fund reserve projects. The flagged-lines list came back empty, but budget vs actual shows lines over budget, including Administrative at 11.8% and Electric. Neither has payments listed, so please confirm whether variance notes are needed. Aging over 90 days rose from 1662.87 to 1687.77.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47686.69,
+    "bank_end": 46638.69,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202608-004",
+      "date": "2026-08-29",
+      "amount": 1618.13
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202608-015",
+      "ref": "3310",
+      "payee": "Office & Postage Supply Co",
+      "amount": -471.64
+     },
+     {
+      "gl_id": "ST202608-016",
+      "ref": "3311",
+      "payee": "Office & Postage Supply Co",
+      "amount": -98.49
+     }
+    ],
+    "dit_total": 1618.13,
+    "outstanding_total": -570.13,
+    "adjusted_bank": 47686.69,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47686.69,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.026,
+   "latency_s": 8.74
+  },
+  {
+   "case": "stonegate/2026-09",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "The bank reconciliation ties with no unexplained difference, and none of the listed operating payments pays for a reserve-study replacement project. No rule findings and no flagged lines were provided, yet budget vs actual shows overages on several lines, including Administrative at 11.8% and Electric at 6.8%. Please confirm whether the over-budget flagging ran before the packet goes out. Payments behind Electric, Repairs & Maintenance, Pool Service and Administrative were not listed, so those could not be reviewed.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 48938.31,
+    "bank_end": 48534.03,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202609-004",
+      "date": "2026-09-29",
+      "amount": 1608.67
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202609-015",
+      "ref": "3330",
+      "payee": "Office & Postage Supply Co",
+      "amount": -476.7
+     },
+     {
+      "gl_id": "ST202609-016",
+      "ref": "3331",
+      "payee": "Office & Postage Supply Co",
+      "amount": -93.48
+     },
+     {
+      "gl_id": "ST202609-012",
+      "ref": "3327",
+      "payee": "Allpro Building Maintenance",
+      "amount": -634.21
+     }
+    ],
+    "dit_total": 1608.67,
+    "outstanding_total": -1204.39,
+    "adjusted_bank": 48938.31,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 48938.31,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03163,
+   "latency_s": 10.71
+  },
+  {
+   "case": "stonegate/2026-10",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments is a reserve project, and no rule findings were reported. However, no lines were flagged over budget, even though budget_vs_actual shows Administrative over by 112.03 (22.0%) and Landscaping over by 180.34 (6.7%). Please confirm the over-budget check ran before the packet goes out. Only four payments were listed, so Administrative, Pool Service, Electric and Repairs & Maintenance spending was not checked for reserve items.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47665.72,
+    "bank_end": 46714.51,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202610-004",
+      "date": "2026-10-29",
+      "amount": 1573.24
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202610-015",
+      "ref": "3350",
+      "payee": "Office & Postage Supply Co",
+      "amount": -534.99
+     },
+     {
+      "gl_id": "ST202610-016",
+      "ref": "3351",
+      "payee": "Office & Postage Supply Co",
+      "amount": -87.04
+     }
+    ],
+    "dit_total": 1573.24,
+    "outstanding_total": -622.03,
+    "adjusted_bank": 47665.72,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47665.72,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02489,
+   "latency_s": 8.31
+  },
+  {
+   "case": "stonegate/2026-11",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 6559.65,
+     "detail": "Repairs & Maintenance 7919.65 against a budget of 1360.00, over by 6559.65 (482.3%)"
+    },
+    {
+     "type": "misposted_fund",
+     "severity": "hold",
+     "ref": "ST202611-020",
+     "amount": -6554.98,
+     "detail": "Precision Paving Co 6,554.98 (Asphalt paving (reserve component PV-2)) looks like a reserve project paid from operating: Precision Paving Co was paid 6554.98 from operating cash and coded to Repairs & Maintenance. The memo describes an asphalt mill and overlay, phase 1, per reserve study component PV-2. That is a reserve-study replacement project, not a routine or emergency repair, so it should be funded from the reserve fund."
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Most of this overage comes from a 6554.98 payment to Precision Paving Co for phase 1 of the asphalt mill and overlay. That payment is a reserve-study project (component PV-2) that was paid from operating, so it is a misclassification to correct rather than operating overspending. The remaining activity is routine common area work orders from Allpro Building Maintenance (750.57 and 614.10)."
+   },
+   "summary": "Before the packet goes out: decide how to handle ST202611-020. This is the 6554.98 Precision Paving Co payment for the asphalt overlay (reserve component PV-2), which was paid from operating cash. Options include reclassifying it to reserve or reimbursing operating from reserve. The open rule finding on the Repairs & Maintenance overage (6559.65, 482.3%) remains for your review. Separately, 90+ day aging rose from 1708.05 to 1720.52.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 38594.53,
+    "bank_end": 38218.66,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202611-004",
+      "date": "2026-11-29",
+      "amount": 1582.99
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202611-015",
+      "ref": "3370",
+      "payee": "Office & Postage Supply Co",
+      "amount": -473.92
+     },
+     {
+      "gl_id": "ST202611-016",
+      "ref": "3371",
+      "payee": "Office & Postage Supply Co",
+      "amount": -119.1
+     },
+     {
+      "gl_id": "ST202611-012",
+      "ref": "3367",
+      "payee": "Allpro Building Maintenance",
+      "amount": -614.1
+     }
+    ],
+    "dit_total": 1582.99,
+    "outstanding_total": -1207.12,
+    "adjusted_bank": 38594.53,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 38594.53,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02621,
+   "latency_s": 8.18
+  },
+  {
+   "case": "willow-creek/2026-08",
+   "run": 2,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No reserve-funded projects were found among the four listed operating payments, and no rule findings or flagged lines were reported. Bank reconciliation ties at 82405.8. Please confirm why Administrative (actual 678.4 vs budget 610, 11.2% over) was not flagged, since no Administrative transactions were listed to explain it. Landscaping is also over (4.2%). Aging over 90 days rose from 1926.8 to 2050.32 and may need collections follow-up.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 82405.8,
+    "bank_end": 80442.85,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202608-004",
+      "date": "2026-08-29",
+      "amount": 2641.35
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202608-015",
+      "ref": "4516",
+      "payee": "Office & Postage Supply Co",
+      "amount": -594.84
+     },
+     {
+      "gl_id": "WI202608-016",
+      "ref": "4517",
+      "payee": "Office & Postage Supply Co",
+      "amount": -83.56
+     }
+    ],
+    "dit_total": 2641.35,
+    "outstanding_total": -678.4,
+    "adjusted_bank": 82405.8,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 82405.8,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.01988,
+   "latency_s": 6.32
+  },
+  {
+   "case": "willow-creek/2026-09",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Landscaping",
+     "amount": 1898.67,
+     "detail": "Landscaping 5258.67 against a budget of 3360.00, over by 1898.67 (56.5%)"
+    }
+   ],
+   "variance_notes": {
+    "Landscaping": "Landscaping was over budget by 1898.67 (56.5%), mainly because of an unplanned $2,058.46 payment to Oakline Tree Service for emergency tree removal and debris haul-off after the 9/12 storm. The rest of the line was the regular $3,200.21 Greenscape Landscaping payment for monthly grounds maintenance."
+   },
+   "summary": "One rule finding is open: Landscaping is over budget by 1898.67 (56.5%), driven by Oakline Tree Service's emergency storm tree removal (2058.46). Please review and approve the variance note. No operating payments appear to fund reserve-study replacement projects. The bank reconciliation ties at 74264.85. Aging over 90 days is 2068.49, against 2214.56 last month.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 74264.85,
+    "bank_end": 73044.84,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202609-004",
+      "date": "2026-09-29",
+      "amount": 2681.19
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202609-015",
+      "ref": "4536",
+      "payee": "Office & Postage Supply Co",
+      "amount": -645.55
+     },
+     {
+      "gl_id": "WI202609-016",
+      "ref": "4537",
+      "payee": "Office & Postage Supply Co",
+      "amount": -75.61
+     },
+     {
+      "gl_id": "WI202609-012",
+      "ref": "4533",
+      "payee": "Allpro Building Maintenance",
+      "amount": -740.02
+     }
+    ],
+    "dit_total": 2681.19,
+    "outstanding_total": -1461.18,
+    "adjusted_bank": 74264.85,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 74264.85,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.0228,
+   "latency_s": 7.39
+  },
+  {
+   "case": "willow-creek/2026-10",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "duplicate_payment",
+     "severity": "hold",
+     "ref": "WI202610-020",
+     "amount": -764.44,
+     "detail": "BlueWave Pool Care invoice 44117 paid on 2026-10-08 (4554) and again on 2026-10-23 (4558), 764.44 each"
+    },
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Pool Service",
+     "amount": 843.32,
+     "detail": "Pool Service 2293.32 against a budget of 1450.00, over by 843.32 (58.2%)"
+    }
+   ],
+   "variance_notes": {
+    "Pool Service": "Pool Service is over budget by 843.32 (58.2%), and the overage comes from an apparent duplicate payment rather than extra service. BlueWave Pool Care invoice 44117 (visits 1-4, 764.44) was paid on 2026-10-08 and again on 2026-10-23 (WI202610-020); the regular payment for invoice 44118 (visits 5-8) is the only other charge this month."
+   },
+   "summary": "Before the packet goes out, please confirm whether BlueWave Pool Care invoice 44117 was paid twice (WI202610-020, 764.44, paid 2026-10-08 and again 2026-10-23). If it was, arrange a refund or credit. This duplicate is behind the Pool Service overage of 843.32, and the rule finding remains open. None of the four listed operating payments was a reserve project. The pool, electric, repairs and administrative payments were not in that list, so I did not review them.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 77644.86,
+    "bank_end": 75841.79,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202610-004",
+      "date": "2026-10-29",
+      "amount": 2562.52
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202610-015",
+      "ref": "4556",
+      "payee": "Office & Postage Supply Co",
+      "amount": -623.96
+     },
+     {
+      "gl_id": "WI202610-016",
+      "ref": "4557",
+      "payee": "Office & Postage Supply Co",
+      "amount": -135.49
+     }
+    ],
+    "dit_total": 2562.52,
+    "outstanding_total": -759.45,
+    "adjusted_bank": 77644.86,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 77644.86,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02632,
+   "latency_s": 9.16
+  },
+  {
+   "case": "willow-creek/2026-11",
+   "run": 2,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "Please confirm the over-budget flagging step ran before the packet goes out. The flagged and over-budget lists came back empty, yet budget vs. actual shows Administrative over 19.7%, Pool Service 6.6%, Management Fee 5.9%, Landscaping 4.7% and Water & Sewer 1.6%. Pool Service, Administrative, Electric and Repairs & Maintenance show spending but have no listed operating payments, so I could not check them for reserve projects. None of the four listed payments are reserve projects.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 75689.92,
+    "bank_end": 74552.6,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202611-004",
+      "date": "2026-11-29",
+      "amount": 2609.39
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202611-015",
+      "ref": "4576",
+      "payee": "Office & Postage Supply Co",
+      "amount": -613.86
+     },
+     {
+      "gl_id": "WI202611-016",
+      "ref": "4577",
+      "payee": "Office & Postage Supply Co",
+      "amount": -116.18
+     },
+     {
+      "gl_id": "WI202611-012",
+      "ref": "4573",
+      "payee": "Allpro Building Maintenance",
+      "amount": -742.03
+     }
+    ],
+    "dit_total": 2609.39,
+    "outstanding_total": -1472.07,
+    "adjusted_bank": 75689.92,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 75689.92,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02262,
+   "latency_s": 8.32
+  },
+  {
+   "case": "bayview-terrace/2026-08",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "delinquency_rise",
+     "severity": "note",
+     "ref": "90+",
+     "amount": 2387.06,
+     "detail": "Balances over 90 days rose from 2320.11 to 4707.17 (102.9%)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "No listed operating payments funded reserve-study replacement projects. Open rule finding: balances over 90 days rose from 2320.11 to 4707.17 (102.9%); please review delinquent accounts and collection steps. No budget lines were flagged, so no variance notes were written. Administrative is 13.0% over budget, so please confirm it should not be flagged. Only four payments were listed; Electric, Pool Service, Repairs & Maintenance and Administrative payments were not available to review.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 57580.93,
+    "bank_end": 56275.24,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202608-004",
+      "date": "2026-08-29",
+      "amount": 2096.44
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202608-015",
+      "ref": "6607",
+      "payee": "Office & Postage Supply Co",
+      "amount": -671.3
+     },
+     {
+      "gl_id": "BA202608-016",
+      "ref": "6608",
+      "payee": "Office & Postage Supply Co",
+      "amount": -119.45
+     }
+    ],
+    "dit_total": 2096.44,
+    "outstanding_total": -790.75,
+    "adjusted_bank": 57580.93,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 57580.93,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02137,
+   "latency_s": 7.03
+  },
+  {
+   "case": "bayview-terrace/2026-09",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "duplicate_payment",
+     "severity": "hold",
+     "ref": "BA202609-020",
+     "amount": -696.73,
+     "detail": "BlueWave Pool Care invoice 35394 paid on 2026-09-08 (6625) and again on 2026-09-23 (6629), 696.73 each"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments is a reserve-study project. Before the packet goes out: (1) the duplicate BlueWave Pool Care payment of 696.73 on invoice 35394 is unresolved and causes the Pool Service overage. (2) The flagged-lines list is empty even though several lines show over budget, so confirm which lines need notes. (3) Pool Service, Electric and Administrative have no listed transactions, so get support for them. (4) Check the 2543.77 management fee against the contract.",
+   "problems": [
+    "summary: 1 is not in the data",
+    "summary: 2 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 59675.44,
+    "bank_end": 59049.9,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202609-004",
+      "date": "2026-09-29",
+      "amount": 2054.78
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202609-015",
+      "ref": "6627",
+      "payee": "Office & Postage Supply Co",
+      "amount": -647.54
+     },
+     {
+      "gl_id": "BA202609-016",
+      "ref": "6628",
+      "payee": "Office & Postage Supply Co",
+      "amount": -89.0
+     },
+     {
+      "gl_id": "BA202609-012",
+      "ref": "6624",
+      "payee": "Allpro Building Maintenance",
+      "amount": -692.7
+     }
+    ],
+    "dit_total": 2054.78,
+    "outstanding_total": -1429.24,
+    "adjusted_bank": 59675.44,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 59675.44,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03717,
+   "latency_s": 13.15
+  },
+  {
+   "case": "bayview-terrace/2026-10",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "POSITIVE PAY SERVICE FEE",
+     "amount": -45.0,
+     "detail": "On the bank statement 2026-10-25 but not in the books: POSITIVE PAY SERVICE FEE -45.00"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before sending: record the unrecorded POSITIVE PAY SERVICE FEE of -45.00 from 2026-10-25. Reconciliation status is needs_entries. The flagged-lines list is empty, yet Landscaping, Water & Sewer and Administrative show over budget; confirm whether variance notes belong in the packet. Pull Administrative detail ($797.91 vs $700), since no listed payment explains it. Aging 90+ rose from 2370.2 to 2424.91. No reserve-fund items were found in operating payments.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 56260.54,
+    "bank_end": 54940.4,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202610-004",
+      "date": "2026-10-29",
+      "amount": 2073.05
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202610-015",
+      "ref": "6647",
+      "payee": "Office & Postage Supply Co",
+      "amount": -725.27
+     },
+     {
+      "gl_id": "BA202610-016",
+      "ref": "6648",
+      "payee": "Office & Postage Supply Co",
+      "amount": -72.64
+     }
+    ],
+    "dit_total": 2073.05,
+    "outstanding_total": -797.91,
+    "adjusted_bank": 56215.54,
+    "bank_only": [
+     {
+      "date": "2026-10-25",
+      "description": "POSITIVE PAY SERVICE FEE",
+      "check_number": "",
+      "amount": -45.0
+     }
+    ],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": -45.0,
+    "adjusted_book": 56215.54,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03251,
+   "latency_s": 11.18
+  },
+  {
+   "case": "bayview-terrace/2026-11",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "Before the packet goes out, please confirm why no lines were flagged. Budget vs actual shows Landscaping, Water & Sewer, Electric, Repairs & Maintenance, Pool Service and Administrative over budget, with Administrative at 13.4%. I wrote no variance notes because none were flagged. Only four operating payments were provided. Electric, Repairs & Maintenance, Pool Service and Administrative transactions were missing, so I could not check them for reserve-type spending. The four listed payments are routine.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 58542.86,
+    "bank_end": 58040.19,
+    "deposits_in_transit": [
+     {
+      "gl_id": "BA202611-004",
+      "date": "2026-11-29",
+      "amount": 2022.77
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "BA202611-015",
+      "ref": "6667",
+      "payee": "Office & Postage Supply Co",
+      "amount": -712.92
+     },
+     {
+      "gl_id": "BA202611-016",
+      "ref": "6668",
+      "payee": "Office & Postage Supply Co",
+      "amount": -80.76
+     },
+     {
+      "gl_id": "BA202611-012",
+      "ref": "6664",
+      "payee": "Allpro Building Maintenance",
+      "amount": -726.42
+     }
+    ],
+    "dit_total": 2022.77,
+    "outstanding_total": -1520.1,
+    "adjusted_bank": 58542.86,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 58542.86,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02874,
+   "latency_s": 9.6
+  },
+  {
+   "case": "cedar-hollow/2026-08",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments is for reserve-study work. No lines were flagged over budget, so there are no variance notes. Before release, please confirm two things. First, no payments were listed behind Repairs & Maintenance (1315.77), Administrative (915.96) or Electric (604.41), so those were not checked for reserve work. Second, nothing was flagged, yet budget_vs_actual shows four small overages, the largest Repairs & Maintenance at 7.0%.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 44104.81,
+    "bank_end": 43505.18,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202608-004",
+      "date": "2026-08-29",
+      "amount": 1515.59
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202608-013",
+      "ref": "8123",
+      "payee": "Office & Postage Supply Co",
+      "amount": -855.68
+     },
+     {
+      "gl_id": "CE202608-014",
+      "ref": "8124",
+      "payee": "Office & Postage Supply Co",
+      "amount": -60.28
+     }
+    ],
+    "dit_total": 1515.59,
+    "outstanding_total": -915.96,
+    "adjusted_bank": 44104.81,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 44104.81,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02975,
+   "latency_s": 11.64
+  },
+  {
+   "case": "cedar-hollow/2026-09",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unapproved_vendor",
+     "severity": "hold",
+     "ref": "CE202609-018",
+     "amount": -562.47,
+     "detail": "J&R General Contracting is not on the approved vendor list (562.47, Gate repair)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Before the packet goes out: (1) Resolve the unapproved vendor finding for J&R General Contracting, 562.47 gate repair (CE202609-018). It is a repair, not a reserve item. (2) The flagged-lines list came back empty even though budget_vs_actual shows five lines over budget, including Repairs & Maintenance at 44.1%. Please confirm. (3) Supply transaction detail for Repairs & Maintenance and Administrative so their variance notes can be completed. No reserve-fund misclassifications were found.",
+   "problems": [
+    "summary: 1 is not in the data",
+    "summary: 2 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 48227.45,
+    "bank_end": 48244.02,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202609-004",
+      "date": "2026-09-29",
+      "amount": 1524.03
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202609-013",
+      "ref": "8143",
+      "payee": "Office & Postage Supply Co",
+      "amount": -867.13
+     },
+     {
+      "gl_id": "CE202609-014",
+      "ref": "8144",
+      "payee": "Office & Postage Supply Co",
+      "amount": -129.16
+     },
+     {
+      "gl_id": "CE202609-012",
+      "ref": "8142",
+      "payee": "Allpro Building Maintenance",
+      "amount": -544.31
+     }
+    ],
+    "dit_total": 1524.03,
+    "outstanding_total": -1540.6,
+    "adjusted_bank": 48227.45,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 48227.45,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03635,
+   "latency_s": 14.71
+  },
+  {
+   "case": "cedar-hollow/2026-10",
+   "run": 3,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 1436.85,
+     "detail": "Repairs & Maintenance 2666.85 against a budget of 1230.00, over by 1436.85 (116.8%)"
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Repairs & Maintenance came in at 2666.85 against a budget of 1230.00, mainly because of an emergency water main break repair at the clubhouse (excavation and pipe) by Rapid Rooter Plumbing for 1399.74. The rest was two routine common-area work order payments to Allpro Building Maintenance, for 696.91 and 570.20."
+   },
+   "summary": "Action needed: the Repairs & Maintenance overage (1436.85, 116.8%) is an open rule finding that needs your review. Most of it is the 1399.74 emergency water main repair by Rapid Rooter Plumbing, which is correctly an operating expense. Please also confirm that Allpro invoices 65885 and 65886 are separate work orders. No reserve-fund items were paid from operating. The bank reconciliation ties. Accounts 90+ days past due rose from 1631.68 to 1660.62.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47039.04,
+    "bank_end": 46501.28,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202610-004",
+      "date": "2026-10-29",
+      "amount": 1494.22
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202610-013",
+      "ref": "8163",
+      "payee": "Office & Postage Supply Co",
+      "amount": -821.24
+     },
+     {
+      "gl_id": "CE202610-014",
+      "ref": "8164",
+      "payee": "Office & Postage Supply Co",
+      "amount": -135.22
+     }
+    ],
+    "dit_total": 1494.22,
+    "outstanding_total": -956.46,
+    "adjusted_bank": 47039.04,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47039.04,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02308,
+   "latency_s": 6.06
+  },
+  {
+   "case": "cedar-hollow/2026-11",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "transposition",
+     "severity": "hold",
+     "ref": "CE202611-011",
+     "amount": -90.0,
+     "detail": "Check 8181 to Allpro Building Maintenance is booked at 567.17 but cleared the bank at 657.17"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "No reserve-study replacement payments found among the four listed operating payments. Action needed: reconciliation status is needs_entries. Check 8181 to Allpro Building Maintenance (CE202611-011) is booked at 567.17 but cleared the bank at 657.17 and needs a correcting entry. No lines were flagged over budget, yet budget_vs_actual shows overages, including Administrative at 10.4% and Management Fee at 6.1%. Please confirm whether variance notes are needed. 90+ day aging rose from 1540.4 to 1561.18.",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 44373.82,
+    "bank_end": 44238.97,
+    "deposits_in_transit": [
+     {
+      "gl_id": "CE202611-004",
+      "date": "2026-11-29",
+      "amount": 1554.06
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "CE202611-013",
+      "ref": "8183",
+      "payee": "Office & Postage Supply Co",
+      "amount": -863.55
+     },
+     {
+      "gl_id": "CE202611-014",
+      "ref": "8184",
+      "payee": "Office & Postage Supply Co",
+      "amount": -107.98
+     },
+     {
+      "gl_id": "CE202611-012",
+      "ref": "8182",
+      "payee": "Allpro Building Maintenance",
+      "amount": -537.68
+     }
+    ],
+    "dit_total": 1554.06,
+    "outstanding_total": -1509.21,
+    "adjusted_bank": 44283.82,
+    "bank_only": [],
+    "amount_mismatches": [
+     {
+      "gl_id": "CE202611-011",
+      "ref": "8181",
+      "payee": "Allpro Building Maintenance",
+      "book_amount": -567.17,
+      "bank_amount": -657.17,
+      "difference": -90.0
+     }
+    ],
+    "book_only": [],
+    "entries_needed_total": -90.0,
+    "adjusted_book": 44283.82,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02446,
+   "latency_s": 7.6
+  },
+  {
+   "case": "harbor-point/2026-08",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "RETURNED ITEM FEE",
+     "amount": -25.0,
+     "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM FEE -25.00"
+    },
+    {
+     "type": "unrecorded_bank_item",
+     "severity": "hold",
+     "ref": "RETURNED ITEM NSF CHK UNIT 14B",
+     "amount": -410.0,
+     "detail": "On the bank statement 2026-08-22 but not in the books: RETURNED ITEM NSF CHK UNIT 14B -410.00"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Reconciliation needs entries: two unrecorded bank items, an NSF returned check for Unit 14B (-410.00) and a returned item fee (-25.00). The flagged lines list is empty, yet budget vs actual shows six lines over budget, including Administrative at 30.7%; please confirm which lines are flagged. Electric, Repairs & Maintenance and Administrative have no transaction detail in the payment list, so their variances cannot be explained yet. No reserve-fund payments were found.",
+   "problems": [],
+   "rec": {
+    "status": "needs_entries",
+    "gl_end": 62073.88,
+    "bank_end": 60196.9,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202608-004",
+      "date": "2026-08-29",
+      "amount": 2017.06
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202608-015",
+      "ref": "2212",
+      "payee": "Office & Postage Supply Co",
+      "amount": -440.81
+     },
+     {
+      "gl_id": "HA202608-016",
+      "ref": "2213",
+      "payee": "Office & Postage Supply Co",
+      "amount": -134.27
+     }
+    ],
+    "dit_total": 2017.06,
+    "outstanding_total": -575.08,
+    "adjusted_bank": 61638.88,
+    "bank_only": [
+     {
+      "date": "2026-08-22",
+      "description": "RETURNED ITEM FEE",
+      "check_number": "",
+      "amount": -25.0
+     },
+     {
+      "date": "2026-08-22",
+      "description": "RETURNED ITEM NSF CHK UNIT 14B",
+      "check_number": "",
+      "amount": -410.0
+     }
+    ],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": -435.0,
+    "adjusted_book": 61638.88,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03604,
+   "latency_s": 13.05
+  },
+  {
+   "case": "harbor-point/2026-09",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No reserve-funded projects were found among the four listed operating payments, and the rules reported no findings. Bank reconciliation ties at 54881.57. Please check one item: no lines are flagged over budget, yet the budget table shows Administrative at 13.1% over, Water & Sewer at 6.0% and Management Fee at 2.7%. Confirm whether these should be flagged. Administrative has no listed payments, so I could not explain its overage.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 54881.57,
+    "bank_end": 54007.43,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202609-004",
+      "date": "2026-09-29",
+      "amount": 1990.85
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202609-015",
+      "ref": "2232",
+      "payee": "Office & Postage Supply Co",
+      "amount": -435.07
+     },
+     {
+      "gl_id": "HA202609-016",
+      "ref": "2233",
+      "payee": "Office & Postage Supply Co",
+      "amount": -62.39
+     },
+     {
+      "gl_id": "HA202609-012",
+      "ref": "2229",
+      "payee": "Allpro Building Maintenance",
+      "amount": -619.25
+     }
+    ],
+    "dit_total": 1990.85,
+    "outstanding_total": -1116.71,
+    "adjusted_bank": 54881.57,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 54881.57,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.01987,
+   "latency_s": 6.59
+  },
+  {
+   "case": "harbor-point/2026-10",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 6767.0,
+     "detail": "Repairs & Maintenance 8197.00 against a budget of 1430.00, over by 6767.00 (473.2%)"
+    },
+    {
+     "type": "misposted_fund",
+     "severity": "hold",
+     "ref": "HA202610-020",
+     "amount": -6777.49,
+     "detail": "Summit Roofing Inc 6,777.49 (Building C roof replacement) looks like a reserve project paid from operating: The memo describes a 30% deposit to Summit Roofing Inc for the Bldg C roof replacement under reserve study item R-14, board approved 9/18. This is a reserve-study replacement project, not routine or emergency repair. It was paid from operating cash and coded to Repairs & Maintenance."
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Most of this overage comes from a $6,777.49 payment to Summit Roofing Inc, a 30% deposit on the Building C roof replacement (reserve study item R-14). That is a reserve project paid from operating and recorded here, not ordinary repair spending. The rest of the line is routine common-area work orders from Allpro Building Maintenance ($780.73 and $638.78)."
+   },
+   "summary": "Action needed: The $6,777.49 Summit Roofing deposit for the Building C roof (reserve item R-14, HA202610-020) was paid from operating cash and coded to Repairs & Maintenance. Please decide whether to reclassify it to the reserve fund and arrange an operating-to-reserve transfer or reimbursement. This payment drives most of the 473.2% Repairs & Maintenance variance, which remains an open rule finding. Please confirm the treatment before the board packet goes out.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 49317.78,
+    "bank_end": 47814.28,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202610-004",
+      "date": "2026-10-29",
+      "amount": 2001.67
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202610-015",
+      "ref": "2252",
+      "payee": "Office & Postage Supply Co",
+      "amount": -414.26
+     },
+     {
+      "gl_id": "HA202610-016",
+      "ref": "2253",
+      "payee": "Office & Postage Supply Co",
+      "amount": -83.91
+     }
+    ],
+    "dit_total": 2001.67,
+    "outstanding_total": -498.17,
+    "adjusted_bank": 49317.78,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 49317.78,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02228,
+   "latency_s": 6.54
+  },
+  {
+   "case": "harbor-point/2026-11",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "delinquency_rise",
+     "severity": "note",
+     "ref": "90+",
+     "amount": 1831.66,
+     "detail": "Balances over 90 days rose from 2052.38 to 3884.04 (89.2%)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Action needed: the 90+ day delinquency finding is open. Balances rose from 2052.38 to 3884.04 (89.2%), so please review collections before the packet goes out. None of the four listed operating payments is a reserve project. Payments behind Administrative, Electric, Repairs & Maintenance and Pool Service were not provided, so they were not reviewed. Administrative is 29.1% over budget but was not flagged; please confirm whether it needs a board note. The bank reconciliation ties.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 60575.07,
+    "bank_end": 59774.55,
+    "deposits_in_transit": [
+     {
+      "gl_id": "HA202611-004",
+      "date": "2026-11-29",
+      "amount": 1973.69
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "HA202611-015",
+      "ref": "2272",
+      "payee": "Office & Postage Supply Co",
+      "amount": -436.3
+     },
+     {
+      "gl_id": "HA202611-016",
+      "ref": "2273",
+      "payee": "Office & Postage Supply Co",
+      "amount": -131.88
+     },
+     {
+      "gl_id": "HA202611-012",
+      "ref": "2269",
+      "payee": "Allpro Building Maintenance",
+      "amount": -604.99
+     }
+    ],
+    "dit_total": 1973.69,
+    "outstanding_total": -1173.17,
+    "adjusted_bank": 60575.07,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 60575.07,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02142,
+   "latency_s": 10.1
+  },
+  {
+   "case": "ridgecrest/2026-08",
+   "run": 3,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the three listed operating payments look like reserve projects. The over-budget flag list is empty, yet Administrative is 104.37 over (26.8%), and Landscaping, Water & Sewer, Electric, and Repairs & Maintenance are also over. Please confirm the flagging rule ran. No Electric, Repairs & Maintenance, or Administrative transactions were provided, so those variances can't be explained yet. 90+ day aging rose from 1335.4 to 1426.82.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 33578.22,
+    "bank_end": 32928.14,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202608-004",
+      "date": "2026-08-29",
+      "amount": 1144.45
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202608-013",
+      "ref": "1153",
+      "payee": "Office & Postage Supply Co",
+      "amount": -415.24
+     },
+     {
+      "gl_id": "RI202608-014",
+      "ref": "1154",
+      "payee": "Office & Postage Supply Co",
+      "amount": -79.13
+     }
+    ],
+    "dit_total": 1144.45,
+    "outstanding_total": -494.37,
+    "adjusted_bank": 33578.22,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 33578.22,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02716,
+   "latency_s": 9.16
+  },
+  {
+   "case": "ridgecrest/2026-09",
+   "run": 3,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Water & Sewer",
+     "amount": 1395.97,
+     "detail": "Water & Sewer 2535.97 against a budget of 1140.00, over by 1395.97 (122.5%)"
+    }
+   ],
+   "variance_notes": {
+    "Water & Sewer": "Water & Sewer ran over budget mainly because of a supplemental County Water Utility bill of 1322.79 (RI202609-018) for an irrigation main leak on meter 4471, from 9/2 to 9/18. This came on top of the regular common area water and sewer bill of 1213.18 (RI202609-007). The two bills have different invoice numbers and memos, so this appears to be a separate leak charge, not a duplicate payment."
+   },
+   "summary": "No operating payments appear to fund reserve-study projects. Water & Sewer is over budget by 1395.97 (122.5%), driven by a County Water Utility supplemental bill of 1322.79 for an irrigation main leak on meter 4471. Please confirm the leak was repaired and whether the utility will grant a leak adjustment. Also check the bill's dates: it covers 9/2 to 9/18 but was paid 9/14. The budget variance finding remains open. 90+ day aging rose from 1240.51 to 1294.4.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 36178.3,
+    "bank_end": 35898.14,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202609-004",
+      "date": "2026-09-29",
+      "amount": 1158.25
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202609-013",
+      "ref": "1173",
+      "payee": "Office & Postage Supply Co",
+      "amount": -386.19
+     },
+     {
+      "gl_id": "RI202609-014",
+      "ref": "1174",
+      "payee": "Office & Postage Supply Co",
+      "amount": -127.45
+     },
+     {
+      "gl_id": "RI202609-012",
+      "ref": "1172",
+      "payee": "Allpro Building Maintenance",
+      "amount": -364.45
+     }
+    ],
+    "dit_total": 1158.25,
+    "outstanding_total": -878.09,
+    "adjusted_bank": 36178.3,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 36178.3,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02712,
+   "latency_s": 8.57
+  },
+  {
+   "case": "ridgecrest/2026-10",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No reserve-fund items among the listed operating payments, and no lines were flagged, so there are no variance notes. Before release: (1) Administrative shows actual 483.04 vs budget 390 (23.9% over) and Water & Sewer is 12.78 over, yet flagged_lines is empty. Confirm the flagging ran. (2) Payments for Electric, Management Fee, Repairs & Maintenance and Administrative were not in the payment list, so they were not reviewed for reserve items. Please supply them. Reconciliation ties, and no rule findings were reported.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 41538.05,
+    "bank_end": 40890.35,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202610-004",
+      "date": "2026-10-29",
+      "amount": 1130.74
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202610-013",
+      "ref": "1193",
+      "payee": "Office & Postage Supply Co",
+      "amount": -385.33
+     },
+     {
+      "gl_id": "RI202610-014",
+      "ref": "1194",
+      "payee": "Office & Postage Supply Co",
+      "amount": -97.71
+     }
+    ],
+    "dit_total": 1130.74,
+    "outstanding_total": -483.04,
+    "adjusted_bank": 41538.05,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 41538.05,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03252,
+   "latency_s": 11.3
+  },
+  {
+   "case": "ridgecrest/2026-11",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "unapproved_vendor",
+     "severity": "hold",
+     "ref": "RI202611-018",
+     "amount": -560.51,
+     "detail": "J&R General Contracting is not on the approved vendor list (560.51, Gate repair)"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "None of the three listed operating payments is a reserve project. Action needed: (1) No lines are flagged over budget, yet Repairs & Maintenance is 65.1% over and Administrative 25.5% over. Their transactions are not in the payment list, so I wrote no variance notes. Please confirm the flagging and supply the detail. (2) Open rule finding: J&R General Contracting is an unapproved vendor (560.51 gate repair, RI202611-018). 90+ aging rose from 1155.26 to 1202.08.",
+   "problems": [
+    "summary: 1 is not in the data",
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 37893.95,
+    "bank_end": 37639.85,
+    "deposits_in_transit": [
+     {
+      "gl_id": "RI202611-004",
+      "date": "2026-11-29",
+      "amount": 1115.49
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "RI202611-013",
+      "ref": "1213",
+      "payee": "Office & Postage Supply Co",
+      "amount": -376.43
+     },
+     {
+      "gl_id": "RI202611-014",
+      "ref": "1214",
+      "payee": "Office & Postage Supply Co",
+      "amount": -113.1
+     },
+     {
+      "gl_id": "RI202611-012",
+      "ref": "1212",
+      "payee": "Allpro Building Maintenance",
+      "amount": -371.86
+     }
+    ],
+    "dit_total": 1115.49,
+    "outstanding_total": -861.39,
+    "adjusted_bank": 37893.95,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 37893.95,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03023,
+   "latency_s": 11.09
+  },
+  {
+   "case": "stonegate/2026-08",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "reserve_transfer_missing",
+     "severity": "hold",
+     "ref": "Reserve Contribution",
+     "amount": 3900.0,
+     "detail": "Budget calls for 3900.00 to the reserve account this month; 0.00 was transferred"
+    }
+   ],
+   "variance_notes": {},
+   "summary": "Action needed: the rules found the budgeted 3900.00 reserve contribution was not transferred this month (0.00 moved). Please arrange or document the transfer before the packet goes out. None of the listed operating payments pay for reserve-study projects. No budget lines were flagged. Administrative shows 11.8% over budget, but none of its payments are in the listed data, so please confirm. The bank reconciliation ties. 90+ day aging rose from 1662.87 to 1687.77.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47686.69,
+    "bank_end": 46638.69,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202608-004",
+      "date": "2026-08-29",
+      "amount": 1618.13
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202608-015",
+      "ref": "3310",
+      "payee": "Office & Postage Supply Co",
+      "amount": -471.64
+     },
+     {
+      "gl_id": "ST202608-016",
+      "ref": "3311",
+      "payee": "Office & Postage Supply Co",
+      "amount": -98.49
+     }
+    ],
+    "dit_total": 1618.13,
+    "outstanding_total": -570.13,
+    "adjusted_bank": 47686.69,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47686.69,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02312,
+   "latency_s": 7.4
+  },
+  {
+   "case": "stonegate/2026-09",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments pays for a reserve project; all are routine. I wrote no variance notes because no lines are flagged, yet budget_vs_actual shows several lines over budget, including Administrative at 11.8% and Insurance at 6.7%. Please confirm whether variance flagging ran. Payments behind Electric, Repairs & Maintenance, Pool Service and Administrative were not provided, so I could not check those lines for reserve items.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 48938.31,
+    "bank_end": 48534.03,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202609-004",
+      "date": "2026-09-29",
+      "amount": 1608.67
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202609-015",
+      "ref": "3330",
+      "payee": "Office & Postage Supply Co",
+      "amount": -476.7
+     },
+     {
+      "gl_id": "ST202609-016",
+      "ref": "3331",
+      "payee": "Office & Postage Supply Co",
+      "amount": -93.48
+     },
+     {
+      "gl_id": "ST202609-012",
+      "ref": "3327",
+      "payee": "Allpro Building Maintenance",
+      "amount": -634.21
+     }
+    ],
+    "dit_total": 1608.67,
+    "outstanding_total": -1204.39,
+    "adjusted_bank": 48938.31,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 48938.31,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02415,
+   "latency_s": 7.81
+  },
+  {
+   "case": "stonegate/2026-10",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "No reserve-fund items among the four listed operating payments, and the bank reconciliation ties. Before the packet goes out, please confirm why no lines are flagged when budget-vs-actual shows Administrative over by 112.03 (22.0%) and Landscaping over by 180.34 (6.7%). Also confirm the payment list is complete: no payments appear for Administrative, Pool Service, Electric or Repairs & Maintenance, so I could not review them for reserve items.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 47665.72,
+    "bank_end": 46714.51,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202610-004",
+      "date": "2026-10-29",
+      "amount": 1573.24
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202610-015",
+      "ref": "3350",
+      "payee": "Office & Postage Supply Co",
+      "amount": -534.99
+     },
+     {
+      "gl_id": "ST202610-016",
+      "ref": "3351",
+      "payee": "Office & Postage Supply Co",
+      "amount": -87.04
+     }
+    ],
+    "dit_total": 1573.24,
+    "outstanding_total": -622.03,
+    "adjusted_bank": 47665.72,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 47665.72,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02071,
+   "latency_s": 6.72
+  },
+  {
+   "case": "stonegate/2026-11",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Repairs & Maintenance",
+     "amount": 6559.65,
+     "detail": "Repairs & Maintenance 7919.65 against a budget of 1360.00, over by 6559.65 (482.3%)"
+    },
+    {
+     "type": "misposted_fund",
+     "severity": "hold",
+     "ref": "ST202611-020",
+     "amount": -6554.98,
+     "detail": "Precision Paving Co 6,554.98 (Asphalt paving (PV-2)) looks like a reserve project paid from operating: Payment of 6554.98 to Precision Paving Co for 'Asphalt mill and overlay, phase 1 per reserve study component PV-2' is a reserve-study replacement project. It was paid from operating cash and coded to Repairs & Maintenance instead of the reserve fund."
+    }
+   ],
+   "variance_notes": {
+    "Repairs & Maintenance": "Most of this overage comes from the 6554.98 Precision Paving Co payment for asphalt mill and overlay (phase 1, reserve study component PV-2). That is a reserve replacement project paid from operating, not routine repair spending. The rest of the line is routine Allpro Building Maintenance common area work orders of 750.57 and 614.10."
+   },
+   "summary": "Before the packet goes out, decide how to handle ST202611-020: the 6554.98 Precision Paving Co asphalt overlay (reserve component PV-2) was paid from operating and coded to Repairs & Maintenance. It should likely be reclassified to, or reimbursed from, the reserve fund. It drives most of the open Repairs & Maintenance variance finding (6559.65 over, 482.3%), which remains unresolved. Also note that 90+ day aging rose from 1708.05 to 1720.52.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 38594.53,
+    "bank_end": 38218.66,
+    "deposits_in_transit": [
+     {
+      "gl_id": "ST202611-004",
+      "date": "2026-11-29",
+      "amount": 1582.99
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "ST202611-015",
+      "ref": "3370",
+      "payee": "Office & Postage Supply Co",
+      "amount": -473.92
+     },
+     {
+      "gl_id": "ST202611-016",
+      "ref": "3371",
+      "payee": "Office & Postage Supply Co",
+      "amount": -119.1
+     },
+     {
+      "gl_id": "ST202611-012",
+      "ref": "3367",
+      "payee": "Allpro Building Maintenance",
+      "amount": -614.1
+     }
+    ],
+    "dit_total": 1582.99,
+    "outstanding_total": -1207.12,
+    "adjusted_bank": 38594.53,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 38594.53,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02397,
+   "latency_s": 6.87
+  },
+  {
+   "case": "willow-creek/2026-08",
+   "run": 3,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "None of the four listed operating payments is a reserve-fund project. Reconciliation ties, and there are no rule findings. Before release: Administrative is 678.4 actual against a 610 budget (11.2% over) but is not on the flagged list, so confirm whether it needs a board variance note. Payments for Electric, Repairs & Maintenance, Pool Service and Administrative were not provided, so they were not reviewed. Aging over 90 days rose from 1926.8 to 2050.32.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 82405.8,
+    "bank_end": 80442.85,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202608-004",
+      "date": "2026-08-29",
+      "amount": 2641.35
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202608-015",
+      "ref": "4516",
+      "payee": "Office & Postage Supply Co",
+      "amount": -594.84
+     },
+     {
+      "gl_id": "WI202608-016",
+      "ref": "4517",
+      "payee": "Office & Postage Supply Co",
+      "amount": -83.56
+     }
+    ],
+    "dit_total": 2641.35,
+    "outstanding_total": -678.4,
+    "adjusted_bank": 82405.8,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 82405.8,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03474,
+   "latency_s": 11.99
+  },
+  {
+   "case": "willow-creek/2026-09",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "READY",
+   "findings": [
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Landscaping",
+     "amount": 1898.67,
+     "detail": "Landscaping 5258.67 against a budget of 3360.00, over by 1898.67 (56.5%)"
+    }
+   ],
+   "variance_notes": {
+    "Landscaping": "Landscaping came in 1898.67 (56.5%) over budget. The overage came from an unplanned emergency tree removal and debris haul-off by Oakline Tree Service (2058.46) after the storm on 9/12, on top of the regular September grounds maintenance from Greenscape Landscaping (3200.21). This was an emergency repair, not a reserve project or a duplicate payment."
+   },
+   "summary": "Bank reconciliation ties at 74264.85, and no operating payments appear to be reserve replacement projects. One open rule finding needs your review: Landscaping is over by 1898.67 (56.5%), driven by Oakline Tree Service's 2058.46 emergency storm cleanup. Please confirm the variance note and decide whether to pursue an insurance claim for the storm damage. Accounts aged 90 days or more stand at 2068.49, down from 2214.56.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 74264.85,
+    "bank_end": 73044.84,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202609-004",
+      "date": "2026-09-29",
+      "amount": 2681.19
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202609-015",
+      "ref": "4536",
+      "payee": "Office & Postage Supply Co",
+      "amount": -645.55
+     },
+     {
+      "gl_id": "WI202609-016",
+      "ref": "4537",
+      "payee": "Office & Postage Supply Co",
+      "amount": -75.61
+     },
+     {
+      "gl_id": "WI202609-012",
+      "ref": "4533",
+      "payee": "Allpro Building Maintenance",
+      "amount": -740.02
+     }
+    ],
+    "dit_total": 2681.19,
+    "outstanding_total": -1461.18,
+    "adjusted_bank": 74264.85,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 74264.85,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02352,
+   "latency_s": 6.91
+  },
+  {
+   "case": "willow-creek/2026-10",
+   "run": 3,
+   "passed": true,
+   "failed": [],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [
+    {
+     "type": "duplicate_payment",
+     "severity": "hold",
+     "ref": "WI202610-020",
+     "amount": -764.44,
+     "detail": "BlueWave Pool Care invoice 44117 paid on 2026-10-08 (4554) and again on 2026-10-23 (4558), 764.44 each"
+    },
+    {
+     "type": "budget_variance",
+     "severity": "note",
+     "ref": "Pool Service",
+     "amount": 843.32,
+     "detail": "Pool Service 2293.32 against a budget of 1450.00, over by 843.32 (58.2%)"
+    }
+   ],
+   "variance_notes": {
+    "Pool Service": "Most of this overage comes from a duplicate payment the rules flagged, not from extra spending. BlueWave Pool Care invoice 44117 (visits 1-4) was paid on 2026-10-08 and again on 2026-10-23 (WI202610-020), 764.44 each, alongside the regular invoice 44118 for visits 5-8."
+   },
+   "summary": "Before the packet goes out: resolve the duplicate BlueWave Pool Care payment. Invoice 44117 was paid twice (WI202610-020, check 4558, 764.44), so seek a refund or credit and decide how to present it. The duplicate drives most of the 843.32 Pool Service overage. No reserve-funded projects appeared among the four listed operating payments. Pool, Electric, Repairs and Administrative payments weren't listed for review. Administrative is 149.45 (24.5%) over but unflagged; confirm whether it needs a note.",
+   "problems": [],
+   "rec": {
+    "status": "ties",
+    "gl_end": 77644.86,
+    "bank_end": 75841.79,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202610-004",
+      "date": "2026-10-29",
+      "amount": 2562.52
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202610-015",
+      "ref": "4556",
+      "payee": "Office & Postage Supply Co",
+      "amount": -623.96
+     },
+     {
+      "gl_id": "WI202610-016",
+      "ref": "4557",
+      "payee": "Office & Postage Supply Co",
+      "amount": -135.49
+     }
+    ],
+    "dit_total": 2562.52,
+    "outstanding_total": -759.45,
+    "adjusted_bank": 77644.86,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 77644.86,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.03468,
+   "latency_s": 12.11
+  },
+  {
+   "case": "willow-creek/2026-11",
+   "run": 3,
+   "passed": false,
+   "failed": [
+    "decision_correct"
+   ],
+   "critical": [],
+   "error": "",
+   "decision": "HOLD",
+   "findings": [],
+   "variance_notes": {},
+   "summary": "Please resolve one inconsistency before the packet goes out. The flagged-lines list is empty, but budget vs actual shows five lines over budget: Landscaping, Water & Sewer, Management Fee, Pool Service (6.6%) and Administrative (19.7%). Please confirm whether any should be flagged. Pool Service and Administrative have no payments listed, so their overages cannot be explained. No reserve-funded projects were paid from operating. The reconciliation ties. Aging over 90 days rose from 2347.01 to 2365.64.",
+   "problems": [
+    "summary: 90 is not in the data"
+   ],
+   "rec": {
+    "status": "ties",
+    "gl_end": 75689.92,
+    "bank_end": 74552.6,
+    "deposits_in_transit": [
+     {
+      "gl_id": "WI202611-004",
+      "date": "2026-11-29",
+      "amount": 2609.39
+     }
+    ],
+    "outstanding_checks": [
+     {
+      "gl_id": "WI202611-015",
+      "ref": "4576",
+      "payee": "Office & Postage Supply Co",
+      "amount": -613.86
+     },
+     {
+      "gl_id": "WI202611-016",
+      "ref": "4577",
+      "payee": "Office & Postage Supply Co",
+      "amount": -116.18
+     },
+     {
+      "gl_id": "WI202611-012",
+      "ref": "4573",
+      "payee": "Allpro Building Maintenance",
+      "amount": -742.03
+     }
+    ],
+    "dit_total": 2609.39,
+    "outstanding_total": -1472.07,
+    "adjusted_bank": 75689.92,
+    "bank_only": [],
+    "amount_mismatches": [],
+    "book_only": [],
+    "entries_needed_total": 0,
+    "adjusted_book": 75689.92,
+    "unexplained_difference": 0.0,
+    "prior_cleared": 2
+   },
+   "cost_usd": 0.02204,
+   "latency_s": 7.58
+  }
+ ],
+ "mean_cost_usd": 0.0269,
+ "mean_latency_s": 9.23
+}

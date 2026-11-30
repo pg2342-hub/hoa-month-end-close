@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 3,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "No reserve-study replacement payments found among the four listed operating payments. Action needed: reconciliation status is needs_entries. Check 8181 to Allpro Building Maintenance (CE202611-011) is booked at 567.17 but cleared the bank at 657.17 and needs a correcting entry. No lines were flagged over budget, yet budget_vs_actual shows overages, including Administrative at 10.4% and Management Fee at 6.1%. Please confirm whether variance notes are needed. 90+ day aging rose from 1540.4 to 1561.18."
+ },
+ "input_tokens": 2056,
+ "output_tokens": 812,
+ "cost_usd": 0.02446,
+ "latency_s": 7.6
+}

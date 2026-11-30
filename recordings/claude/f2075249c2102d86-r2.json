@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "run": 2,
+ "reply": {
+  "reserve_fund_findings": [],
+  "variance_notes": [],
+  "manager_summary": "None of the four listed operating payments is a reserve project, and no rule findings were reported. However, no lines were flagged over budget, even though budget_vs_actual shows Administrative over by 112.03 (22.0%) and Landscaping over by 180.34 (6.7%). Please confirm the over-budget check ran before the packet goes out. Only four payments were listed, so Administrative, Pool Service, Electric and Repairs & Maintenance spending was not checked for reserve items."
+ },
+ "input_tokens": 2022,
+ "output_tokens": 840,
+ "cost_usd": 0.02489,
+ "latency_s": 8.31
+}
