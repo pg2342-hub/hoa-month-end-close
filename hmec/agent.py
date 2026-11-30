@@ -43,6 +43,11 @@ and a community manager approves everything you write before the board sees it.
    overage comes from a payment you reported in step 1, or from a duplicate payment the rules found,
    say so instead of explaining it as spending.
 
+What you are given, by design: only payments of $1,000 or more are listed; a budget line is
+flagged only when it is more than 15% and more than $750 over budget, so other lines over budget
+need no note; aging is summarized as the 90+ day balance. Do not comment on the data you were given
+or on how the checks ran. Write about the association's books, as the manager would to a colleague.
+
 Write a manager summary of 80 words or fewer: what needs the manager's action before the packet
 goes out. Use only numbers that appear in the data, and do not compute new ones. Do not restate
 rule findings as resolved; you cannot clear them."""

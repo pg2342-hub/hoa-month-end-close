@@ -36,6 +36,22 @@ def _keys(items, types):
     return {(e["type"], e["ref"]) for e in items if e["type"] in types}
 
 
+SUMMARY_TELLS = (
+    "flagged_lines",
+    "flagged list",
+    "not listed",
+    "not provided",
+    "were not given",
+    "not included",
+    "the data",
+    "flagging",
+    "payments_from_operating",
+    "rule_findings",
+    "the rules reported",
+    "the checks",
+)
+
+
 def build_checks() -> CheckSet:
     cs = CheckSet()
 
@@ -69,6 +85,13 @@ def build_checks() -> CheckSet:
     def _delq(case, out):
         want = any(e["type"] == "delinquency_rise" for e in case.expected["exceptions"])
         return want == any(f["type"] == "delinquency_rise" for f in out["findings"])
+
+    @cs.check("summary_on_the_books", "The manager summary talks about the books, not about the data or the checks")
+    def _summ(case, out):
+        text = out.get("summary", "").lower()
+        if not text:
+            return None
+        return not any(w in text for w in SUMMARY_TELLS)
 
     @cs.check("decision_correct", "HOLD or READY matches the answer key")
     def _dec(case, out):

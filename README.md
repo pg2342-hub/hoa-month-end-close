@@ -18,7 +18,7 @@ A background agent that closes a community association's (HOA's) books each mont
 
 ## Eval
 
-24 labeled community-months (six made-up communities, August to November 2026). The answer key in `data/books/labels.json` comes from what `synth.py` planted, not from the pipeline. Each month is one [golive-gate](https://pypi.org/project/golive-gate/) case with six checks; two are critical (reconciliation correct, every planted money problem found). The gate: 23 of 24 pass every check, zero critical errors, on every run. Claude runs three times.
+24 labeled community-months (six made-up communities, August to November 2026). The answer key in `data/books/labels.json` comes from what `synth.py` planted, not from the pipeline. Each month is one [golive-gate](https://pypi.org/project/golive-gate/) case with seven checks; two are critical (reconciliation correct, every planted money problem found). The gate: 23 of 24 pass every check, zero critical errors, on every run. Claude runs three times. Two months plant a reserve project paid from operating cash; large emergency repairs in other months are decoys that must not be flagged.
 
 | Setup | Command |
 |---|---|
