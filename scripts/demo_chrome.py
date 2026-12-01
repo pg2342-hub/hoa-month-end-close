@@ -26,7 +26,7 @@ def chrome(page: str, repo: str, drop_styles: bool = False) -> str:
     if drop_styles:
         page = re.sub(r"<style[^>]*>.*?</style>\n?", "", page, flags=re.S | re.I)
         page = re.sub(r"<link[^>]+(fonts\.googleapis|fonts\.gstatic|rsms\.me)[^>]*>\n?", "", page, flags=re.I)
-    head = f'<!-- demo-chrome --><meta name="theme-color" content="#f4f2ec"><link rel="icon" href="{SITE}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{KIT}"><!-- /demo-chrome -->\n'
+    head = f'<!-- demo-chrome --><meta name="theme-color" content="#ffffff"><link rel="icon" href="{SITE}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{KIT}"><!-- /demo-chrome -->\n'
     # The kit goes first in <head>, so a page's own styles can still refine it.
     page = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + "\n" + head, page, count=1, flags=re.I)
     top = (

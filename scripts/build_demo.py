@@ -129,7 +129,7 @@ def bridge_svg(rec):
             a, b = run, run + val
             y0, y1 = min(y(a), y(b)), max(y(a), y(b))
             run = b
-            fill = "var(--green-wash)" if kind == "step" else "#fbfaf6"
+            fill = "var(--green-wash)" if kind == "step" else "#f7f7f5"
             txt = ("+" if val >= 0 else "") + money(val)
         h = max(y1 - y0, 2)
         stroke = ' stroke="var(--ink)" stroke-dasharray="4 3"' if kind == "need" else (' stroke="var(--green)"' if kind == "step" else "")
@@ -206,7 +206,7 @@ def main() -> None:
 .bridge{{width:100%;height:auto;margin:8px 0 0}}
 .bridge .bv{{font:500 12px var(--mono);fill:var(--ink)}}
 .bridge .bl{{font:400 11px var(--sans);fill:var(--ink-2)}}
-.pk{{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:20px 22px;margin-top:16px}}
+.pk{{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 22px;margin-top:16px}}
 .pk h3{{margin:0 0 8px;font:400 20px/1.2 var(--serif)}}
 .pk ul{{margin:0 0 12px;padding-left:18px;font-size:15px}}
 .pk p{{margin:0 0 10px;font-size:15px}}
